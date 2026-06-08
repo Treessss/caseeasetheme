@@ -1,0 +1,9 @@
+- alert [ref=e4]:
+  - generic [ref=e6]:
+    - generic [ref=e9]:
+      - img [ref=e12]
+      - heading "Upload Errors" [level=2] [ref=e16]
+    - generic [ref=e19]:
+      - text: templates/index.json
+      - list [ref=e20]:
+        - listitem [ref=e21]: Section id 'testimonials_slider_cards_KmVQtc' must exist in order

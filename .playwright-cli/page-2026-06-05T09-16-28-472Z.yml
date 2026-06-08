@@ -1,0 +1,467 @@
+- generic [active] [ref=e1]:
+  - region "We respect your privacy":
+    - generic [ref=e2]:
+      - generic [ref=e3]:
+        - text: This website uses cookies to ensure you get the best experience.
+        - link "Learn more" [ref=e4] [cursor=pointer]:
+          - /url: https://nomadgoods.com/pages/privacy
+        - text: "|"
+        - link "Google's Privacy Terms" [ref=e5] [cursor=pointer]:
+          - /url: https://business.safety.google/privacy/
+      - generic [ref=e6]:
+        - button "Preferences" [ref=e7] [cursor=pointer]
+        - button "Accept" [ref=e8] [cursor=pointer]
+  - generic [ref=e9]:
+    - generic:
+      - link "Skip to main content" [ref=e10] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to footer" [ref=e11] [cursor=pointer]:
+        - /url: "#footer"
+    - banner [ref=e15]:
+      - generic [ref=e17]:
+        - link "home" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+        - navigation "Primary" [ref=e25]:
+          - button "Go to Best Sellers" [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]: Best Sellers
+          - button "Go to Cases" [ref=e28] [cursor=pointer]:
+            - generic [ref=e29]: Cases
+          - button "Go to Apple Watch" [ref=e30] [cursor=pointer]:
+            - generic [ref=e31]: Apple Watch
+          - button "Go to Charging" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: Charging
+          - button "Go to Tracking & Wallets" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: Tracking & Wallets
+          - button "Go to More Gear" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]: More Gear
+          - button "Go to Sale" [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: Sale
+        - list [ref=e40]:
+          - listitem [ref=e41]:
+            - button "Locale selector" [ref=e44] [cursor=pointer]:
+              - img "US" [ref=e45]
+              - img
+          - listitem [ref=e49]:
+            - button "Notification" [ref=e50] [cursor=pointer]:
+              - img [ref=e51]
+              - generic [ref=e54]: "3"
+          - listitem [ref=e55]:
+            - link "Go to account page" [ref=e56] [cursor=pointer]:
+              - /url: https://account.nomadgoods.com
+              - img [ref=e57]
+          - listitem [ref=e60]:
+            - button "Search" [ref=e61] [cursor=pointer]:
+              - img [ref=e62]
+          - listitem [ref=e64]:
+            - button "Cart drawer" [ref=e65] [cursor=pointer]:
+              - img [ref=e66]
+    - main [ref=e70]:
+      - button "Use Code TRAVELTEN for 10% Off Travel Essentials Learn more Learn More" [ref=e73] [cursor=pointer]:
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - heading "Use Code TRAVELTEN for 10% Off" [level=3] [ref=e79]
+            - heading "Travel Essentials" [level=1] [ref=e80]
+          - link "Learn more" [ref=e82]:
+            - /url: /collections/travel
+            - text: Shop the Travel Collection
+        - link "Learn More" [ref=e83]:
+          - /url: /collections/travel
+      - banner [ref=e86]:
+        - heading "Gear You'll Love" [level=2] [ref=e91]
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - button [ref=e96]:
+            - link [ref=e98] [cursor=pointer]:
+              - /url: /products/tracking-card-pro
+              - paragraph [ref=e100]: Tracking Card Pro
+              - paragraph [ref=e101]: Never Lose Your Wallet Again
+              - link [ref=e102]:
+                - /url: /products/tracking-card-pro
+                - img [ref=e103]
+          - button [ref=e104]:
+            - link [ref=e106] [cursor=pointer]:
+              - /url: /products/sport-band-black
+              - paragraph [ref=e108]: Sport Band
+              - paragraph [ref=e109]: Tough & Capable
+              - link [ref=e110]:
+                - /url: /products/sport-band-black
+                - img [ref=e111]
+          - button [ref=e112]:
+            - link [ref=e114] [cursor=pointer]:
+              - /url: /products/stand-one-4th-gen-silver
+              - paragraph [ref=e116]: Stand One
+              - paragraph [ref=e117]: Charge 3x Faster
+              - link [ref=e118]:
+                - /url: /products/stand-one-4th-gen-silver
+                - img [ref=e119]
+          - button [ref=e120]:
+            - link [ref=e122] [cursor=pointer]:
+              - /url: /products/rocky-point-band-black-hardware-carbon-black
+              - paragraph [ref=e124]: Rocky Point Band
+              - paragraph [ref=e125]: Adventure Ready
+              - link [ref=e126]:
+                - /url: /products/rocky-point-band-black-hardware-carbon-black
+                - img [ref=e127]
+          - button [ref=e128]:
+            - link [ref=e130] [cursor=pointer]:
+              - /url: /products/ac-adapter-65w-usb-c-slim
+              - paragraph [ref=e132]: 65W Slim Adapter
+              - paragraph [ref=e133]: Charge More with Less
+              - link [ref=e134]:
+                - /url: /products/ac-adapter-65w-usb-c-slim
+                - img [ref=e135]
+          - button [ref=e136]:
+            - link [ref=e138] [cursor=pointer]:
+              - /url: /products/universal-cable-apple-watch-white
+              - paragraph [ref=e140]: Universal Cable for Apple Watch
+              - paragraph [ref=e141]: One Charger, Endless Possibilities
+              - link [ref=e142]:
+                - /url: /products/universal-cable-apple-watch-white
+                - img [ref=e143]
+          - button [ref=e144]:
+            - link [ref=e146] [cursor=pointer]:
+              - /url: /products/titanium-band-46mm-49mm-natural-hardware-v3
+              - paragraph [ref=e148]: Titanium Band
+              - paragraph [ref=e149]: Lightweight & Refined
+              - link [ref=e150]:
+                - /url: /products/titanium-band-46mm-49mm-natural-hardware-v3
+                - img [ref=e151]
+          - button [ref=e152]:
+            - link [ref=e154] [cursor=pointer]:
+              - /url: /products/stand-one-max-4th-gen-carbide
+              - paragraph [ref=e156]: Stand One Max
+              - paragraph [ref=e157]: For Your Apple Essentials
+              - link [ref=e158]:
+                - /url: /products/stand-one-max-4th-gen-carbide
+                - img [ref=e159]
+          - button [ref=e160]:
+            - link [ref=e162] [cursor=pointer]:
+              - /url: /products/magnetic-leather-back-black-horween-iphone-17-pro-max
+              - paragraph [ref=e164]: Magnetic Leather Back
+              - paragraph [ref=e165]: Showcase Your iPhone
+              - link [ref=e166]:
+                - /url: /products/magnetic-leather-back-black-horween-iphone-17-pro-max
+                - img [ref=e167]
+        - navigation:
+          - button "Next" [ref=e168] [cursor=pointer]:
+            - img [ref=e169]
+      - button "★★★★★ 17,000+ 5 Star Reviews Trusted Daily by Nomads Like You Learn more Learn More" [ref=e173] [cursor=pointer]:
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - heading "★★★★★" [level=2] [ref=e179]
+            - heading "17,000+ 5 Star Reviews" [level=2] [ref=e180]
+            - heading "Trusted Daily by Nomads Like You" [level=4] [ref=e181]
+          - link "Learn more" [ref=e183]:
+            - /url: /collections/best-sellers
+            - text: Shop Best Sellers
+        - link "Learn More" [ref=e184]:
+          - /url: /collections/best-sellers
+      - banner [ref=e187]:
+        - heading "Shop by Category" [level=2] [ref=e192]
+      - generic [ref=e194]:
+        - generic [ref=e196] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/best-sellers" [ref=e197]:
+            - /url: /collections/best-sellers
+          - heading "Best Sellers" [level=3] [ref=e201]
+        - generic [ref=e203] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/power" [ref=e204]:
+            - /url: /collections/power
+          - heading "Power" [level=3] [ref=e208]
+        - generic [ref=e210] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/iphone-17-accessories" [ref=e211]:
+            - /url: /collections/iphone-17-accessories
+          - heading "Accessories" [level=3] [ref=e215]
+        - generic [ref=e217] [cursor=pointer]:
+          - link "Link to /collections/bands" [ref=e218]:
+            - /url: /collections/bands
+          - heading "Bands" [level=3] [ref=e222]
+      - button "Elevate Your iPhone Traditional Leather Case Learn more Learn More" [ref=e225] [cursor=pointer]:
+        - generic [ref=e229]:
+          - generic [ref=e230]:
+            - heading "Elevate Your iPhone" [level=3] [ref=e231]
+            - heading "Traditional Leather Case" [level=2] [ref=e232]
+            - heading [level=2]
+          - link "Learn more" [ref=e234]:
+            - /url: /products/traditional-leather-case-rustic-brown-horween-iphone-air
+            - text: Shop Now
+        - link "Learn More" [ref=e235]:
+          - /url: /products/traditional-leather-case-rustic-brown-horween-iphone-air
+      - button "Do More with AirTag AirTag Accessories Learn more Learn More" [ref=e238] [cursor=pointer]:
+        - generic [ref=e242]:
+          - generic [ref=e243]:
+            - heading "Do More with AirTag" [level=3] [ref=e244]
+            - heading "AirTag Accessories" [level=2] [ref=e245]
+          - link "Learn more" [ref=e247]:
+            - /url: /collections/airtags
+            - text: Shop Now
+        - link "Learn More" [ref=e248]:
+          - /url: /collections/airtags
+      - banner [ref=e251]:
+        - generic [ref=e255]:
+          - heading "\"We create products to keep the modern nomad charged, protected, and organized on the go. Purposeful design and the requisite materials are at the core of everything we do.\"" [level=6] [ref=e256]
+          - paragraph [ref=e257]: ‎
+          - heading "- Noah Dentzel, Nomad Co-founder" [level=4] [ref=e258]
+      - generic [ref=e259]:
+        - heading "From the Nomad Community" [level=2] [ref=e260]
+        - generic [ref=e262]:
+          - generic [ref=e263]:
+            - button [ref=e264]:
+              - link [ref=e266] [cursor=pointer]:
+                - /url: /products/tempo-band-46mm-lumen
+                - paragraph [ref=e268]: "@koliamishka"
+                - link [ref=e269]:
+                  - /url: /products/tempo-band-46mm-lumen
+                  - img [ref=e270]
+            - button [ref=e271]:
+              - link [ref=e273] [cursor=pointer]:
+                - /url: /products/stratos-band-black-hardware-ultra-orange
+                - paragraph [ref=e276]: "@tomas.milinavicius"
+                - link [ref=e277]:
+                  - /url: /products/stratos-band-black-hardware-ultra-orange
+                  - img [ref=e278]
+            - button [ref=e279]:
+              - link [ref=e281] [cursor=pointer]:
+                - /url: /collections/leather
+                - paragraph [ref=e283]: "@lloydcarig"
+                - link [ref=e284]:
+                  - /url: /collections/leather
+                  - img [ref=e285]
+            - button [ref=e286]:
+              - link [ref=e288] [cursor=pointer]:
+                - /url: /products/traditional-leather-case-rustic-brown-horween-iphone-17-pro-max
+                - paragraph [ref=e290]: "@macmike1000"
+                - link [ref=e291]:
+                  - /url: /products/traditional-leather-case-rustic-brown-horween-iphone-17-pro-max
+                  - img [ref=e292]
+            - button [ref=e293]:
+              - link [ref=e295] [cursor=pointer]:
+                - /url: /products/traditional-leather-case-black-horween-iphone-17-pro-max
+                - paragraph [ref=e298]: "@matthew_erre90"
+                - link [ref=e299]:
+                  - /url: /products/traditional-leather-case-black-horween-iphone-17-pro-max
+                  - img [ref=e300]
+            - button [ref=e301]:
+              - link [ref=e303] [cursor=pointer]:
+                - /url: /products/traditional-leather-case-black-horween-iphone-17-pro-max
+                - paragraph [ref=e305]: "@tjpinkush"
+                - link [ref=e306]:
+                  - /url: /products/traditional-leather-case-black-horween-iphone-17-pro-max
+                  - img [ref=e307]
+            - button [ref=e308]:
+              - link [ref=e310] [cursor=pointer]:
+                - /url: /products/traditional-leather-case-rustic-brown-horween-iphone-17-pro-max
+                - paragraph [ref=e312]: "@ulresch"
+                - link [ref=e313]:
+                  - /url: /products/traditional-leather-case-rustic-brown-horween-iphone-17-pro-max
+                  - img [ref=e314]
+            - button [ref=e315]:
+              - link [ref=e317] [cursor=pointer]:
+                - /url: /products/chargekey-v2-stellar-orange
+                - paragraph [ref=e320]: "@threeblacknumbers"
+                - link [ref=e321]:
+                  - /url: /products/chargekey-v2-stellar-orange
+                  - img [ref=e322]
+          - navigation:
+            - button "Next" [ref=e323] [cursor=pointer]:
+              - img [ref=e324]
+      - banner [ref=e328]:
+        - generic [ref=e332]:
+          - heading "Quality. Character. Tradition." [level=3] [ref=e333]
+          - heading "Horween® Leather" [level=2] [ref=e334]
+      - generic [ref=e340] [cursor=pointer]:
+        - link "Link to https://nomadgoods.com/pages/horween-leather" [ref=e341]:
+          - /url: /pages/horween-leather
+        - generic [ref=e342]:
+          - generic [ref=e344]:
+            - heading "Leather That Gets" [level=2] [ref=e345]
+            - heading "Better with Age" [level=2] [ref=e346]
+          - generic [ref=e347]: Learn More
+      - generic [ref=e351]:
+        - generic [ref=e353] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/leather" [ref=e354]:
+            - /url: /collections/leather
+          - heading "Shop Horween®" [level=3] [ref=e358]
+        - generic [ref=e360] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/cases" [ref=e361]:
+            - /url: /collections/cases
+          - heading "iPhone Cases" [level=3] [ref=e365]
+        - generic [ref=e367] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/bands" [ref=e368]:
+            - /url: /collections/bands
+          - heading "Watch Bands" [level=3] [ref=e372]
+        - generic [ref=e374] [cursor=pointer]:
+          - link "Link to https://nomadgoods.com/collections/wallets" [ref=e375]:
+            - /url: /collections/wallets
+          - heading "Wallets" [level=3] [ref=e379]
+      - generic [ref=e381]:
+        - banner
+      - banner [ref=e384]:
+        - heading "Explore More" [level=2] [ref=e389]
+      - generic [ref=e391]:
+        - generic [ref=e393] [cursor=pointer]:
+          - link "Link to /pages/about" [ref=e394]:
+            - /url: /pages/about
+          - generic [ref=e395]:
+            - generic [ref=e397]:
+              - heading "14 Years of Quality Goods" [level=3] [ref=e398]
+              - heading "We Are Nomad" [level=2] [ref=e399]
+            - generic [ref=e400]: Learn More
+        - generic [ref=e403] [cursor=pointer]:
+          - link "Link to /pages/sustainability" [ref=e404]:
+            - /url: /pages/sustainability
+          - generic [ref=e405]:
+            - generic [ref=e407]:
+              - heading "We're Commited to" [level=3] [ref=e408]
+              - heading "Sustainability" [level=2] [ref=e409]
+            - generic [ref=e410]: Learn More
+    - contentinfo [ref=e412]:
+      - generic [ref=e414]:
+        - generic [ref=e415]:
+          - generic [ref=e416]:
+            - generic [ref=e417]:
+              - link "Support" [ref=e418] [cursor=pointer]:
+                - /url: /pages/support
+              - generic [ref=e419]:
+                - link "Help Center" [ref=e420] [cursor=pointer]:
+                  - /url: /pages/support
+                - link "Shipping" [ref=e421] [cursor=pointer]:
+                  - /url: /pages/support?hcUrl=%2Fen-US%2Fshipping-and-delivery-information-145375
+                - link "Returns" [ref=e422] [cursor=pointer]:
+                  - /url: /pages/support?hcUrl=%2Fen-US%2Fkw1oz1s4ta-139904
+                - link "Report Fraud" [ref=e423] [cursor=pointer]:
+                  - /url: https://nomadgoods.typeform.com/to/zLMBg0g5
+                - link "Contact Us" [ref=e424] [cursor=pointer]:
+                  - /url: /pages/support?hcUrl=%2Fen-US%2Fcontact
+            - generic [ref=e425]:
+              - heading "About" [level=3] [ref=e426]
+              - generic [ref=e427]:
+                - link "About Us" [ref=e428] [cursor=pointer]:
+                  - /url: /pages/about
+                - link "Sustainability" [ref=e429] [cursor=pointer]:
+                  - /url: /pages/sustainability
+                - link "Horween Leather" [ref=e430] [cursor=pointer]:
+                  - /url: /pages/horween-leather
+                - link "Leather Comparison" [ref=e431] [cursor=pointer]:
+                  - /url: /pages/leather
+                - link "Careers" [ref=e432] [cursor=pointer]:
+                  - /url: /pages/careers
+            - generic [ref=e433]:
+              - heading "Sales" [level=3] [ref=e434]
+              - generic [ref=e435]:
+                - link "Press & Affiliates" [ref=e436] [cursor=pointer]:
+                  - /url: /pages/press-and-affiliates
+                - link "Where We're Sold" [ref=e437] [cursor=pointer]:
+                  - /url: /pages/where-we-are-sold
+                - link "Wholesale" [ref=e438] [cursor=pointer]:
+                  - /url: /pages/wholesale-landing
+                - link "Discounted Gear" [ref=e439] [cursor=pointer]:
+                  - /url: /collections/overstock-sale-filter
+            - generic [ref=e440]:
+              - heading "Explore" [level=3] [ref=e441]
+              - generic [ref=e442]:
+                - link "Become an Ambassador" [ref=e443] [cursor=pointer]:
+                  - /url: /pages/ambassador
+                - link "The Nomadic Blog" [ref=e444] [cursor=pointer]:
+                  - /url: /the-nomadic
+                - link "Wallpapers" [ref=e445] [cursor=pointer]:
+                  - /url: /pages/wallpapers
+                - link "Limited Edition" [ref=e446] [cursor=pointer]:
+                  - /url: /collections/limited-edition
+          - generic [ref=e447]:
+            - paragraph [ref=e448]: Explore with us! Sign up to receive exclusive access to product drops, company news, and more.
+            - generic [ref=e451]:
+              - textbox "Email" [ref=e453]
+              - button "Submit Button" [ref=e454] [cursor=pointer]: Submit
+        - generic [ref=e455]:
+          - link "home" [ref=e456] [cursor=pointer]:
+            - /url: /
+            - img [ref=e457]
+          - generic [ref=e463]:
+            - link "Go to sustainability page" [ref=e464] [cursor=pointer]:
+              - /url: /pages/sustainability
+              - img [ref=e465]
+            - list [ref=e467]:
+              - listitem [ref=e468]:
+                - link "Nomad on Instagram" [ref=e469] [cursor=pointer]:
+                  - /url: https://www.instagram.com/nomad/
+                  - img [ref=e470]
+              - listitem [ref=e473]:
+                - link "Nomad on Facebook" [ref=e474] [cursor=pointer]:
+                  - /url: https://www.facebook.com/nomad
+                  - img [ref=e476]
+              - listitem [ref=e478]:
+                - link "Follow Nomad on Twitter" [ref=e479] [cursor=pointer]:
+                  - /url: https://twitter.com/nomadgoods
+                  - img [ref=e481]
+        - generic [ref=e483]:
+          - generic [ref=e484]:
+            - text: 2026 Nomad
+            - superscript [ref=e485]: ®
+            - text: Goods, Inc. All rights reserved.
+          - generic [ref=e486]:
+            - button "Locale selector" [ref=e490] [cursor=pointer]:
+              - img "US" [ref=e491]
+              - img [ref=e492]
+            - button "Manage Cookies" [ref=e497] [cursor=pointer]
+            - link "Privacy" [ref=e499] [cursor=pointer]:
+              - /url: /pages/privacy
+            - link "Terms" [ref=e501] [cursor=pointer]:
+              - /url: /pages/terms
+            - link "Payment" [ref=e503] [cursor=pointer]:
+              - /url: /pages/payment-options
+            - link "Accessibility" [ref=e505] [cursor=pointer]:
+              - /url: /pages/accessibility
+    - complementary [ref=e506]:
+      - generic [ref=e507]:
+        - generic [ref=e508]:
+          - generic [ref=e509]:
+            - paragraph [ref=e510]: Your Cart
+            - button "Close cart drawer" [ref=e511] [cursor=pointer]:
+              - img [ref=e512]
+          - paragraph [ref=e515]: You’re $50.00 away from free shipping!
+        - generic [ref=e519]:
+          - generic [ref=e520]:
+            - paragraph [ref=e521]: Your Cart is Empty
+            - paragraph [ref=e522]:
+              - text: Upgrade your everyday carry with gear that's
+              - text: built to go the distance
+          - generic [ref=e524]:
+            - link "Cables with Kevlar USB-C" [ref=e526] [cursor=pointer]:
+              - /url: /products/cable-usb-c-kevlar-carbide-1-5m
+              - generic [ref=e529]:
+                - paragraph [ref=e530]: Cables with Kevlar
+                - paragraph [ref=e531]: USB-C
+            - link "Card Wallet Plus Horween® Leather" [ref=e533] [cursor=pointer]:
+              - /url: /products/card-wallet-plus-black
+              - generic [ref=e536]:
+                - paragraph [ref=e537]: Card Wallet Plus
+                - paragraph [ref=e538]: Horween® Leather
+            - link "Best Sellers Our Top Gear" [ref=e540] [cursor=pointer]:
+              - /url: /collections/best-sellers
+              - generic [ref=e543]:
+                - paragraph [ref=e544]: Best Sellers
+                - paragraph [ref=e545]: Our Top Gear
+            - 'link "Sport Series: Matching Stone Sport Band and iPhone 16 Pro Max Stone Case for Active Lifestyles Sport Band Waterproof" [ref=e547] [cursor=pointer]':
+              - /url: /collections/bands-rugged-sport
+              - generic [ref=e548]:
+                - 'img "Sport Series: Matching Stone Sport Band and iPhone 16 Pro Max Stone Case for Active Lifestyles" [ref=e550]'
+                - generic [ref=e551]:
+                  - paragraph [ref=e552]: Sport Band
+                  - paragraph [ref=e553]: Waterproof
+            - link "Explore the iPhone 16 Leather Cases Collection - Durable and Stylish Protection iPhone Cases iPhone 16 Gear" [ref=e555] [cursor=pointer]:
+              - /url: /collections/iphone-16-cases
+              - generic [ref=e556]:
+                - img "Explore the iPhone 16 Leather Cases Collection - Durable and Stylish Protection" [ref=e558]
+                - generic [ref=e559]:
+                  - paragraph [ref=e560]: iPhone Cases
+                  - paragraph [ref=e561]: iPhone 16 Gear
+        - generic [ref=e570]:
+          - button "Secure Checkout":
+            - img
+            - text: Secure Checkout
+          - paragraph [ref=e572]: Easy Returns • 2 Year Warranty
+      - link "Proudly Carbon Neutral since 2020." [ref=e573] [cursor=pointer]:
+        - /url: /pages/sustainability
+        - paragraph [ref=e574]: Proudly Carbon Neutral since 2020.
+  - region "Live chat"

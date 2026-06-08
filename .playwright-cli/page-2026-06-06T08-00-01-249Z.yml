@@ -1,0 +1,217 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on U.S. Orders $50+ Shop Now" [ref=e18] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e19]: Free Shipping on U.S. Orders $50+
+        - generic [ref=e20]: "|"
+        - generic [ref=e21]: Shop Now
+        - generic [ref=e22]: i
+      - generic [ref=e23]:
+        - link "XSTRAPETM" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img "XSTRAPETM" [ref=e26]
+        - navigation "Primary menu" [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - group [ref=e30]:
+                - generic "Best Sellers" [ref=e31] [cursor=pointer]:
+                  - text: Best
+                  - text: Sellers
+            - listitem [ref=e32]:
+              - group [ref=e33]:
+                - generic "Models" [ref=e34] [cursor=pointer]
+            - listitem [ref=e35]:
+              - group [ref=e36]:
+                - generic "Power" [ref=e37] [cursor=pointer]
+            - listitem [ref=e38]:
+              - link "Travel Kits" [ref=e39] [cursor=pointer]:
+                - /url: /collections/mini-for-car-travel
+                - text: Travel
+                - text: Kits
+            - listitem [ref=e40]:
+              - link "Protection" [ref=e41] [cursor=pointer]:
+                - /url: /collections/mini-storage-protection
+            - listitem [ref=e42]:
+              - link "Support" [ref=e43] [cursor=pointer]:
+                - /url: /pages/contact
+            - listitem [ref=e44]:
+              - link "Sale" [ref=e45] [cursor=pointer]:
+                - /url: /collections/all
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - button "Change country or currency" [ref=e49] [cursor=pointer]:
+              - generic [ref=e52]: USD $
+          - listitem [ref=e54]:
+            - link "Search" [ref=e55] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e56]: Search
+          - listitem [ref=e59]:
+            - button "Account" [ref=e63] [cursor=pointer]:
+              - generic [ref=e65]: Login
+          - listitem [ref=e68]:
+            - link "Cart" [ref=e69] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e70]: Cart
+              - generic [ref=e74]: "0"
+  - main [ref=e75]:
+    - generic [ref=e79]:
+      - generic [ref=e80]:
+        - generic [ref=e83]:
+          - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e85]
+          - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e87]
+          - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e89]
+          - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e91]
+          - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e93]
+        - generic [ref=e95]:
+          - button "Go to item 1" [ref=e96] [cursor=pointer]:
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e97]
+          - button "Go to item 2" [ref=e98] [cursor=pointer]:
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e99]
+          - button "Go to item 3" [ref=e100] [cursor=pointer]:
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e101]
+          - button "Go to item 4" [ref=e102] [cursor=pointer]:
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e103]
+          - button "Go to item 5" [ref=e104] [cursor=pointer]:
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e105]
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - heading "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [level=1] [ref=e110]
+          - generic [ref=e111]: Upgrade your Apple Watch with the xstrape Braided Solo Loop Apple Watch Band, designed for a comfortable, secure, and stylish fit. Featuring a black,...
+        - generic [ref=e116]:
+          - generic [ref=e117]: Sale price
+          - text: $49.99
+        - generic [ref=e118]: "Liquid error (snippets/product-info line 199): Could not find asset snippets/product-series-selector.liquid"
+        - generic [ref=e120]:
+          - paragraph [ref=e121]: Duties and Taxes Paid
+          - button "Add to cart" [ref=e125] [cursor=pointer]:
+            - generic [ref=e126]: Add to cart
+          - paragraph [ref=e127]: Free Shipping $50+ | 2 Year Extended Warranty
+      - generic [ref=e128]:
+        - tablist "Product section navigation" [ref=e130]:
+          - button "Description" [ref=e131] [cursor=pointer]
+          - button "Reviews" [ref=e132] [cursor=pointer]
+        - generic [ref=e134]:
+          - generic [ref=e136]: Description
+          - paragraph [ref=e138]: Upgrade your Apple Watch with the xstrape Braided Solo Loop Apple Watch Band, designed for a comfortable, secure, and stylish fit. Featuring a black, gray, and white woven pattern, this stretch nylon strap delivers a modern athletic look while staying soft against the skin. The elastic braided design makes it easy to slip on and off without buckles, and the lightweight construction is ideal for daily wear, workouts, commuting, and outdoor activities. Compatible with Apple Watch Ultra and popular Apple Watch sizes, this breathable braided watch band is a versatile replacement strap for users who want comfort, durability, and standout style.
+    - generic [ref=e142]:
+      - generic [ref=e143]: Reviews
+      - button [expanded] [ref=e144] [cursor=pointer]
+    - generic [ref=e147]:
+      - generic [ref=e148]:
+        - img [ref=e150]
+        - generic [ref=e152]:
+          - heading "Free Shipping" [level=3] [ref=e153]
+          - paragraph [ref=e154]: Free Shipping on orders over $89
+      - generic [ref=e155]:
+        - img [ref=e157]
+        - generic [ref=e159]:
+          - heading "Free Refund" [level=3] [ref=e160]
+          - paragraph [ref=e161]: Free refund within 30 days of receiving the package
+      - generic [ref=e162]:
+        - img [ref=e164]
+        - generic [ref=e166]:
+          - heading "Quick Customer Service" [level=3] [ref=e167]
+          - paragraph [ref=e168]: Reply to customer messages within 24 hours
+    - generic [ref=e172]:
+      - generic [ref=e173]:
+        - generic [ref=e174]:
+          - button "Footer menu" [expanded]
+          - region [ref=e175]:
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "Search" [ref=e179] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e180]:
+                - link "Your Privacy Choices" [ref=e181] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e183]:
+          - paragraph [ref=e184]: NewsLetter Sign Up
+          - paragraph [ref=e186]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e188]:
+            - textbox "E-mail" [ref=e189]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e191] [cursor=pointer]:
+              - generic [ref=e192]: Subscribe
+          - list [ref=e195]:
+            - listitem [ref=e196]:
+              - link "Follow on Facebook" [ref=e197] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e199]:
+              - link "Follow on Twitter" [ref=e200] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e202]:
+              - link "Follow on YouTube" [ref=e203] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e205]:
+              - link "Follow on TikTok" [ref=e206] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e208]:
+        - generic [ref=e209]:
+          - generic [ref=e210]: 📞
+          - generic [ref=e211]: +1(406)894-5402
+        - generic [ref=e212]:
+          - generic [ref=e213]: ✉
+          - generic [ref=e214]: support@parts4star.com
+        - generic [ref=e215]:
+          - generic [ref=e216]: 📍
+          - generic [ref=e217]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e218]:
+          - generic [ref=e219]: 🕒
+          - generic [ref=e220]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e222]:
+        - list [ref=e223]:
+          - listitem [ref=e224]:
+            - img "American Express" [ref=e225]
+          - listitem [ref=e234]:
+            - img "Apple Pay" [ref=e235]
+          - listitem [ref=e246]:
+            - img "Google Pay" [ref=e247]
+          - listitem [ref=e255]:
+            - img "Mastercard" [ref=e256]
+          - listitem [ref=e262]:
+            - img "PayPal" [ref=e263]
+          - listitem [ref=e269]:
+            - img "Shop Pay" [ref=e270]
+          - listitem [ref=e274]:
+            - img "Union Pay" [ref=e275]
+          - listitem [ref=e281]:
+            - img "Visa" [ref=e282]
+        - paragraph [ref=e288]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e290]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: xstrapetheme/main
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Exit preview" [ref=f2e31] [cursor=pointer]:
+            - generic [ref=f2e32]: Exit preview
+          - button "Copy link" [ref=f2e35] [cursor=pointer]:
+            - generic [ref=f2e39]: Copy link

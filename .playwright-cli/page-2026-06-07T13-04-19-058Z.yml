@@ -1,0 +1,409 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on U.S. Orders $50+ Shop Now" [ref=e18] [cursor=pointer]:
+        - /url: /collections/all
+        - generic [ref=e19]: Free Shipping on U.S. Orders $50+
+        - generic [ref=e20]: "|"
+        - generic [ref=e21]: Shop Now
+        - generic [ref=e22]: i
+      - generic [ref=e23]:
+        - heading "XSTRAPETM" [level=1] [ref=e24]:
+          - link "XSTRAPETM" [ref=e25] [cursor=pointer]:
+            - /url: /
+            - img "XSTRAPETM" [ref=e26]
+        - navigation "主菜单" [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - group [ref=e30]:
+                - generic "Shop Bands" [ref=e31] [cursor=pointer]:
+                  - text: Shop
+                  - text: Bands
+                - generic [ref=e532]:
+                  - list [ref=e533]:
+                    - listitem [ref=e534]:
+                      - link "All Apple Watch Bands NEW Browse every Xstrape style" [ref=e535] [cursor=pointer]:
+                        - /url: /collections/all
+                        - generic [ref=e537]:
+                          - generic [ref=e538]:
+                            - text: All Apple Watch Bands
+                            - generic [ref=e539]: NEW
+                          - text: Browse every Xstrape style
+                        - generic [ref=e540]: ›
+                    - listitem [ref=e541]:
+                      - link "Leather Bands Polished everyday wear" [ref=e542] [cursor=pointer]:
+                        - /url: /collections/leather
+                        - generic [ref=e544]:
+                          - generic [ref=e545]: Leather Bands
+                          - text: Polished everyday wear
+                        - generic [ref=e546]: ›
+                    - listitem [ref=e547]:
+                      - link "Silicone Bands Soft, durable sport straps" [ref=e548] [cursor=pointer]:
+                        - /url: /collections/silicone
+                        - generic [ref=e550]:
+                          - generic [ref=e551]: Silicone Bands
+                          - text: Soft, durable sport straps
+                        - generic [ref=e552]: ›
+                  - link "Apple Watch bands Find the right strap for every day Shop All" [ref=e553] [cursor=pointer]:
+                    - /url: /collections/all
+                    - generic [ref=e554]:
+                      - generic [ref=e555]: Apple Watch bands
+                      - generic [ref=e556]: Find the right strap for every day
+                      - generic [ref=e557]: Shop All
+            - listitem [ref=e32]:
+              - group [ref=e33]:
+                - generic "Styles" [ref=e34] [cursor=pointer]
+            - listitem [ref=e35]:
+              - link "Women’s Bands" [ref=e36] [cursor=pointer]:
+                - /url: /collections/women
+            - listitem [ref=e37]:
+              - link "Men’s Business" [ref=e38] [cursor=pointer]:
+                - /url: /collections/mens-business
+            - listitem [ref=e39]:
+              - link "Blog" [ref=e40] [cursor=pointer]:
+                - /url: /blogs/news
+            - listitem [ref=e41]:
+              - link "Contact" [ref=e42] [cursor=pointer]:
+                - /url: /pages/contact
+            - listitem [ref=e43]:
+              - link "Sale" [ref=e44] [cursor=pointer]:
+                - /url: /collections/all
+        - list [ref=e45]:
+          - listitem [ref=e46]:
+            - button "Change country or currency" [ref=e48] [cursor=pointer]:
+              - generic [ref=e51]: USD $
+          - listitem [ref=e53]:
+            - link "Search" [ref=e54] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e55]: Search
+          - listitem [ref=e58]:
+            - button "Account" [ref=e62] [cursor=pointer]:
+              - generic [ref=e64]: Login
+          - listitem [ref=e67]:
+            - link "Cart" [ref=e68] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e69]: Cart
+              - generic [ref=e73]: "0"
+  - main [ref=e74]:
+    - generic [ref=e76]:
+      - generic [ref=e80]:
+        - paragraph [ref=e81]: Built for Starlink Mini
+        - heading "Gear That Goes The Distance" [level=1] [ref=e82]
+        - link "Shop Travel Gear" [ref=e84] [cursor=pointer]:
+          - /url: /collections/for-starlink-mini
+      - generic "首页主视觉轮播控制":
+        - tablist "首页主视觉轮播" [ref=e85]:
+          - tab "切换到第 1 张" [selected] [ref=e86] [cursor=pointer]
+          - tab "切换到第 2 张" [ref=e87] [cursor=pointer]
+    - generic [ref=e90]:
+      - heading "Gear You'll Love" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - link "Leather Bands Timeless Quality, Everyday Comfort" [ref=e95] [cursor=pointer]:
+          - /url: /collections/leather
+          - generic [ref=e97]:
+            - generic [ref=e98]: Leather Bands
+            - generic [ref=e99]: Timeless Quality, Everyday Comfort
+        - link "Colorful Transparent Bands Stand Out with Style" [ref=e100] [cursor=pointer]:
+          - /url: /collections/colorful-transparent
+          - generic [ref=e102]:
+            - generic [ref=e103]: Colorful Transparent Bands
+            - generic [ref=e104]: Stand Out with Style
+        - link "Men’s Business Bands Professional Everyday Wear" [ref=e105] [cursor=pointer]:
+          - /url: /collections/mens-business
+          - generic [ref=e107]:
+            - generic [ref=e108]: Men’s Business Bands
+            - generic [ref=e109]: Professional Everyday Wear
+        - link "Silicone Bands Soft, Sporty & Sweat-Ready" [ref=e110] [cursor=pointer]:
+          - /url: /collections/silicone
+          - generic [ref=e112]:
+            - generic [ref=e113]: Silicone Bands
+            - generic [ref=e114]: Soft, Sporty & Sweat-Ready
+        - link "Women’s Bands Elegant Design for Her" [ref=e115] [cursor=pointer]:
+          - /url: /collections/women
+          - generic [ref=e117]:
+            - generic [ref=e118]: Women’s Bands
+            - generic [ref=e119]: Elegant Design for Her
+        - link "Stainless Steel Bands Sleek & Durable" [ref=e120] [cursor=pointer]:
+          - /url: /collections/stainless-steel
+          - generic [ref=e122]:
+            - generic [ref=e123]: Stainless Steel Bands
+            - generic [ref=e124]: Sleek & Durable
+        - link "Woven Magnetic Bands Fast Fit, All-Day Comfort" [ref=e125] [cursor=pointer]:
+          - /url: /collections/woven-magnetic
+          - generic [ref=e127]:
+            - generic [ref=e128]: Woven Magnetic Bands
+            - generic [ref=e129]: Fast Fit, All-Day Comfort
+    - link "★★★★★ 17,000+ 5 Star Reviews Trusted Daily by Nomads Like You Shop Best Sellers" [ref=e133] [cursor=pointer]:
+      - /url: /collections/for-starlink-mini
+      - generic [ref=e135]:
+        - generic [ref=e136]: ★★★★★
+        - generic [ref=e137]: 17,000+ 5 Star Reviews
+        - generic [ref=e138]: Trusted Daily by Nomads Like You
+        - generic [ref=e139]: Shop Best Sellers
+    - generic [ref=e142]:
+      - heading "Shop by Category" [level=2] [ref=e145]
+      - generic [ref=e146]:
+        - link "Popular" [ref=e147] [cursor=pointer]:
+          - /url: /collections/best-sellers
+          - heading "Popular" [level=3] [ref=e150]
+        - link "Women" [ref=e151] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - heading "Women" [level=3] [ref=e154]
+        - link "Silicone" [ref=e155] [cursor=pointer]:
+          - /url: /collections/all
+          - heading "Silicone" [level=3] [ref=e158]
+        - link "Leather" [ref=e159] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - heading "Leather" [level=3] [ref=e162]
+      - link "Stylish & Comfortable Premium Apple Watch Bands Stylish & Comfortable Shop Now" [ref=e164] [cursor=pointer]:
+        - /url: /collections/all
+        - img "Stylish & Comfortable" [ref=e166]
+        - generic [ref=e168]:
+          - generic [ref=e169]: Premium Apple Watch Bands
+          - generic [ref=e170]: Stylish & Comfortable
+          - generic [ref=e171]: Shop Now
+    - generic [ref=e174]:
+      - generic [ref=e175]:
+        - heading "Shop the Collection" [level=2] [ref=e177]
+        - link "Shop All" [ref=e178] [cursor=pointer]:
+          - /url: /collections/all
+      - generic [ref=e179]:
+        - button "Previous products" [disabled]
+        - generic [ref=e180]:
+          - generic [ref=e182]:
+            - link "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e184] [cursor=pointer]:
+              - /url: /products/braided-solo-loop-apple-watch-band-black-gray-white
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e185]
+              - img [ref=e186]
+            - generic [ref=e188]:
+              - link "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e190] [cursor=pointer]:
+                - /url: /products/braided-solo-loop-apple-watch-band-black-gray-white
+              - generic [ref=e191]:
+                - generic [ref=e194]:
+                  - generic [ref=e195]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e197] [cursor=pointer]
+          - generic [ref=e203]:
+            - link "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e205] [cursor=pointer]:
+              - /url: /products/gold-chain-black-leather-apple-watch-band-charms
+              - img "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e206]
+              - img [ref=e207]
+            - generic [ref=e209]:
+              - link "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e211] [cursor=pointer]:
+                - /url: /products/gold-chain-black-leather-apple-watch-band-charms
+              - generic [ref=e212]:
+                - generic [ref=e215]:
+                  - generic [ref=e216]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e218] [cursor=pointer]
+          - generic [ref=e224]:
+            - link "Gold Chain Apple Watch Band with Navy Braided Cord and Celestial Charms" [ref=e226] [cursor=pointer]:
+              - /url: /products/gold-chain-navy-braided-celestial-charm-apple-watch-band
+              - img "Gold Chain Apple Watch Band with Navy Braided Cord and Celestial Charms" [ref=e227]
+              - img [ref=e228]
+            - generic [ref=e230]:
+              - link "Gold Chain Apple Watch Band with Navy Braided Cord and Celestial Charms" [ref=e232] [cursor=pointer]:
+                - /url: /products/gold-chain-navy-braided-celestial-charm-apple-watch-band
+              - generic [ref=e233]:
+                - generic [ref=e236]:
+                  - generic [ref=e237]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e239] [cursor=pointer]
+          - generic [ref=e245]:
+            - link "Iridiscent Stainless Steel Apple Watch Band" [ref=e247] [cursor=pointer]:
+              - /url: /products/iridiscent-stainless-steel-apple-watch-band
+              - img "Iridiscent Stainless Steel Apple Watch Band" [ref=e248]
+              - img [ref=e249]
+            - generic [ref=e251]:
+              - link "Iridiscent Stainless Steel Apple Watch Band" [ref=e253] [cursor=pointer]:
+                - /url: /products/iridiscent-stainless-steel-apple-watch-band
+              - generic [ref=e254]:
+                - generic [ref=e257]:
+                  - generic [ref=e258]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e260] [cursor=pointer]
+          - generic [ref=e266]:
+            - link "Luxury Silver Charm Apple Watch Band with Rhinestone Heart Chain Bracelet" [ref=e268] [cursor=pointer]:
+              - /url: /products/luxury-silver-rhinestone-charm-apple-watch-band
+              - img "Luxury Silver Charm Apple Watch Band with Rhinestone Heart Chain Bracelet" [ref=e269]
+              - img [ref=e270]
+            - generic [ref=e272]:
+              - link "Luxury Silver Charm Apple Watch Band with Rhinestone Heart Chain Bracelet" [ref=e274] [cursor=pointer]:
+                - /url: /products/luxury-silver-rhinestone-charm-apple-watch-band
+              - generic [ref=e275]:
+                - generic [ref=e278]:
+                  - generic [ref=e279]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e281] [cursor=pointer]
+          - generic [ref=e287]:
+            - link "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e289] [cursor=pointer]:
+              - /url: /products/red-braided-stretch-apple-watch-band-adjustable-buckle
+              - img "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e290]
+              - img [ref=e291]
+            - generic [ref=e293]:
+              - link "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e295] [cursor=pointer]:
+                - /url: /products/red-braided-stretch-apple-watch-band-adjustable-buckle
+              - generic [ref=e296]:
+                - generic [ref=e299]:
+                  - generic [ref=e300]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e302] [cursor=pointer]
+          - generic [ref=e308]:
+            - link "Rugged Silicone Sport Band for Apple Watch Ultra - Sand Beige with Orange Accents" [ref=e310] [cursor=pointer]:
+              - /url: /products/rugged-silicone-sport-band-apple-watch-ultra-sand-orange
+              - img "Rugged Silicone Sport Band for Apple Watch Ultra - Sand Beige with Orange Accents" [ref=e311]
+              - img [ref=e312]
+            - generic [ref=e314]:
+              - link "Rugged Silicone Sport Band for Apple Watch Ultra - Sand Beige with Orange Accents" [ref=e316] [cursor=pointer]:
+                - /url: /products/rugged-silicone-sport-band-apple-watch-ultra-sand-orange
+              - generic [ref=e317]:
+                - generic [ref=e320]:
+                  - generic [ref=e321]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e323] [cursor=pointer]
+          - generic [ref=e329]:
+            - link "Stylish Smartwatch with Braided Strap - Xstrape" [ref=e331] [cursor=pointer]:
+              - /url: /products/stylish-smartwatch-braided-strap-xstrape
+              - img "Stylish Smartwatch with Braided Strap - Xstrape" [ref=e332]
+              - img [ref=e333]
+            - generic [ref=e335]:
+              - link "Stylish Smartwatch with Braided Strap - Xstrape" [ref=e337] [cursor=pointer]:
+                - /url: /products/stylish-smartwatch-braided-strap-xstrape
+              - generic [ref=e338]:
+                - generic [ref=e341]:
+                  - generic [ref=e342]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e344] [cursor=pointer]
+        - button "Next products" [ref=e349] [cursor=pointer]
+    - generic [ref=e352]:
+      - paragraph [ref=e353]: “We design practical smartwatch straps for people who need durable and stylish bands for everyday wear and active lifestyles.”
+      - paragraph [ref=e354]: XStrape team
+    - generic [ref=e357]:
+      - heading "From the Community" [level=2] [ref=e360]
+      - generic [ref=e361]:
+        - link [ref=e362] [cursor=pointer]:
+          - /url: /collections/mini-storage-protection
+        - link [ref=e365] [cursor=pointer]:
+          - /url: /products/starlink-mini-suction-cup-car-mount
+        - link [ref=e368] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+        - link [ref=e371] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+        - link [ref=e374] [cursor=pointer]:
+          - /url: /collections/mini-for-home-backup
+    - heading "Quality. Character. Reliability." [level=2] [ref=e380]
+    - generic [ref=e383]:
+      - link [ref=e384] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+      - link [ref=e386] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+    - heading "Explore More" [level=2] [ref=e391]
+    - link "Built for Remote Work We Are Xstrape Learn More" [ref=e395] [cursor=pointer]:
+      - /url: /pages/about-us
+      - generic [ref=e398]:
+        - generic [ref=e399]: Built for Remote Work
+        - generic [ref=e400]: We Are Xstrape
+        - generic [ref=e401]: Learn More
+    - generic [ref=e405]:
+      - generic [ref=e406]:
+        - generic [ref=e407]:
+          - button "Footer menu" [expanded]
+          - region [ref=e408]:
+            - list [ref=e410]:
+              - listitem [ref=e411]:
+                - link "Search" [ref=e412] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e413]:
+                - link "Your Privacy Choices" [ref=e414] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e416]:
+          - paragraph [ref=e417]: NewsLetter Sign Up
+          - paragraph [ref=e419]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e421]:
+            - textbox "E-mail" [ref=e422]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e424] [cursor=pointer]:
+              - generic [ref=e425]: Subscribe
+          - list [ref=e428]:
+            - listitem [ref=e429]:
+              - link "Follow on Facebook" [ref=e430] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e432]:
+              - link "Follow on Twitter" [ref=e433] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e435]:
+              - link "Follow on YouTube" [ref=e436] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e438]:
+              - link "Follow on TikTok" [ref=e439] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e441]:
+        - generic [ref=e442]:
+          - generic [ref=e443]: 📞
+          - generic [ref=e444]: +1(406)894-5402
+        - generic [ref=e445]:
+          - generic [ref=e446]: ✉
+          - generic [ref=e447]: support@parts4star.com
+        - generic [ref=e448]:
+          - generic [ref=e449]: 📍
+          - generic [ref=e450]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e451]:
+          - generic [ref=e452]: 🕒
+          - generic [ref=e453]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e455]:
+        - list [ref=e456]:
+          - listitem [ref=e457]:
+            - img "American Express" [ref=e458]
+          - listitem [ref=e467]:
+            - img "Apple Pay" [ref=e468]
+          - listitem [ref=e479]:
+            - img "Google Pay" [ref=e480]
+          - listitem [ref=e488]:
+            - img "Mastercard" [ref=e489]
+          - listitem [ref=e495]:
+            - img "PayPal" [ref=e496]
+          - listitem [ref=e502]:
+            - img "Shop Pay" [ref=e503]
+          - listitem [ref=e507]:
+            - img "Union Pay" [ref=e508]
+          - listitem [ref=e514]:
+            - img "Visa" [ref=e515]
+        - paragraph [ref=e521]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e523]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: Development (e97911-Treesssmacbook)
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Exit preview" [ref=f2e31] [cursor=pointer]:
+            - generic [ref=f2e32]: Exit preview
+          - button "Copy link" [ref=f2e35] [cursor=pointer]:
+            - img [ref=f2e39]
+            - generic [ref=f2e41]: Copy link

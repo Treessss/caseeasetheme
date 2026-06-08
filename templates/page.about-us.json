@@ -1,0 +1,164 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "about_stat_1": {
+          "type": "stat",
+          "settings": {
+            "number": "01",
+            "text": "Built around comfort, secure fit, and daily use."
+          }
+        },
+        "about_stat_2": {
+          "type": "stat",
+          "settings": {
+            "number": "02",
+            "text": "Styles for sport, work, travel, and evenings out."
+          }
+        },
+        "about_stat_3": {
+          "type": "stat",
+          "settings": {
+            "number": "03",
+            "text": "Simple support before and after every order."
+          }
+        },
+        "about_value_1": {
+          "type": "value",
+          "settings": {
+            "index": "01",
+            "title": "Comfort first",
+            "text": "Soft edges, breathable profiles, and secure closures help the band disappear into your day."
+          }
+        },
+        "about_value_2": {
+          "type": "value",
+          "settings": {
+            "index": "02",
+            "title": "Ready for routine",
+            "text": "From meetings to training sessions, each style is selected for repeat wear and easy pairing."
+          }
+        },
+        "about_value_3": {
+          "type": "value",
+          "settings": {
+            "index": "03",
+            "title": "Clear choices",
+            "text": "We keep the collection organized by style and use case so finding the right band feels simple."
+          }
+        },
+        "about_step_1": {
+          "type": "step",
+          "settings": {
+            "number": "01",
+            "title": "Fit and feel",
+            "text": "We look for bands that sit securely without feeling stiff, bulky, or distracting."
+          }
+        },
+        "about_step_2": {
+          "type": "step",
+          "settings": {
+            "number": "02",
+            "title": "Material behavior",
+            "text": "Texture, flexibility, water resistance, and finish all matter because they shape the daily experience."
+          }
+        },
+        "about_step_3": {
+          "type": "step",
+          "settings": {
+            "number": "03",
+            "title": "Style range",
+            "text": "The collection covers sport, leather, metal, transparent, and dressier bands without making choice feel crowded."
+          }
+        },
+        "about_collection_1": {
+          "type": "collection_card",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_06_1.png",
+            "image_alt": "A selection of Apple Watch bands",
+            "title": "Everyday bands",
+            "text": "Clean, reliable styles for work, errands, and travel.",
+            "link": "shopify://collections/all"
+          }
+        },
+        "about_collection_2": {
+          "type": "collection_card",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_06_3.png",
+            "image_alt": "Watch bands arranged for different styles",
+            "title": "Style upgrades",
+            "text": "Leather, metal, and refined finishes for a more dressed look.",
+            "link": "shopify://collections/leather"
+          }
+        },
+        "about_collection_3": {
+          "type": "collection_card",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_07_4.png",
+            "image_alt": "Sport watch band used outdoors",
+            "title": "Sport ready",
+            "text": "Soft, secure, and easy to clean after active days.",
+            "link": "shopify://collections/silicone"
+          }
+        }
+      },
+      "block_order": [
+        "about_stat_1",
+        "about_stat_2",
+        "about_stat_3",
+        "about_value_1",
+        "about_value_2",
+        "about_value_3",
+        "about_step_1",
+        "about_step_2",
+        "about_step_3",
+        "about_collection_1",
+        "about_collection_2",
+        "about_collection_3"
+      ],
+      "settings": {
+        "enable_about_layout": true,
+        "about_hero_eyebrow": "About XSTRAPETM",
+        "about_hero_title": "About us",
+        "about_hero_text": "We design Apple Watch bands that feel good all day, look clean with every outfit, and hold up through the routines that actually fill your week.",
+        "about_primary_button_text": "Shop all bands",
+        "about_primary_button_link": "shopify://collections/all",
+        "about_secondary_button_text": "Contact us",
+        "about_secondary_button_link": "shopify://pages/contact",
+        "about_intro_kicker": "Our point of view",
+        "about_intro_heading": "Small details, better everyday wear.",
+        "about_intro_body": "<p>Xstrape was built around a simple idea: a watch band should not be the part of your day that needs attention. It should fit securely, clean easily, and move naturally from work to workouts to nights out.</p><p>We focus on materials, finishing, and fit because those are the things you feel every time you put your watch on. The result is a collection of bands that are practical first, polished second, and easy to wear every day.</p>",
+        "about_material_image_1": "shopify://shop_images/Image_10.webp",
+        "about_material_image_2": "shopify://shop_images/Image_13.webp",
+        "about_material_image_3": "shopify://shop_images/Image_16.webp",
+        "about_material_image_1_alt": "Close view of a durable watch band finish",
+        "about_material_image_2_alt": "Sport watch band detail",
+        "about_material_image_3_alt": "Rugged watch band detail",
+        "about_process_kicker": "How we choose",
+        "about_process_heading": "Every band has to earn its place.",
+        "about_collection_kicker": "Explore the collection",
+        "about_collection_heading": "Find the band that matches your day.",
+        "about_cta_kicker": "Need help choosing?",
+        "about_cta_heading": "We can help match the band to your watch, wrist, and routine.",
+        "about_cta_primary_button_text": "Shop all bands",
+        "about_cta_primary_button_link": "shopify://collections/all",
+        "about_cta_secondary_button_text": "Ask a question",
+        "about_cta_secondary_button_link": "shopify://pages/contact",
+        "content_width": "80ch"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

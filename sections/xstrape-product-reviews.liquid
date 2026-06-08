@@ -1,0 +1,1127 @@
+{%- liquid
+  assign total_reviews = section.settings.review_count | plus: 0
+  if product != blank
+    assign product_nomad_review_seed = product.id | modulo: 1001
+    assign total_reviews = 4000 | plus: product_nomad_review_seed
+  endif
+  assign average_rating = section.settings.average_rating | default: '4.8'
+  assign average_rating_fill = average_rating | plus: 0 | times: 100
+  assign recommendation_percent = section.settings.recommendation_percent | plus: 0
+  assign review_blocks = section.blocks | where: 'type', 'review'
+  assign media_blocks = section.blocks | where: 'type', 'media'
+-%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    --xpr-bg: {{ section.settings.background | default: '#f3f3f3' }};
+    --xpr-surface: {{ section.settings.card_background | default: '#ffffff' }};
+    --xpr-text: {{ section.settings.text_color | default: '#000000' }};
+    --xpr-muted: {{ section.settings.muted_text_color | default: '#000000' }};
+    --xpr-star: {{ section.settings.star_color | default: '#000000' }};
+    --xpr-star-empty: #c2c1c0;
+    --xpr-rule: #f3f3f3;
+    --xpr-serif: Aleo, HelveticaNeue, "Helvetica Neue", sans-serif;
+    --xpr-gotham-book: "Gotham-Book", sans-serif;
+    --xpr-gotham-bold: "Gotham-Bold", sans-serif;
+  }
+
+  #shopify-section-{{ section.id }} .xstrape-product-reviews {
+    background: var(--xpr-bg);
+    color: var(--xpr-text);
+    padding-block: 44px 64px;
+    padding-inline: 0;
+    font-family: var(--xpr-serif);
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #shopify-section-{{ section.id }} .xstrape-product-reviews,
+  #shopify-section-{{ section.id }} .xstrape-product-reviews * {
+    box-sizing: border-box;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-container {
+    width: calc(100vw - 40px);
+    max-width: 100%;
+    margin-inline: auto;
+    padding: 25px 35px;
+    background: var(--xpr-surface);
+    border: 0;
+    border-radius: 25px;
+    box-shadow: none;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-head {
+    display: flex;
+    gap: 30px 60px;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-head__copy,
+  #shopify-section-{{ section.id }} .xpr-head__media {
+    min-width: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-head__copy {
+    flex: 1 1 auto;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-head__media {
+    flex: 0 1 auto;
+    max-width: 100%;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-title-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 0 10px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-heading {
+    margin: 0 10px 0 0;
+    color: var(--xpr-text);
+    font-family: var(--xpr-gotham-bold);
+    font-size: 40px;
+    line-height: 44.4px;
+    letter-spacing: 0;
+    font-weight: 700;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-heading-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+    color: var(--xpr-text);
+    font-family: var(--xpr-gotham-book);
+    font-size: 13px;
+    line-height: normal;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-heading-meta__count {
+    color: var(--xpr-text);
+    text-decoration: underline;
+    text-underline-offset: auto;
+    margin: 2px 0 0 5px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 1px;
+    color: var(--xpr-star);
+    line-height: 0;
+    --xpr-star-size: 15px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-star-icon {
+    width: var(--xpr-star-size);
+    height: var(--xpr-star-size);
+    flex: 0 0 var(--xpr-star-size);
+    background: linear-gradient(90deg, var(--xpr-star) 0 var(--xpr-fill, 100%), var(--xpr-star-empty) var(--xpr-fill, 100%) 100%);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 20 19' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 0l2.94 6.12 6.75.94-4.9 4.74 1.2 6.7L10 15.32 4.01 18.5l1.2-6.7-4.9-4.74 6.75-.94L10 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 20 19' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 0l2.94 6.12 6.75.94-4.9 4.74 1.2 6.7L10 15.32 4.01 18.5l1.2-6.7-4.9-4.74 6.75-.94L10 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-recommendation {
+    margin: 0;
+    color: var(--xpr-muted);
+    font-family: var(--xpr-serif);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-media-strip {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-end;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-media-thumb,
+  #shopify-section-{{ section.id }} .xpr-media-more {
+    position: relative;
+    width: 71px;
+    height: 71px;
+    flex: 0 0 71px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: transparent;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-media-thumb img,
+  #shopify-section-{{ section.id }} .xpr-media-thumb iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-media-more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 2px solid #d9d9d9;
+    background: linear-gradient(181deg, #f3f3f3, #eeeeee);
+    color: var(--xpr-text);
+    font-family: Gotham, var(--xpr-gotham-book);
+    font-size: 14px;
+    line-height: normal;
+    font-weight: 400;
+    text-align: center;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-summary {
+    width: 600px;
+    max-width: 100%;
+    padding: 20px 0;
+    border-bottom: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-summary__heading {
+    margin: 0 0 10px;
+    color: var(--xpr-text);
+    font-family: var(--xpr-gotham-bold);
+    font-size: 20px;
+    line-height: 22.2px;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-summary__body {
+    max-width: 600px;
+    color: var(--xpr-muted);
+    font-family: var(--xpr-serif);
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-summary__body p {
+    margin: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-summary__caption {
+    margin-top: 10px;
+    color: var(--xpr-muted);
+    font-family: var(--xpr-gotham-bold);
+    font-size: 14px;
+    line-height: 17.5px;
+    font-weight: 400;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 22px 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-toolbar__title {
+    color: var(--xpr-text);
+    font-family: var(--xpr-gotham-bold);
+    font-size: 20px;
+    line-height: 22.2px;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-toolbar__pill {
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 14px;
+    border: 1px solid var(--xpr-rule);
+    border-radius: 999px;
+    color: var(--xpr-text);
+    background: var(--xpr-surface);
+    font-family: var(--xpr-gotham-book);
+    font-size: 13px;
+    line-height: normal;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-list {
+    margin: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-row {
+    display: flex;
+    padding: 30px 0;
+    border-top: 2px solid var(--xpr-rule);
+    border-bottom: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-row:last-child {
+    padding-bottom: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-row[hidden] {
+    display: none;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-content {
+    width: min(100%, 696px);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-topline {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin: 0 0 10px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-topline .xpr-stars {
+    --xpr-star-size: 19px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-date {
+    color: var(--xpr-muted);
+    font-family: var(--xpr-gotham-book);
+    font-size: 14px;
+    line-height: 17.5px;
+    font-weight: 400;
+    padding-top: 3px;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-title {
+    margin: 0;
+    color: var(--xpr-text);
+    font-family: var(--xpr-gotham-bold);
+    font-size: 20px;
+    line-height: 22.2px;
+    letter-spacing: 0;
+    font-weight: 400;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-body {
+    color: var(--xpr-text);
+    font-family: var(--xpr-serif);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-body p {
+    margin: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-media {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 10px;
+    overflow: hidden;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-media__item {
+    width: 71px;
+    height: 71px;
+    flex: 0 0 71px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: transparent;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-media__item img,
+  #shopify-section-{{ section.id }} .xpr-review-media__item iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border: 0;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-review-meta {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin-top: 18px;
+    color: var(--xpr-muted);
+    font-size: 14px;
+    line-height: 1.25;
+    font-weight: 800;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-tag {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: var(--xpr-surface);
+    color: var(--xpr-text);
+  }
+
+  #shopify-section-{{ section.id }} .xpr-load-more {
+    margin: 5px 0 0;
+    min-height: 43.75px;
+    padding: 14px 17px 12px 20px;
+    border: 0 solid #e0e0e0;
+    border-radius: 100px;
+    background: #ffffff;
+    color: #000000;
+    font-family: var(--xpr-gotham-bold);
+    font-size: 16px;
+    line-height: 17.76px;
+    font-weight: 400;
+    display: none;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-load-more.is-visible {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #shopify-section-{{ section.id }} .xpr-empty {
+    padding: 28px 0 0;
+    color: var(--xpr-muted);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  @media screen and (max-width: 999px) {
+    #shopify-section-{{ section.id }} .xstrape-product-reviews {
+      padding-block: 28px 48px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-container {
+      width: min(100% - 20px, 720px);
+      max-width: calc(100vw - 20px);
+      padding: 22px 20px;
+      border-radius: 25px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-head,
+    #shopify-section-{{ section.id }} .xpr-toolbar {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 28px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-heading {
+      font-size: 34px;
+      line-height: 37.7px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-heading-meta {
+      font-size: 13px;
+      white-space: normal;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-stars {
+      --xpr-star-size: 15px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-recommendation {
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-media-strip {
+      width: 100%;
+      max-width: 100%;
+      justify-content: start;
+      gap: 10px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-media-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-media-thumb,
+    #shopify-section-{{ section.id }} .xpr-media-more {
+      width: 71px;
+      height: 71px;
+      flex-basis: 71px;
+      border-radius: 10px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-media-more {
+      font-size: 14px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-row {
+      min-width: 0;
+      padding-block: 30px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-content {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-topline {
+      margin-bottom: 14px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-topline .xpr-stars {
+      --xpr-star-size: 19px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-date {
+      font-size: 14px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-title {
+      font-size: 20px;
+      line-height: 22.2px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-body {
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    #shopify-section-{{ section.id }} .xpr-review-media__item {
+      width: 71px;
+      height: 71px;
+      flex-basis: 71px;
+    }
+  }
+</style>
+
+<div
+  id="xstrape-product-reviews-{{ section.id }}"
+  {% render 'section-properties', class: 'xstrape-product-reviews' %}
+  data-xstrape-product-reviews
+>
+  <div class="xpr-container">
+    <div class="xpr-head">
+      <div class="xpr-head__copy">
+        <div class="xpr-title-line">
+          {%- if section.settings.heading != blank -%}
+            <h2 class="xpr-heading">{{ section.settings.heading | escape }}</h2>
+          {%- endif -%}
+
+          <div class="xpr-heading-meta">
+            <span class="xpr-stars" aria-label="{{ average_rating }} out of 5 stars" aria-hidden="true">
+              {%- for i in (1..5) -%}
+                {%- liquid
+                  assign star_start = i | minus: 1 | times: 100
+                  assign star_fill = average_rating_fill | minus: star_start
+                  if star_fill > 100
+                    assign star_fill = 100
+                  elsif star_fill < 0
+                    assign star_fill = 0
+                  endif
+                -%}
+                <span class="xpr-star-icon" style="--xpr-fill: {{ star_fill }}%;"></span>
+              {%- endfor -%}
+            </span>
+            <span class="xpr-heading-meta__count">{{ total_reviews }} {{ section.settings.review_count_label | escape }}</span>
+          </div>
+        </div>
+
+        {%- if section.settings.recommendation_text != blank -%}
+          <p class="xpr-recommendation">
+            {{ recommendation_percent }}% {{ section.settings.recommendation_text | escape }}
+          </p>
+        {%- endif -%}
+      </div>
+
+      {%- if section.settings.show_media_strip -%}
+        <div class="xpr-head__media">
+          <div class="xpr-media-strip" aria-label="{{ section.settings.media_heading | default: 'Customer review media' | escape }}">
+            {%- assign media_rendered = 0 -%}
+
+            {%- for block in media_blocks -%}
+              {%- if media_rendered < section.settings.media_limit and block.settings.image != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb" {{ block.shopify_attributes }}>
+                  {{ block.settings.image | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                </div>
+              {%- elsif media_rendered < section.settings.media_limit and block.settings.video_url != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb" {{ block.shopify_attributes }}>
+                  {{ block.settings.video_url | external_video_tag }}
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+
+            {%- for block in review_blocks -%}
+              {%- if media_rendered < section.settings.media_limit and block.settings.image_1 != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb">
+                  {{ block.settings.image_1 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                </div>
+              {%- endif -%}
+              {%- if media_rendered < section.settings.media_limit and block.settings.image_2 != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb">
+                  {{ block.settings.image_2 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                </div>
+              {%- endif -%}
+              {%- if media_rendered < section.settings.media_limit and block.settings.image_3 != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb">
+                  {{ block.settings.image_3 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                </div>
+              {%- endif -%}
+              {%- if media_rendered < section.settings.media_limit and block.settings.image_4 != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb">
+                  {{ block.settings.image_4 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                </div>
+              {%- endif -%}
+              {%- if media_rendered < section.settings.media_limit and block.settings.video_url != blank -%}
+                {%- assign media_rendered = media_rendered | plus: 1 -%}
+                <div class="xpr-media-thumb">
+                  {{ block.settings.video_url | external_video_tag }}
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+
+            {%- if section.settings.media_more_label != blank -%}
+              {%- assign media_more_parts = section.settings.media_more_label | escape | split: ' ' -%}
+              <div class="xpr-media-more">
+                {%- for media_more_part in media_more_parts -%}
+                  {%- unless forloop.first -%}<br>{%- endunless -%}
+                  {{- media_more_part -}}
+                {%- endfor -%}
+              </div>
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endif -%}
+    </div>
+
+    {%- if section.settings.show_summary and section.settings.summary_note != blank -%}
+      <div class="xpr-summary">
+        {%- if section.settings.summary_heading != blank -%}
+          <h3 class="xpr-summary__heading">{{ section.settings.summary_heading | escape }}</h3>
+        {%- endif -%}
+        <div class="xpr-summary__body">{{ section.settings.summary_note }}</div>
+        {%- if section.settings.summary_caption != blank -%}
+          <div class="xpr-summary__caption">{{ section.settings.summary_caption | escape }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    {%- if section.settings.list_heading != blank or section.settings.sort_label != blank -%}
+      <div class="xpr-toolbar">
+        {%- if section.settings.list_heading != blank -%}
+          <div class="xpr-toolbar__title">{{ section.settings.list_heading | escape }}</div>
+        {%- endif -%}
+        {%- if section.settings.sort_label != blank -%}
+          <div class="xpr-toolbar__pill">{{ section.settings.sort_label | escape }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    {%- if review_blocks.size > 0 -%}
+      <div class="xpr-list" data-xpr-list>
+        {%- for block in review_blocks -%}
+          {%- liquid
+            assign media_count = 0
+            if block.settings.image_1 != blank
+              assign media_count = media_count | plus: 1
+            endif
+            if block.settings.image_2 != blank
+              assign media_count = media_count | plus: 1
+            endif
+            if block.settings.image_3 != blank
+              assign media_count = media_count | plus: 1
+            endif
+            if block.settings.image_4 != blank
+              assign media_count = media_count | plus: 1
+            endif
+            if block.settings.video_url != blank
+              assign media_count = media_count | plus: 1
+            endif
+            assign media_columns = media_count
+            if media_columns > 4
+              assign media_columns = 4
+            endif
+          -%}
+
+          <article
+            class="xpr-review-row"
+            data-xpr-card
+            {% if forloop.index > section.settings.initial_visible_reviews %}hidden{% endif %}
+            {{ block.shopify_attributes }}
+          >
+            <div class="xpr-review-content">
+              <div class="xpr-review-topline">
+                <div class="xpr-stars" aria-label="{{ block.settings.rating }} out of 5 stars" aria-hidden="true">
+                  {%- for i in (1..5) -%}
+                    <span class="xpr-star-icon" style="--xpr-fill: {%- if i <= block.settings.rating -%}100{%- else -%}0{%- endif -%}%;"></span>
+                  {%- endfor -%}
+                </div>
+                {%- if block.settings.date != blank -%}
+                  <div class="xpr-review-date">{{ block.settings.date | escape }}</div>
+                {%- endif -%}
+              </div>
+
+              {%- if block.settings.title != blank -%}
+                <h3 class="xpr-review-title">{{ block.settings.title | escape }}</h3>
+              {%- endif -%}
+
+              {%- if block.settings.body != blank -%}
+                <div class="xpr-review-body">{{ block.settings.body }}</div>
+              {%- endif -%}
+
+              {%- if media_count > 0 -%}
+                <div class="xpr-review-media" style="--xpr-media-count: {{ media_columns }};">
+                  {%- if block.settings.image_1 != blank -%}
+                    <div class="xpr-review-media__item">
+                      {{ block.settings.image_1 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                    </div>
+                  {%- endif -%}
+                  {%- if block.settings.image_2 != blank -%}
+                    <div class="xpr-review-media__item">
+                      {{ block.settings.image_2 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                    </div>
+                  {%- endif -%}
+                  {%- if block.settings.image_3 != blank -%}
+                    <div class="xpr-review-media__item">
+                      {{ block.settings.image_3 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                    </div>
+                  {%- endif -%}
+                  {%- if block.settings.image_4 != blank -%}
+                    <div class="xpr-review-media__item">
+                      {{ block.settings.image_4 | image_url: width: 420 | image_tag: loading: 'lazy', sizes: '71px', widths: '142,284,420' }}
+                    </div>
+                  {%- endif -%}
+                  {%- if block.settings.video_url != blank -%}
+                    <div class="xpr-review-media__item">
+                      {{ block.settings.video_url | external_video_tag }}
+                    </div>
+                  {%- endif -%}
+                </div>
+              {%- endif -%}
+
+              <div class="xpr-review-meta">
+                {%- if block.settings.author != blank -%}
+                  <span>{{ block.settings.author | escape }}</span>
+                {%- endif -%}
+                {%- if block.settings.verified -%}
+                  <span>{{ section.settings.verified_label | escape }}</span>
+                {%- endif -%}
+                {%- if block.settings.tag != blank -%}
+                  <span class="xpr-tag">{{ block.settings.tag | escape }}</span>
+                {%- endif -%}
+              </div>
+            </div>
+          </article>
+        {%- endfor -%}
+      </div>
+
+      {%- if review_blocks.size > section.settings.initial_visible_reviews -%}
+        <button class="xpr-load-more is-visible" type="button" data-xpr-load-more>
+          {{ section.settings.load_more_text | escape }}
+        </button>
+      {%- endif -%}
+    {%- else -%}
+      <div class="xpr-empty">{{ section.settings.empty_text | escape }}</div>
+    {%- endif -%}
+  </div>
+</div>
+
+<script>
+  (() => {
+    const root = document.getElementById({{ 'xstrape-product-reviews-' | append: section.id | json }});
+    if (!root) return;
+
+    const scrollToReviews = (event) => {
+      const trigger = event.target.closest('a[href^="#pm-reviews-anchor-"], button[data-anchor^="#pm-reviews-anchor-"], [data-scroll-to-reviews]');
+      if (!trigger) return;
+
+      event.preventDefault();
+      root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    document.addEventListener('click', scrollToReviews);
+
+    const loadMore = root.querySelector('[data-xpr-load-more]');
+    if (loadMore) {
+      loadMore.addEventListener('click', () => {
+        root.querySelectorAll('[data-xpr-card][hidden]').forEach((card) => card.removeAttribute('hidden'));
+        loadMore.classList.remove('is-visible');
+      });
+    }
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "产品评论（可编辑评论和图片）",
+  "tag": "section",
+  "class": "shopify-section--xstrape-product-reviews",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "full_width",
+      "label": "全宽显示",
+      "default": true
+    },
+    {
+      "type": "paragraph",
+      "content": "评论文字、日期、星级和评论图片，请在本模块下面的「评论（文字 + 图片）」区块里编辑。点击「添加区块」可以新增评论；图片 1-4 会显示在评论中，也会自动进入右侧顶部图片条。"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "标题",
+      "default": "Reviews"
+    },
+    {
+      "type": "text",
+      "id": "average_rating",
+      "label": "平均评分",
+      "default": "4.8"
+    },
+    {
+      "type": "number",
+      "id": "review_count",
+      "label": "备用评论总数",
+      "info": "产品页会自动使用和标题下方一致的随机评论数；这个数字只在非产品页没有 product 对象时使用。",
+      "default": 127
+    },
+    {
+      "type": "text",
+      "id": "review_count_label",
+      "label": "评论数量后缀",
+      "default": "Reviews"
+    },
+    {
+      "type": "range",
+      "id": "recommendation_percent",
+      "label": "推荐百分比",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 99
+    },
+    {
+      "type": "text",
+      "id": "recommendation_text",
+      "label": "推荐说明",
+      "default": "of reviewers would recommend this product to a friend."
+    },
+    {
+      "type": "header",
+      "content": "媒体区域"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_media_strip",
+      "label": "显示评论图片/视频横条",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "media_heading",
+      "label": "媒体区域标题",
+      "default": "Customer photos & videos"
+    },
+    {
+      "type": "text",
+      "id": "media_count",
+      "label": "媒体数量文字",
+      "default": "Add your own review media"
+    },
+    {
+      "type": "text",
+      "id": "media_more_label",
+      "label": "最后一张覆盖文字",
+      "default": "More"
+    },
+    {
+      "type": "range",
+      "id": "media_limit",
+      "label": "媒体最多展示数量",
+      "min": 4,
+      "max": 20,
+      "step": 1,
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "评论摘要"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_summary",
+      "label": "显示摘要",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "summary_heading",
+      "label": "摘要标题",
+      "default": "What Customers Are Saying"
+    },
+    {
+      "type": "richtext",
+      "id": "summary_note",
+      "label": "摘要内容",
+      "default": "<p>Customers love the secure fit, soft feel, and everyday durability.</p>"
+    },
+    {
+      "type": "text",
+      "id": "summary_caption",
+      "label": "摘要脚注",
+      "default": "Summary from customer reviews."
+    },
+    {
+      "type": "header",
+      "content": "评论列表"
+    },
+    {
+      "type": "text",
+      "id": "list_heading",
+      "label": "列表标题",
+      "default": "Customer Reviews"
+    },
+    {
+      "type": "text",
+      "id": "sort_label",
+      "label": "排序文字",
+      "default": "Most Recent"
+    },
+    {
+      "type": "range",
+      "id": "initial_visible_reviews",
+      "label": "默认展示评论数",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 6
+    },
+    {
+      "type": "text",
+      "id": "load_more_text",
+      "label": "展开按钮文字",
+      "default": "Show More"
+    },
+    {
+      "type": "text",
+      "id": "verified_label",
+      "label": "已验证文字",
+      "default": "Verified buyer"
+    },
+    {
+      "type": "text",
+      "id": "empty_text",
+      "label": "空状态文字",
+      "default": "No Reviews Yet"
+    },
+    {
+      "type": "header",
+      "content": "颜色"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "背景颜色",
+      "default": "#f3f3f3"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "标签背景",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "文字颜色",
+      "default": "#111111"
+    },
+    {
+      "type": "color",
+      "id": "muted_text_color",
+      "label": "辅助文字颜色",
+      "default": "#626262"
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "星星颜色",
+      "default": "#111111"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "评论（文字 + 图片）",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "在这里修改一条评论。标题、内容、日期、星级都会显示在评论列表里；图片 1-4 会显示在这条评论下方。"
+        },
+        {
+          "type": "header",
+          "content": "评论内容"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "客户名称",
+          "default": "Alex M."
+        },
+        {
+          "type": "checkbox",
+          "id": "verified",
+          "label": "显示已验证",
+          "default": true
+        },
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "星级",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "评论标题",
+          "default": "Secure and comfortable"
+        },
+        {
+          "type": "richtext",
+          "id": "body",
+          "label": "评论内容",
+          "default": "<p>The band feels solid without being stiff, and it stays comfortable through a full day of wear.</p>"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "标签",
+          "default": "Daily wear"
+        },
+        {
+          "type": "text",
+          "id": "date",
+          "label": "日期",
+          "default": "Jun 2026"
+        },
+        {
+          "type": "header",
+          "content": "评论图片（最多 4 张）"
+        },
+        {
+          "type": "paragraph",
+          "content": "上传后会显示在这条评论下面；顶部右侧图片条会优先读取这些评论图片。"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1",
+          "label": "评论图片 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2",
+          "label": "评论图片 2"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_3",
+          "label": "评论图片 3"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_4",
+          "label": "评论图片 4"
+        },
+        {
+          "type": "video_url",
+          "id": "video_url",
+          "label": "视频链接",
+          "accept": ["youtube", "vimeo"]
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "name": "顶部图片（仅图片条）",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "这个区块只用于顶部右侧图片条，不会生成一条评论。需要给某条评论加图，请编辑「评论（文字 + 图片）」区块里的评论图片。"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "顶部图片"
+        },
+        {
+          "type": "video_url",
+          "id": "video_url",
+          "label": "视频链接",
+          "accept": ["youtube", "vimeo"]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "产品评论",
+      "blocks": [
+        {
+          "type": "review",
+          "settings": {
+            "author": "Alex M.",
+            "title": "Secure and comfortable",
+            "body": "<p>The band feels solid without being stiff, and it stays comfortable through a full day of wear.</p>",
+            "tag": "Daily wear",
+            "date": "Jun 2026"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "author": "Jordan K.",
+            "title": "Great for workouts",
+            "body": "<p>Lightweight, easy to clean, and the fit feels stable even when moving quickly.</p>",
+            "tag": "Exercise",
+            "date": "May 2026"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "author": "Taylor S.",
+            "title": "Looks sharp",
+            "body": "<p>It has a clean look that works with casual clothes and office days. The material feels premium.</p>",
+            "tag": "Everyday",
+            "date": "May 2026"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

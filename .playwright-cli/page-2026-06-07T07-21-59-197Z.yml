@@ -1,0 +1,668 @@
+- generic [active] [ref=e1]:
+  - region "We respect your privacy":
+    - generic [ref=e2]:
+      - generic [ref=e3]:
+        - text: This website uses cookies to ensure you get the best experience.
+        - link "Learn more" [ref=e4] [cursor=pointer]:
+          - /url: https://nomadgoods.com/pages/privacy
+        - text: "|"
+        - link "Google's Privacy Terms" [ref=e5] [cursor=pointer]:
+          - /url: https://business.safety.google/privacy/
+      - generic [ref=e6]:
+        - button "Preferences" [ref=e7] [cursor=pointer]
+        - button "Accept" [ref=e8] [cursor=pointer]
+  - generic [ref=e9]:
+    - generic:
+      - link "Skip to main content" [ref=e10] [cursor=pointer]:
+        - /url: "#main-content"
+      - link "Skip to footer" [ref=e11] [cursor=pointer]:
+        - /url: "#footer"
+    - banner [ref=e15]:
+      - generic [ref=e17]:
+        - link "home" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+        - navigation "Primary" [ref=e25]:
+          - button "Go to Best Sellers" [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]: Best Sellers
+          - button "Go to Cases" [ref=e28] [cursor=pointer]:
+            - generic [ref=e29]: Cases
+          - button "Go to Apple Watch" [ref=e30] [cursor=pointer]:
+            - generic [ref=e31]: Apple Watch
+          - button "Go to Charging" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: Charging
+          - button "Go to Tracking & Wallets" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: Tracking & Wallets
+          - button "Go to More Gear" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]: More Gear
+          - button "Go to Sale" [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: Sale
+        - list [ref=e40]:
+          - listitem [ref=e41]:
+            - button "Locale selector" [ref=e44] [cursor=pointer]:
+              - img "US" [ref=e45]
+              - img
+          - listitem [ref=e49]:
+            - button "Notification" [ref=e50] [cursor=pointer]:
+              - img [ref=e51]
+              - generic [ref=e54]: "3"
+          - listitem [ref=e55]:
+            - link "Go to account page" [ref=e56] [cursor=pointer]:
+              - /url: https://account.nomadgoods.com
+              - img [ref=e57]
+          - listitem [ref=e60]:
+            - button "Search" [ref=e61] [cursor=pointer]:
+              - img [ref=e62]
+          - listitem [ref=e64]:
+            - button "Cart drawer" [ref=e65] [cursor=pointer]:
+              - img [ref=e66]
+    - main [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e75]:
+              - button [ref=e76]:
+                - button [ref=e77]:
+                  - img [ref=e80]
+              - button [ref=e81]:
+                - button [ref=e82]:
+                  - img [ref=e85]
+              - button [ref=e86]:
+                - generic [ref=e89]:
+                  - generic [ref=e90]:
+                    - img [ref=e91]
+                    - img [ref=e93]
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                  - region
+              - button [ref=e96]:
+                - button [ref=e97]:
+                  - img [ref=e100]
+              - button [ref=e101]:
+                - button [ref=e102]:
+                  - img [ref=e105]
+              - button [ref=e106]:
+                - button [ref=e107]:
+                  - img [ref=e110]
+              - button [ref=e111]:
+                - button [ref=e112]:
+                  - img [ref=e115]
+              - button [ref=e116]:
+                - button [ref=e117]:
+                  - img [ref=e120]
+              - button [ref=e121]:
+                - button [ref=e122]:
+                  - img [ref=e125]
+              - button [ref=e126]:
+                - button [ref=e127]:
+                  - img [ref=e130]
+              - button [ref=e131]:
+                - button [ref=e132]:
+                  - img [ref=e135]
+              - button [ref=e136]:
+                - button [ref=e137]:
+                  - img [ref=e140]
+            - generic [ref=e141]:
+              - generic [ref=e142]:
+                - button [ref=e143] [cursor=pointer]:
+                  - img [ref=e145]
+                - button [ref=e146] [cursor=pointer]:
+                  - img [ref=e148]
+                - button [ref=e149] [cursor=pointer]
+                - button [ref=e151] [cursor=pointer]:
+                  - img [ref=e153]
+                - button [ref=e154] [cursor=pointer]:
+                  - img [ref=e156]
+                - button [ref=e157] [cursor=pointer]:
+                  - img [ref=e159]
+                - button [ref=e160] [cursor=pointer]:
+                  - img [ref=e162]
+                - button [ref=e163] [cursor=pointer]:
+                  - img [ref=e165]
+                - button [ref=e166] [cursor=pointer]:
+                  - img [ref=e168]
+                - button [ref=e169] [cursor=pointer]:
+                  - img [ref=e171]
+                - button [ref=e172] [cursor=pointer]:
+                  - img [ref=e174]
+                - button [ref=e175] [cursor=pointer]:
+                  - img [ref=e177]
+              - navigation:
+                - button "Next" [ref=e178] [cursor=pointer]:
+                  - img [ref=e179]
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - button "Rated 4.7 out of 5 stars. Read reviews" [ref=e185] [cursor=pointer]:
+                - paragraph [ref=e192]:
+                  - generic [ref=e193]: 5025 Reviews
+              - generic [ref=e194]:
+                - heading "Sport Band" [level=1] [ref=e195]
+                - strong [ref=e197]:
+                  - generic "Price $59" [ref=e198]: $59
+              - heading "Built to handle every challenge, Sport Band's streamlined design and waterproof FKM keep your Apple Watch secure and comfortable on your wrist." [level=5] [ref=e199]
+              - generic [ref=e200]:
+                - generic [ref=e202]:
+                  - generic [ref=e203]: Size
+                  - generic [ref=e205]:
+                    - button "Ultra / 46mm" [ref=e206] [cursor=pointer]:
+                      - paragraph [ref=e207]: Ultra / 46mm
+                    - separator [ref=e208]
+                    - generic [ref=e209]:
+                      - button "Ultra / 46mm" [ref=e210] [cursor=pointer]:
+                        - paragraph [ref=e211]: Ultra / 46mm
+                      - button "41mm / 42mm" [ref=e212] [cursor=pointer]:
+                        - paragraph [ref=e213]: 41mm / 42mm
+                - generic [ref=e214]:
+                  - generic [ref=e215]:
+                    - text: Color
+                    - generic [ref=e216]: ": Black"
+                  - list [ref=e218]:
+                    - link "Black" [ref=e219] [cursor=pointer]:
+                      - /url: /products/sport-band-black
+                      - paragraph [ref=e222]: Black
+                    - link "Ultra Orange" [ref=e223] [cursor=pointer]:
+                      - /url: /products/sport-band-ultra-orange
+                      - paragraph [ref=e226]: Ultra Orange
+                    - link "Atlantic Blue" [ref=e227] [cursor=pointer]:
+                      - /url: /products/sport-band-atlantic-blue
+                      - paragraph [ref=e230]: Atlantic Blue
+                    - link "Naval Blue" [ref=e231] [cursor=pointer]:
+                      - /url: /products/sport-band-naval
+                      - paragraph [ref=e234]: Naval Blue
+                    - link "Marine Blue" [ref=e235] [cursor=pointer]:
+                      - /url: /products/sport-band-marine-blue
+                      - paragraph [ref=e238]: Marine Blue
+                    - link "Ash Green" [ref=e239] [cursor=pointer]:
+                      - /url: /products/sport-band-ash-green
+                      - paragraph [ref=e242]: Ash Green
+                    - link "Coastal Rock" [ref=e243] [cursor=pointer]:
+                      - /url: /products/sport-band-coastal-rock
+                      - paragraph [ref=e246]: Coastal Rock
+                    - link "Stone" [ref=e247] [cursor=pointer]:
+                      - /url: /products/sport-band-stone
+                      - paragraph [ref=e250]: Stone
+                    - link "Lunar Gray" [ref=e251] [cursor=pointer]:
+                      - /url: /products/sport-band-lunar-gray
+                      - paragraph [ref=e254]: Lunar Gray
+                    - link "Glow 2.0" [ref=e255] [cursor=pointer]:
+                      - /url: /products/sport-band-glow-2
+                      - paragraph [ref=e258]: Glow 2.0
+              - generic [ref=e259]:
+                - generic [ref=e260]:
+                  - button "add to cart" [ref=e262] [cursor=pointer]: Add to Cart
+                  - button "add to cart" [ref=e265] [cursor=pointer]:
+                    - generic [ref=e266]: Buy Open Box
+                    - button "tooltip" [ref=e268]:
+                      - img [ref=e269]
+                    - generic [ref=e276]: $47
+                - paragraph [ref=e278]:
+                  - text: Free Shipping $50+ |
+                  - link "2 Year Extended Warranty" [ref=e279] [cursor=pointer]:
+                    - /url: https://nomadgoods.com/pages/support?hcUrl=%2Fen-US%2Fruyhusvybz-139894
+            - list [ref=e281]:
+              - listitem [ref=e282]:
+                - button "Overview" [ref=e283] [cursor=pointer]:
+                  - generic [ref=e284]: Overview
+                - list [ref=e286]:
+                  - listitem [ref=e287]: FKM fluoroelastomer rubber
+                  - listitem [ref=e288]: 100% waterproof
+                  - listitem [ref=e289]: Interior ventilation channels
+                  - listitem [ref=e290]: Custom aluminum closure pin
+                  - listitem [ref=e291]: Designed for Apple Watch Ultra 1-3, Series 1-11, and SE
+                  - listitem [ref=e292]:
+                    - link "More Info" [ref=e293] [cursor=pointer]:
+                      - /url: "#tech"
+            - generic [ref=e294]:
+              - heading "Others Like You Also Bought:" [level=3] [ref=e295]
+              - generic [ref=e296]:
+                - generic [ref=e297]:
+                  - img "The Nomad Sport Case - iPhone 16 Pro | Black is a protective TPU bumper case, shown on an iPhone 16 Pro with three rear cameras and a side button against a plain white background." [ref=e298]
+                  - generic [ref=e299]:
+                    - generic [ref=e300]:
+                      - generic [ref=e301]:
+                        - generic [ref=e302]: iPhone 16 Pro
+                        - paragraph [ref=e305]: Vulcan Black Case
+                      - strong [ref=e307]:
+                        - generic "Price $49" [ref=e308]: $49
+                    - button "add to cart" [ref=e311] [cursor=pointer]: +
+                  - link "Link to sport-case-black-iphone-16-pro" [ref=e312] [cursor=pointer]:
+                    - /url: /products/sport-case-black-iphone-16-pro
+                - generic [ref=e313]:
+                  - img "The Nomad Sport Case for iPhone 16 Pro Max in Black, with MagSafe support, showcases a triple-lens camera as it stands upright against a simple, light background." [ref=e314]
+                  - generic [ref=e315]:
+                    - generic [ref=e316]:
+                      - generic [ref=e317]:
+                        - generic [ref=e318]: iPhone 16 Pro Max
+                        - paragraph [ref=e321]: Vulcan Black Case
+                      - generic [ref=e322]:
+                        - strong [ref=e323]:
+                          - generic "Discounted price $34" [ref=e324]: $34
+                        - generic "Original price $49" [ref=e325]: $49
+                    - button "add to cart" [ref=e328] [cursor=pointer]: +
+                  - link "Link to sport-case-black-iphone-16-pro-max" [ref=e329] [cursor=pointer]:
+                    - /url: /products/sport-case-black-iphone-16-pro-max
+        - generic [ref=e331]:
+          - generic [ref=e332] [cursor=pointer]: Overview
+          - button "More Info" [ref=e333] [cursor=pointer]
+          - button "Size Chart" [ref=e334] [cursor=pointer]
+          - button "FAQ" [ref=e335] [cursor=pointer]
+      - generic [ref=e336]:
+        - heading "Keep Exploring" [level=2] [ref=e337]
+        - list [ref=e338]:
+          - listitem [ref=e339]:
+            - generic [ref=e340]:
+              - button "Go to /products/sport-band-ultra-orange" [ref=e341] [cursor=pointer]:
+                - generic [ref=e342]:
+                  - img [ref=e343]
+                  - img "Back view of the Sport Band for Apple Watch in Ultra Orange, showing the interior ventilation channels and closure mechanism" [ref=e344]
+              - generic [ref=e345]:
+                - generic [ref=e346]:
+                  - button "Go to /products/sport-band-ultra-orange" [ref=e347] [cursor=pointer]:
+                    - heading "Sport Band" [level=2] [ref=e348]
+                  - button "Waterproof" [ref=e349] [cursor=pointer]:
+                    - paragraph [ref=e350]: Waterproof
+                - generic [ref=e352]:
+                  - button "tooltip" [ref=e355] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e357]
+                  - button "tooltip" [ref=e360] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e362]
+                  - button "tooltip" [ref=e365] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e367]
+                  - button "tooltip" [ref=e370] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e372]
+                  - button "tooltip" [ref=e375] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e377]
+                  - button "tooltip" [ref=e380] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e382]
+                  - button "tooltip" [ref=e385] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e387]
+                  - button "tooltip" [ref=e390] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e392]
+                  - button "tooltip" [ref=e395] [cursor=pointer]:
+                    - link "change link toWaterproof" [ref=e397]
+                  - button "tooltip" [ref=e400] [cursor=pointer]:
+                    - link "change link toWaterproof | Limited Edition" [ref=e402]
+          - listitem [ref=e403]:
+            - generic [ref=e404]:
+              - button "Go to /products/active-band-pro-heinen-leather-black-black-hardware" [ref=e405] [cursor=pointer]:
+                - generic [ref=e406]:
+                  - img [ref=e407]
+                  - img "The Nomad Active Band Pro (46mm/49mm) pairs black hardware with a black Active Leather strap. Its rectangular smartwatch face displays time, date, weather, fitness stats, and activity graphs, and is marked Waterproof in the corner." [ref=e408]
+              - generic [ref=e409]:
+                - generic [ref=e410]:
+                  - button "Go to /products/active-band-pro-heinen-leather-black-black-hardware" [ref=e411] [cursor=pointer]:
+                    - heading "Active Band Pro" [level=2] [ref=e412]
+                  - button "Apple Watch | Active Leather" [ref=e413] [cursor=pointer]:
+                    - paragraph [ref=e414]: Apple Watch | Active Leather
+                - generic [ref=e416]:
+                  - button "tooltip" [ref=e419] [cursor=pointer]:
+                    - link "change link toApple Watch | Active Leather" [ref=e421]
+                  - button "tooltip" [ref=e424] [cursor=pointer]:
+                    - link "change link toApple Watch | Active Leather" [ref=e426]
+      - generic [ref=e428]:
+        - banner
+      - banner [ref=e431]
+      - banner [ref=e437]:
+        - generic [ref=e442]:
+          - heading "Workout Ready" [level=2] [ref=e443]
+          - heading "Sport Band keeps weight low and ventilation high. Channels in the bottom of the band and full-length adjustment holes offer remarkable breathability and flexibility." [level=6] [ref=e444]
+      - banner [ref=e447]
+      - banner [ref=e452]:
+        - generic [ref=e457]:
+          - heading "Pin & Tuck Closure" [level=2] [ref=e458]
+          - heading "Sport Band is finished with a pin-and-tuck closure mechanism that is both slim and secure. The aluminum pin latches through the band while the tail end tucks neatly against your wrist." [level=6] [ref=e459]
+      - banner [ref=e462]:
+        - generic [ref=e467]:
+          - heading "High Performance" [level=2] [ref=e468]
+          - heading "Built with lightweight FKM for optimal comfort and durability, Sport Band seamlessly contours to your wrist. Its innovative design, featuring ventilation channels and full-length adjustable holes, makes it the ultimate sport companion." [level=6] [ref=e469]
+      - banner [ref=e472]
+      - banner [ref=e477]:
+        - generic [ref=e482]:
+          - heading "Bold Design" [level=2] [ref=e483]
+          - heading "The band’s sporty aesthetic and thoughtful details combine for an attractive, understated look. The FKM features a subtle microtexture, giving it a smooth, cloud-like feel." [level=6] [ref=e484]
+      - banner [ref=e487]
+      - generic [ref=e491]:
+        - banner
+      - list [ref=e493]:
+        - listitem [ref=e494]:
+          - button "More Info" [ref=e495] [cursor=pointer]:
+            - generic [ref=e496]: More Info
+          - list [ref=e498]:
+            - listitem [ref=e499]:
+              - generic [ref=e500]: Materials
+              - list [ref=e501]:
+                - listitem [ref=e502]: Compression-molded FKM
+                - listitem [ref=e503]: Aluminum closure pin
+            - listitem [ref=e504]:
+              - generic [ref=e505]: Technical
+              - list [ref=e506]:
+                - listitem [ref=e507]: Waterproof
+                - listitem [ref=e508]: Resists a 5-20kgf lateral slide-out force when installed in Apple Watch
+                - listitem [ref=e509]: 21.5mm wide at the center of the band
+            - listitem [ref=e510]:
+              - generic [ref=e511]: Compatibility
+              - list [ref=e512]:
+                - listitem [ref=e513]: Compatible with Apple Watch 49mm, 46mm, 45mm, 44mm, and 42mm (Ultra 1-3, Series 1-11, and SE)
+                - listitem [ref=e514]: Band is one size fits most
+                - listitem [ref=e515]: For Ultra watches, wrist range is 160mm to 195mm
+                - listitem [ref=e516]: For non-Ultra watches, wrist range is 160mm to 193mm
+                - listitem [ref=e517]: 93mm length (pin side) and 135mm length (adjustment side)
+        - listitem [ref=e518]:
+          - button "Size Chart" [ref=e519] [cursor=pointer]:
+            - generic [ref=e520]: Size Chart
+          - table [ref=e522]:
+            - rowgroup [ref=e523]:
+              - row "Your Apple Watch Series Your Apple Watch Size Compatible Nomad Band Size" [ref=e524]:
+                - columnheader "Your Apple Watch Series" [ref=e525]
+                - columnheader "Your Apple Watch Size" [ref=e526]
+                - columnheader "Compatible Nomad Band Size" [ref=e527]
+            - rowgroup [ref=e528]:
+              - row "Ultra 1-3 49mm Ultra / 46mm" [ref=e529]:
+                - cell "Ultra 1-3" [ref=e530]
+                - cell "49mm" [ref=e531]
+                - cell "Ultra / 46mm" [ref=e532]
+              - row "Series 10 & 11 46mm Ultra / 46mm" [ref=e533]:
+                - cell "Series 10 & 11" [ref=e534]
+                - cell "46mm" [ref=e535]
+                - cell "Ultra / 46mm" [ref=e536]
+              - row "42mm 41mm / 42mm" [ref=e537]:
+                - cell [ref=e538]
+                - cell "42mm" [ref=e539]
+                - cell "41mm / 42mm" [ref=e540]
+              - row "Series 7-9 45mm Ultra / 46mm" [ref=e541]:
+                - cell "Series 7-9" [ref=e542]
+                - cell "45mm" [ref=e543]
+                - cell "Ultra / 46mm" [ref=e544]
+              - row "41mm 41mm / 42mm" [ref=e545]:
+                - cell [ref=e546]
+                - cell "41mm" [ref=e547]
+                - cell "41mm / 42mm" [ref=e548]
+              - row "SE 1-3 44mm Ultra / 46mm" [ref=e549]:
+                - cell "SE 1-3" [ref=e550]
+                - cell "44mm" [ref=e551]
+                - cell "Ultra / 46mm" [ref=e552]
+              - row "40mm 41mm / 42mm" [ref=e553]:
+                - cell [ref=e554]
+                - cell "40mm" [ref=e555]
+                - cell "41mm / 42mm" [ref=e556]
+              - row "Series 4-6 44mm Ultra / 46mm" [ref=e557]:
+                - cell "Series 4-6" [ref=e558]
+                - cell "44mm" [ref=e559]
+                - cell "Ultra / 46mm" [ref=e560]
+              - row "40mm 41mm / 42mm" [ref=e561]:
+                - cell [ref=e562]
+                - cell "40mm" [ref=e563]
+                - cell "41mm / 42mm" [ref=e564]
+              - row "Series 1-3 42mm Ultra / 46mm" [ref=e565]:
+                - cell "Series 1-3" [ref=e566]
+                - cell "42mm" [ref=e567]
+                - cell "Ultra / 46mm" [ref=e568]
+              - row "38mm 41mm / 42mm" [ref=e569]:
+                - cell [ref=e570]
+                - cell "38mm" [ref=e571]
+                - cell "41mm / 42mm" [ref=e572]
+        - listitem [ref=e573]:
+          - button "FAQ" [ref=e574] [cursor=pointer]:
+            - generic [ref=e575]: FAQ
+          - list [ref=e577]:
+            - listitem [ref=e578]:
+              - generic [ref=e579]: Does Sport Band work with all versions of the Apple Watch?
+              - generic [ref=e580]: Yes, it works with Apple Watch Ultra 1, Ultra 2, Ultra 3, Series 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 & SE.
+            - listitem [ref=e581]:
+              - generic [ref=e582]: How do I install Sport Band on Apple Watch Ultra?
+              - generic [ref=e583]: When installing Sport Band on Apple Watch Ultra, be sure to press down on the center lug latch while sliding the band into the channel.
+              - iframe [ref=e584]:
+                - generic [active] [ref=f2e1]:
+                  - generic "YouTube 视频播放器" [ref=f2e3]
+                  - generic [ref=f2e5]:
+                    - generic:
+                      - generic:
+                        - button "播放视频" [ref=f2e10] [cursor=pointer]
+                        - button "隐藏播放器控件" [ref=f2e12] [cursor=pointer]
+                        - generic [ref=f2e14]:
+                          - generic [ref=f2e19]:
+                            - generic [ref=f2e20]:
+                              - link "How do I install my band on Apple Watch Ultra?" [ref=f2e21] [cursor=pointer]:
+                                - /url: https://www.youtube.com/watch?v=PXCcAPSlPCQ
+                              - link "Nomad" [ref=f2e22] [cursor=pointer]:
+                                - /url: /channel/UCBRDfg3QmXub3xEfCXFrFbg
+                                - generic [ref=f2e23]: Nomad
+                            - generic [ref=f2e24]:
+                              - button [ref=f2e25] [cursor=pointer]
+                              - generic [ref=f2e27]:
+                                - generic: Nomad
+                                - generic: 1.1万位订阅者
+                          - generic [ref=f2e28]:
+                            - button "分享" [ref=f2e31] [cursor=pointer]:
+                              - generic [ref=f2e35]:
+                                - img
+                            - link "在 YouTube 上观看" [ref=f2e42] [cursor=pointer]:
+                              - /url: https://www.youtube.com/watch?v=PXCcAPSlPCQ
+                              - generic [ref=f2e45]:
+                                - text: 前往平台观看：
+                                - img [ref=f2e47]:
+                                  - generic [ref=f2e49]:
+                                    - img
+            - listitem [ref=e585]:
+              - generic [ref=e586]: What is FKM rubber?
+              - generic [ref=e587]: Sport Band is made of durable FKM so you can give it a good scrub with a sponge and dish soap. If it has a particularly stubborn stain, gently buff it with a Clorox wipe or Magic Eraser!
+            - listitem [ref=e588]:
+              - generic [ref=e589]: Is it OK to swim with this band?
+              - generic [ref=e590]: Yes, both the band and the aluminum pin are fully waterproof and do not require special care.
+            - listitem [ref=e591]:
+              - generic [ref=e592]: More questions?
+              - generic [ref=e593]:
+                - text: Check out the product guide
+                - link "here" [ref=e594] [cursor=pointer]:
+                  - /url: https://nomadgoods.com/pages/support?hcUrl=%2Fen-US%2Fsport-band-265697
+                - text: .
+      - generic [ref=e596]:
+        - generic [ref=e597]:
+          - generic [ref=e598]:
+            - generic [ref=e599]:
+              - generic [ref=e600]:
+                - heading "Reviews" [level=2] [ref=e601]
+                - button "Rated 4.7 out of 5 stars. Read reviews" [ref=e603] [cursor=pointer]:
+                  - paragraph [ref=e610]:
+                    - generic [ref=e611]: 5025 Reviews
+              - generic [ref=e612]:
+                - generic [ref=e613]: 96%
+                - text: of reviewers would recommend this product to a friend.
+            - generic [ref=e614]:
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/f65e061e-0592-4e54-adc7-b9f4431e8511.jpg?d=120x120&crop=center" [ref=e615] [cursor=pointer]
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/994434d3-0366-43be-8e07-08b8adffd545.jpg?d=120x120&crop=center" [ref=e616] [cursor=pointer]
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/a4f68a8a-dca5-49f0-83b7-d1806d44d0d9.jpg?d=120x120&crop=center" [ref=e617] [cursor=pointer]
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/98f073ad-0871-40aa-be20-ecf56594aef0.jpg?d=120x120&crop=center" [ref=e618] [cursor=pointer]
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/a93eed06-612c-44a0-b3ca-a141a84bf551.jpg?d=120x120&crop=center" [ref=e619] [cursor=pointer]
+              - button "Show more" [ref=e620] [cursor=pointer]:
+                - text: 41+
+                - text: More
+          - generic [ref=e621]:
+            - heading "What Customers Are Saying" [level=2] [ref=e622]
+            - paragraph [ref=e623]: Customers say this sport band is durable, comfortable, and stylish for both workouts and daily wear. Many praise its breathable design with ventilation holes that prevent sweat buildup and skin irritation. The material feels soft and rubbery without leaving marks or rashes. Common feedback highlights vibrant colors and striking designs that receive compliments, with some noting glow-in-the-dark features. Most find it easy to clean and resistant to fading. Some users report fitting issues—holes spaced too far apart or difficulty with the locking mechanism on certain watch models. A few mention the material feels stiffer than Apple's bands, and some wish for slightly wider sizing.
+            - generic [ref=e624]:
+              - img [ref=e625]
+              - heading "AI-generated summary from customer reviews." [level=3] [ref=e628]
+          - generic [ref=e629]:
+            - generic [ref=e631]:
+              - generic [ref=e639]: 15 hours ago
+              - heading "Love it" [level=2] [ref=e640]
+              - paragraph [ref=e641]: It’s durable enough for sport, but also stylish. I have this band in several colors and it’s all I wear.
+              - generic [ref=e642]:
+                - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/f65e061e-0592-4e54-adc7-b9f4431e8511.jpg?d=120x120&crop=center" [ref=e643] [cursor=pointer]
+                - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/994434d3-0366-43be-8e07-08b8adffd545.jpg?d=120x120&crop=center" [ref=e644] [cursor=pointer]
+            - generic [ref=e646]:
+              - generic [ref=e654]: 5 days ago
+              - heading "Nice color" [level=2] [ref=e655]
+              - paragraph [ref=e656]: So nice and cool :)
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/a4f68a8a-dca5-49f0-83b7-d1806d44d0d9.jpg?d=120x120&crop=center" [ref=e658] [cursor=pointer]
+            - generic [ref=e660]:
+              - generic [ref=e668]: 6 days ago
+              - heading "Best watch strap I own" [level=2] [ref=e669]
+              - paragraph [ref=e670]: This is by far the best watch plan than I own. I own many watch bands that are of all different styles and this one stands out. The compound of the watch is a soft rubbery feel that does not leave rashes from sweating due to the holes that go all the way around it lotta thought went into making it and it’s the best.
+              - button "https://media-dynamic.okendo.io/images/9a389bb7-f28c-4b43-990a-7ec42d72623b/98f073ad-0871-40aa-be20-ecf56594aef0.jpg?d=120x120&crop=center" [ref=e672] [cursor=pointer]
+        - button "Show more reviews" [ref=e673] [cursor=pointer]:
+          - text: Show More
+          - img [ref=e674]
+    - contentinfo [ref=e676]:
+      - generic [ref=e678]:
+        - generic [ref=e679]:
+          - generic [ref=e680]:
+            - generic [ref=e681]:
+              - link "Support" [ref=e682] [cursor=pointer]:
+                - /url: /pages/support
+              - generic [ref=e683]:
+                - link "Help Center" [ref=e684] [cursor=pointer]:
+                  - /url: /pages/support
+                - link "Shipping" [ref=e685] [cursor=pointer]:
+                  - /url: /pages/support?hcUrl=%2Fen-US%2Fshipping-and-delivery-information-145375
+                - link "Returns" [ref=e686] [cursor=pointer]:
+                  - /url: /pages/support?hcUrl=%2Fen-US%2Fkw1oz1s4ta-139904
+                - link "Report Fraud" [ref=e687] [cursor=pointer]:
+                  - /url: https://nomadgoods.typeform.com/to/zLMBg0g5
+                - link "Contact Us" [ref=e688] [cursor=pointer]:
+                  - /url: /pages/support?hcUrl=%2Fen-US%2Fcontact
+            - generic [ref=e689]:
+              - heading "About" [level=3] [ref=e690]
+              - generic [ref=e691]:
+                - link "About Us" [ref=e692] [cursor=pointer]:
+                  - /url: /pages/about
+                - link "Sustainability" [ref=e693] [cursor=pointer]:
+                  - /url: /pages/sustainability
+                - link "Horween Leather" [ref=e694] [cursor=pointer]:
+                  - /url: /pages/horween-leather
+                - link "Leather Comparison" [ref=e695] [cursor=pointer]:
+                  - /url: /pages/leather
+                - link "Careers" [ref=e696] [cursor=pointer]:
+                  - /url: /pages/careers
+            - generic [ref=e697]:
+              - heading "Sales" [level=3] [ref=e698]
+              - generic [ref=e699]:
+                - link "Press & Affiliates" [ref=e700] [cursor=pointer]:
+                  - /url: /pages/press-and-affiliates
+                - link "Where We're Sold" [ref=e701] [cursor=pointer]:
+                  - /url: /pages/where-we-are-sold
+                - link "Wholesale" [ref=e702] [cursor=pointer]:
+                  - /url: /pages/wholesale-landing
+                - link "Discounted Gear" [ref=e703] [cursor=pointer]:
+                  - /url: /collections/overstock-sale-filter
+            - generic [ref=e704]:
+              - heading "Explore" [level=3] [ref=e705]
+              - generic [ref=e706]:
+                - link "Become an Ambassador" [ref=e707] [cursor=pointer]:
+                  - /url: /pages/ambassador
+                - link "The Nomadic Blog" [ref=e708] [cursor=pointer]:
+                  - /url: /the-nomadic
+                - link "Wallpapers" [ref=e709] [cursor=pointer]:
+                  - /url: /pages/wallpapers
+                - link "Limited Edition" [ref=e710] [cursor=pointer]:
+                  - /url: /collections/limited-edition
+          - generic [ref=e711]:
+            - paragraph [ref=e712]: Explore with us! Sign up to receive exclusive access to product drops, company news, and more.
+            - generic [ref=e715]:
+              - textbox "Email" [ref=e717]
+              - button "Submit Button" [ref=e718] [cursor=pointer]: Submit
+        - generic [ref=e719]:
+          - link "home" [ref=e720] [cursor=pointer]:
+            - /url: /
+            - img [ref=e721]
+          - generic [ref=e727]:
+            - link "Go to sustainability page" [ref=e728] [cursor=pointer]:
+              - /url: /pages/sustainability
+              - img [ref=e729]
+            - list [ref=e731]:
+              - listitem [ref=e732]:
+                - link "Nomad on Instagram" [ref=e733] [cursor=pointer]:
+                  - /url: https://www.instagram.com/nomad/
+                  - img [ref=e734]
+              - listitem [ref=e737]:
+                - link "Nomad on Facebook" [ref=e738] [cursor=pointer]:
+                  - /url: https://www.facebook.com/nomad
+                  - img [ref=e740]
+              - listitem [ref=e742]:
+                - link "Follow Nomad on Twitter" [ref=e743] [cursor=pointer]:
+                  - /url: https://twitter.com/nomadgoods
+                  - img [ref=e745]
+        - generic [ref=e747]:
+          - generic [ref=e748]:
+            - text: 2026 Nomad
+            - superscript [ref=e749]: ®
+            - text: Goods, Inc. All rights reserved.
+          - generic [ref=e750]:
+            - button "Locale selector" [ref=e754] [cursor=pointer]:
+              - img "US" [ref=e755]
+              - img [ref=e756]
+            - button "Manage Cookies" [ref=e761] [cursor=pointer]
+            - link "Privacy" [ref=e763] [cursor=pointer]:
+              - /url: /pages/privacy
+            - link "Terms" [ref=e765] [cursor=pointer]:
+              - /url: /pages/terms
+            - link "Payment" [ref=e767] [cursor=pointer]:
+              - /url: /pages/payment-options
+            - link "Accessibility" [ref=e769] [cursor=pointer]:
+              - /url: /pages/accessibility
+    - complementary [ref=e770]:
+      - generic [ref=e771]:
+        - generic [ref=e772]:
+          - generic [ref=e773]:
+            - paragraph [ref=e774]: Your Cart
+            - button "Close cart drawer" [ref=e775] [cursor=pointer]:
+              - img [ref=e776]
+          - paragraph [ref=e779]: You’re $50.00 away from free shipping!
+        - generic [ref=e783]:
+          - generic [ref=e784]:
+            - paragraph [ref=e785]: Your Cart is Empty
+            - paragraph [ref=e786]:
+              - text: Upgrade your everyday carry with gear that's
+              - text: built to go the distance
+          - generic [ref=e788]:
+            - link "Cables with Kevlar USB-C" [ref=e790] [cursor=pointer]:
+              - /url: /products/cable-usb-c-kevlar-carbide-1-5m
+              - generic [ref=e793]:
+                - paragraph [ref=e794]: Cables with Kevlar
+                - paragraph [ref=e795]: USB-C
+            - link "Card Wallet Plus Horween® Leather" [ref=e797] [cursor=pointer]:
+              - /url: /products/card-wallet-plus-black
+              - generic [ref=e800]:
+                - paragraph [ref=e801]: Card Wallet Plus
+                - paragraph [ref=e802]: Horween® Leather
+            - link "Best Sellers Our Top Gear" [ref=e804] [cursor=pointer]:
+              - /url: /collections/best-sellers
+              - generic [ref=e807]:
+                - paragraph [ref=e808]: Best Sellers
+                - paragraph [ref=e809]: Our Top Gear
+            - 'link "Sport Series: Matching Stone Sport Band and iPhone 16 Pro Max Stone Case for Active Lifestyles Sport Band Waterproof" [ref=e811] [cursor=pointer]':
+              - /url: /collections/bands-rugged-sport
+              - generic [ref=e812]:
+                - 'img "Sport Series: Matching Stone Sport Band and iPhone 16 Pro Max Stone Case for Active Lifestyles" [ref=e814]'
+                - generic [ref=e815]:
+                  - paragraph [ref=e816]: Sport Band
+                  - paragraph [ref=e817]: Waterproof
+            - link "Explore the iPhone 16 Leather Cases Collection - Durable and Stylish Protection iPhone Cases iPhone 16 Gear" [ref=e819] [cursor=pointer]:
+              - /url: /collections/iphone-16-cases
+              - generic [ref=e820]:
+                - img "Explore the iPhone 16 Leather Cases Collection - Durable and Stylish Protection" [ref=e822]
+                - generic [ref=e823]:
+                  - paragraph [ref=e824]: iPhone Cases
+                  - paragraph [ref=e825]: iPhone 16 Gear
+        - generic [ref=e834]:
+          - button "Secure Checkout":
+            - img
+            - text: Secure Checkout
+          - paragraph [ref=e836]: Easy Returns • 2 Year Warranty
+      - link "Proudly Carbon Neutral since 2020." [ref=e837] [cursor=pointer]:
+        - /url: /pages/sustainability
+        - paragraph [ref=e838]: Proudly Carbon Neutral since 2020.
+  - region "Live chat":
+    - generic:
+      - generic:
+        - generic:
+          - iframe
+        - iframe [ref=e839]:
+          - button "Gorgias live chat" [ref=f5e4] [cursor=pointer]:
+            - img [ref=f5e6]
+            - img [ref=f5e9]
+            - img [ref=f5e12]
+            - heading "Chat with us" [level=2] [ref=f5e14]

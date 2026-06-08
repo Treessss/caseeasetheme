@@ -1,0 +1,75 @@
+[      53ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:9293/:0
+[    1460ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:9293/favicon.ico:0
+[  162757ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-WOEN4l5r.js:0
+[  163730ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  163734ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  163789ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_8e3QE3km.esm.js:0
+[  163799ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_DYsOn_lY.esm.js:0
+[  163734ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  164810ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=97fa651b-8987-41ad-b421-5c3b65c8a6a2&flow=embed&flow_version=account_menu&target_origin=http%3A%2F%2F127.0.0.1%3A9293&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  167664ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  241681ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-WOEN4l5r.js:0
+[  241976ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  241982ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_8e3QE3km.esm.js:0
+[  241977ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  241993ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_DYsOn_lY.esm.js:0
+[  241977ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  242795ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=1745b29d-0586-4a6a-96fc-b36680cc0bbf&flow=embed&flow_version=account_menu&target_origin=http%3A%2F%2F127.0.0.1%3A9293&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  245073ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  315557ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  315559ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  315559ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  316346ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=d5d9db47-423b-43bf-b2f3-e38ba3725956&flow=embed&flow_version=account_menu&target_origin=http%3A%2F%2F127.0.0.1%3A9293&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  436923ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  436925ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  436925ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  437667ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=dddcc0a2-992c-4644-b601-37813385c306&flow=embed&flow_version=account_menu&target_origin=http%3A%2F%2F127.0.0.1%3A9293&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  500879ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[  501229ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-WOEN4l5r.js:0
+[  501600ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  501603ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  502322ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_8e3QE3km.esm.js:0
+[  502332ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_DYsOn_lY.esm.js:0
+[  502554ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://xstrapetm.com/favicon.ico:0
+[  501603ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  503882ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_DYsOn_lY.esm.js:0
+[  506489ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  507753ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=d273bca5-5a63-4c36-b20a-fcc9d4865336&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  604722ms] [ERROR] TypeError: Failed to fetch
+    at T (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1371)
+    at w (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1319)
+    at D (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1739)
+    at HTMLDocument.<anonymous> (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1787) @ https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:2
+[  604722ms] [ERROR] TypeError: Failed to fetch
+    at T (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1371)
+    at w (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1319)
+    at D (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1739) @ https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:2
+[  605149ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-WOEN4l5r.js:0
+[  605199ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[  605506ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_8e3QE3km.esm.js:0
+[  605514ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_DYsOn_lY.esm.js:0
+[  605668ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  605669ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  605669ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  606435ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_DYsOn_lY.esm.js:0
+[  609620ms] [ERROR] TypeError: Failed to fetch
+    at T (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1371)
+    at w (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1319)
+    at D (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1739) @ https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:2
+[  609621ms] [ERROR] TypeError: Failed to fetch
+    at T (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1371)
+    at w (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1319)
+    at D (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1739)
+    at HTMLDocument.<anonymous> (https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1787) @ https://xstrapetm.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:2
+[  609693ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[  610051ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  610052ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  610052ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  614568ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=28cb29e8-ecd3-44ed-86fd-f7549b284ce3&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0

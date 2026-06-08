@@ -1,0 +1,13 @@
+[    2701ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[    3179ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-WOEN4l5r.js:0
+[    3520ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    3524ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    4029ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[    4333ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://xstrapetm.com/favicon.ico:0
+[    4392ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_BH2b8o74.esm.js:0
+[    3524ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    5501ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[    6058ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_BH2b8o74.esm.js:0
+[   10191ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=ef2ad931-4d69-434e-9eb6-0ad683632c64&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[   11388ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119

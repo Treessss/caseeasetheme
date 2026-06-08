@@ -1,0 +1,6 @@
+[    1795ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[    2146ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    2147ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    2147ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    6581ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=4db4fe77-30fd-43f6-81e5-e4a0e81d0a19&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0

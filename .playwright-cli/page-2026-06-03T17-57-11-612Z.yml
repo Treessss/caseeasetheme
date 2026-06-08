@@ -1,0 +1,156 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e17]:
+      - link "XSTRAPETM" [ref=e19] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e20]: XSTRAPETM
+      - navigation "Primary menu" [ref=e21]:
+        - list [ref=e22]:
+          - listitem [ref=e23]:
+            - group [ref=e24]:
+              - generic "Best Sellers" [ref=e25] [cursor=pointer]:
+                - text: Best
+                - text: Sellers
+          - listitem [ref=e26]:
+            - group [ref=e27]:
+              - generic "Models" [ref=e28] [cursor=pointer]
+          - listitem [ref=e29]:
+            - group [ref=e30]:
+              - generic "Power" [ref=e31] [cursor=pointer]
+          - listitem [ref=e32]:
+            - link "Travel Kits" [ref=e33] [cursor=pointer]:
+              - /url: /collections/mini-for-car-travel
+              - text: Travel
+              - text: Kits
+          - listitem [ref=e34]:
+            - link "Protection" [ref=e35] [cursor=pointer]:
+              - /url: /collections/mini-storage-protection
+          - listitem [ref=e36]:
+            - link "Support" [ref=e37] [cursor=pointer]:
+              - /url: /pages/contact
+          - listitem [ref=e38]:
+            - link "Sale" [ref=e39] [cursor=pointer]:
+              - /url: /collections/all
+      - list [ref=e40]:
+        - listitem [ref=e41]:
+          - button "Change country or currency" [ref=e43] [cursor=pointer]:
+            - generic [ref=e46]: USD $
+        - listitem [ref=e48]:
+          - link "Search" [ref=e49] [cursor=pointer]:
+            - /url: /search
+            - generic [ref=e50]: Search
+        - listitem [ref=e53]:
+          - button "Account" [ref=e57] [cursor=pointer]:
+            - generic [ref=e59]: Login
+        - listitem [ref=e62]:
+          - link "Cart" [ref=e63] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e64]: Cart
+            - generic [ref=e68]: "0"
+  - main [ref=e69]:
+    - generic [ref=e71]:
+      - text: "404"
+      - generic [ref=e72]:
+        - heading "Page not found" [level=2] [ref=e73]
+        - link "Continue shopping" [ref=e74] [cursor=pointer]:
+          - /url: /collections/all
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - button "Footer menu" [expanded]
+          - region [ref=e81]:
+            - list [ref=e83]:
+              - listitem [ref=e84]:
+                - link "Search" [ref=e85] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e86]:
+                - link "Your Privacy Choices" [ref=e87] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e89]:
+          - paragraph [ref=e90]: NewsLetter Sign Up
+          - paragraph [ref=e92]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e94]:
+            - textbox "E-mail" [ref=e95]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e97] [cursor=pointer]:
+              - generic [ref=e98]: Subscribe
+          - list [ref=e101]:
+            - listitem [ref=e102]:
+              - link "Follow on Facebook" [ref=e103] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e105]:
+              - link "Follow on Twitter" [ref=e106] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e108]:
+              - link "Follow on YouTube" [ref=e109] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e111]:
+              - link "Follow on TikTok" [ref=e112] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: 📞
+          - generic [ref=e117]: +1(406)894-5402
+        - generic [ref=e118]:
+          - generic [ref=e119]: ✉
+          - generic [ref=e120]: support@parts4star.com
+        - generic [ref=e121]:
+          - generic [ref=e122]: 📍
+          - generic [ref=e123]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e124]:
+          - generic [ref=e125]: 🕒
+          - generic [ref=e126]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e128]:
+        - list [ref=e129]:
+          - listitem [ref=e130]:
+            - img "American Express" [ref=e131]
+          - listitem [ref=e140]:
+            - img "Apple Pay" [ref=e141]
+          - listitem [ref=e152]:
+            - img "Google Pay" [ref=e153]
+          - listitem [ref=e161]:
+            - img "Mastercard" [ref=e162]
+          - listitem [ref=e168]:
+            - img "Shop Pay" [ref=e169]
+          - listitem [ref=e173]:
+            - img "Union Pay" [ref=e174]
+          - listitem [ref=e180]:
+            - img "Visa" [ref=e181]
+        - paragraph [ref=e187]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e189]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: xstrapetheme/main
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Exit preview" [ref=f2e31] [cursor=pointer]:
+            - generic [ref=f2e32]: Exit preview
+          - button "Copy link" [ref=f2e35] [cursor=pointer]:
+            - generic [ref=f2e39]: Copy link

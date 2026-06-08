@@ -1,0 +1,238 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on U.S. Orders $50+ Shop Now" [ref=e18] [cursor=pointer]:
+        - /url: /collections/all
+        - generic [ref=e19]: Free Shipping on U.S. Orders $50+
+        - generic [ref=e20]: "|"
+        - generic [ref=e21]: Shop Now
+        - generic [ref=e22]: i
+      - generic [ref=e23]:
+        - link "XSTRAPETM" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img "XSTRAPETM" [ref=e26]
+        - navigation "主菜单" [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - link "Home" [ref=e30] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e31]:
+              - group [ref=e32]:
+                - generic "Styles" [ref=e33] [cursor=pointer]
+            - listitem [ref=e34]:
+              - group [ref=e35]:
+                - generic "Policy" [ref=e36] [cursor=pointer]
+            - listitem [ref=e37]:
+              - link "Contact" [ref=e38] [cursor=pointer]:
+                - /url: /pages/contact
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - button "Change country or currency" [ref=e42] [cursor=pointer]:
+              - generic [ref=e45]: USD $
+          - listitem [ref=e47]:
+            - link "Search" [ref=e48] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e49]: Search
+          - listitem [ref=e52]:
+            - button "Account" [ref=e56] [cursor=pointer]:
+              - generic [ref=e58]: Login
+          - listitem [ref=e61]:
+            - link "Cart" [ref=e62] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e63]: Cart
+              - generic [ref=e67]: "0"
+  - main [ref=e68]:
+    - region "About us" [ref=e70]:
+      - generic [ref=e71]:
+        - img "Apple Watch band worn in an active everyday setting" [ref=e73]
+        - generic [ref=e74]:
+          - paragraph [ref=e75]: About XSTRAPETM
+          - heading "About us" [level=1] [ref=e76]
+          - paragraph [ref=e77]: We design Apple Watch bands that feel good all day, look clean with every outfit, and hold up through the routines that actually fill your week.
+          - generic [ref=e78]:
+            - link "Shop all bands" [ref=e79] [cursor=pointer]:
+              - /url: /collections/all
+            - link "Contact us" [ref=e80] [cursor=pointer]:
+              - /url: /pages/contact
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: Our point of view
+          - heading "Small details, better everyday wear." [level=2] [ref=e84]
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - paragraph [ref=e87]: "Xstrape was built around a simple idea: a watch band should not be the part of your day that needs attention. It should fit securely, clean easily, and move naturally from work to workouts to nights out."
+            - paragraph [ref=e88]: We focus on materials, finishing, and fit because those are the things you feel every time you put your watch on. The result is a collection of bands that are practical first, polished second, and easy to wear every day.
+          - generic "品牌亮点" [ref=e89]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: "01"
+              - generic [ref=e92]: Built around comfort, secure fit, and daily use.
+            - generic [ref=e93]:
+              - generic [ref=e94]: "02"
+              - generic [ref=e95]: Styles for sport, work, travel, and evenings out.
+            - generic [ref=e96]:
+              - generic [ref=e97]: "03"
+              - generic [ref=e98]: Simple support before and after every order.
+      - generic "Xstrape materials and wear details" [ref=e99]:
+        - img "Close view of a durable watch band finish" [ref=e101]
+        - img "Sport watch band detail" [ref=e103]
+        - img "Rugged watch band detail" [ref=e105]
+      - generic [ref=e106]:
+        - article [ref=e107]:
+          - generic [ref=e108]: "01"
+          - heading "Comfort first" [level=3] [ref=e109]
+          - paragraph [ref=e110]: Soft edges, breathable profiles, and secure closures help the band disappear into your day.
+        - article [ref=e111]:
+          - generic [ref=e112]: "02"
+          - heading "Ready for routine" [level=3] [ref=e113]
+          - paragraph [ref=e114]: From meetings to training sessions, each style is selected for repeat wear and easy pairing.
+        - article [ref=e115]:
+          - generic [ref=e116]: "03"
+          - heading "Clear choices" [level=3] [ref=e117]
+          - paragraph [ref=e118]: We keep the collection organized by style and use case so finding the right band feels simple.
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - paragraph [ref=e122]: How we choose
+          - heading "Every band has to earn its place." [level=2] [ref=e123]
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e126]: "01"
+            - generic [ref=e127]:
+              - heading "Fit and feel" [level=3] [ref=e128]
+              - paragraph [ref=e129]: We look for bands that sit securely without feeling stiff, bulky, or distracting.
+          - generic [ref=e130]:
+            - generic [ref=e131]: "02"
+            - generic [ref=e132]:
+              - heading "Material behavior" [level=3] [ref=e133]
+              - paragraph [ref=e134]: Texture, flexibility, water resistance, and finish all matter because they shape the daily experience.
+          - generic [ref=e135]:
+            - generic [ref=e136]: "03"
+            - generic [ref=e137]:
+              - heading "Style range" [level=3] [ref=e138]
+              - paragraph [ref=e139]: The collection covers sport, leather, metal, transparent, and dressier bands without making choice feel crowded.
+      - generic [ref=e140]:
+        - paragraph [ref=e141]: Explore the collection
+        - heading "Find the band that matches your day." [level=2] [ref=e142]
+        - generic [ref=e143]:
+          - link "A selection of Apple Watch bands Everyday bands Clean, reliable styles for work, errands, and travel." [ref=e144] [cursor=pointer]:
+            - /url: /collections/all
+            - img "A selection of Apple Watch bands" [ref=e146]
+            - generic [ref=e147]: Everyday bands Clean, reliable styles for work, errands, and travel.
+          - link "Watch bands arranged for different styles Style upgrades Leather, metal, and refined finishes for a more dressed look." [ref=e148] [cursor=pointer]:
+            - /url: /collections/leather
+            - img "Watch bands arranged for different styles" [ref=e150]
+            - generic [ref=e151]: Style upgrades Leather, metal, and refined finishes for a more dressed look.
+          - link "Sport watch band used outdoors Sport ready Soft, secure, and easy to clean after active days." [ref=e152] [cursor=pointer]:
+            - /url: /collections/silicone
+            - img "Sport watch band used outdoors" [ref=e154]
+            - generic [ref=e155]: Sport ready Soft, secure, and easy to clean after active days.
+      - generic [ref=e157]:
+        - generic [ref=e158]:
+          - paragraph [ref=e159]: Need help choosing?
+          - heading "We can help match the band to your watch, wrist, and routine." [level=2] [ref=e160]
+        - generic [ref=e161]:
+          - link "Shop all bands" [ref=e162] [cursor=pointer]:
+            - /url: /collections/all
+          - link "Ask a question" [ref=e163] [cursor=pointer]:
+            - /url: /pages/contact
+    - generic [ref=e167]:
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - button "Footer menu" [expanded]
+          - region [ref=e170]:
+            - list [ref=e172]:
+              - listitem [ref=e173]:
+                - link "Search" [ref=e174] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e175]:
+                - link "Your Privacy Choices" [ref=e176] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e178]:
+          - paragraph [ref=e179]: NewsLetter Sign Up
+          - paragraph [ref=e181]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e183]:
+            - textbox "E-mail" [ref=e184]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e186] [cursor=pointer]:
+              - generic [ref=e187]: Subscribe
+          - list [ref=e190]:
+            - listitem [ref=e191]:
+              - link "Follow on Facebook" [ref=e192] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e194]:
+              - link "Follow on Twitter" [ref=e195] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e197]:
+              - link "Follow on YouTube" [ref=e198] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e200]:
+              - link "Follow on TikTok" [ref=e201] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e203]:
+        - generic [ref=e204]:
+          - generic [ref=e205]: 📞
+          - generic [ref=e206]: +1(406)894-5402
+        - generic [ref=e207]:
+          - generic [ref=e208]: ✉
+          - generic [ref=e209]: support@parts4star.com
+        - generic [ref=e210]:
+          - generic [ref=e211]: 📍
+          - generic [ref=e212]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e213]:
+          - generic [ref=e214]: 🕒
+          - generic [ref=e215]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e217]:
+        - list [ref=e218]:
+          - listitem [ref=e219]:
+            - img "American Express" [ref=e220]
+          - listitem [ref=e229]:
+            - img "Apple Pay" [ref=e230]
+          - listitem [ref=e241]:
+            - img "Google Pay" [ref=e242]
+          - listitem [ref=e250]:
+            - img "Mastercard" [ref=e251]
+          - listitem [ref=e257]:
+            - img "PayPal" [ref=e258]
+          - listitem [ref=e264]:
+            - img "Shop Pay" [ref=e265]
+          - listitem [ref=e269]:
+            - img "Union Pay" [ref=e270]
+          - listitem [ref=e276]:
+            - img "Visa" [ref=e277]
+        - paragraph [ref=e283]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e285]:
+    - generic [ref=f1e4]:
+      - button [ref=f1e7] [cursor=pointer]:
+        - img [ref=f1e9]
+        - img [ref=f1e12]
+      - generic [ref=f1e15]:
+        - generic [ref=f1e18]:
+          - link "Logo" [ref=f1e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f1e20]
+          - generic [ref=f1e22]:
+            - generic [ref=f1e23]: Development (e97911-Treesssmacbook)
+            - generic [ref=f1e24]: Draft
+        - generic [ref=f1e26]:
+          - button "Hide bar" [ref=f1e28] [cursor=pointer]:
+            - generic [ref=f1e29]: Hide bar
+          - button "Exit preview" [ref=f1e31] [cursor=pointer]:
+            - generic [ref=f1e32]: Exit preview
+          - button "Copy link" [ref=f1e35] [cursor=pointer]:
+            - generic [ref=f1e39]: Copy link

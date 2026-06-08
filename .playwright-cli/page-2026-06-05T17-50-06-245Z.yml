@@ -1,0 +1,440 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on U.S. Orders $50+ Shop Now" [ref=e18] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e19]: Free Shipping on U.S. Orders $50+
+        - generic [ref=e20]: "|"
+        - generic [ref=e21]: Shop Now
+        - generic [ref=e22]: i
+      - generic [ref=e23]:
+        - heading "XSTRAPETM" [level=1] [ref=e24]:
+          - link "XSTRAPETM" [ref=e25] [cursor=pointer]:
+            - /url: /
+            - img "XSTRAPETM" [ref=e26]
+        - navigation "Primary menu" [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - group [ref=e30]:
+                - generic "Best Sellers" [ref=e31] [cursor=pointer]:
+                  - text: Best
+                  - text: Sellers
+            - listitem [ref=e32]:
+              - group [ref=e33]:
+                - generic "Models" [ref=e34] [cursor=pointer]
+            - listitem [ref=e35]:
+              - group [ref=e36]:
+                - generic "Power" [ref=e37] [cursor=pointer]
+            - listitem [ref=e38]:
+              - link "Travel Kits" [ref=e39] [cursor=pointer]:
+                - /url: /collections/mini-for-car-travel
+                - text: Travel
+                - text: Kits
+            - listitem [ref=e40]:
+              - link "Protection" [ref=e41] [cursor=pointer]:
+                - /url: /collections/mini-storage-protection
+            - listitem [ref=e42]:
+              - link "Support" [ref=e43] [cursor=pointer]:
+                - /url: /pages/contact
+            - listitem [ref=e44]:
+              - link "Sale" [ref=e45] [cursor=pointer]:
+                - /url: /collections/all
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - button "Change country or currency" [ref=e49] [cursor=pointer]:
+              - generic [ref=e52]: USD $
+          - listitem [ref=e54]:
+            - link "Search" [ref=e55] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e56]: Search
+          - listitem [ref=e59]:
+            - button "Account" [ref=e63] [cursor=pointer]:
+              - generic [ref=e65]: Login
+          - listitem [ref=e68]:
+            - link "Cart" [ref=e69] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e70]: Cart
+              - generic [ref=e74]: "0"
+  - main [ref=e75]:
+    - generic [ref=e77]:
+      - generic [ref=e81]:
+        - paragraph [ref=e82]: Built for Starlink Mini
+        - heading "Gear That Goes The Distance" [level=1] [ref=e83]
+        - link "Shop Travel Gear" [ref=e85] [cursor=pointer]:
+          - /url: /collections/for-starlink-mini
+      - generic "首页主视觉轮播控制":
+        - tablist "首页主视觉轮播" [ref=e86]:
+          - tab "切换到第 1 张" [selected] [ref=e87] [cursor=pointer]
+          - tab "切换到第 2 张" [ref=e88] [cursor=pointer]
+    - generic [ref=e91]:
+      - heading "Gear You'll Love" [level=2] [ref=e94]
+      - generic [ref=e95]:
+        - link "Leather Bands Timeless Quality, Everyday Comfort" [ref=e96] [cursor=pointer]:
+          - /url: /collections/leather
+          - generic [ref=e98]:
+            - generic [ref=e99]: Leather Bands
+            - generic [ref=e100]: Timeless Quality, Everyday Comfort
+        - link "Colorful Transparent Bands Stand Out with Style" [ref=e101] [cursor=pointer]:
+          - /url: /collections/colorful-transparent
+          - generic [ref=e103]:
+            - generic [ref=e104]: Colorful Transparent Bands
+            - generic [ref=e105]: Stand Out with Style
+        - link "Men’s Business Bands Professional Everyday Wear" [ref=e106] [cursor=pointer]:
+          - /url: /collections/mens-business
+          - generic [ref=e108]:
+            - generic [ref=e109]: Men’s Business Bands
+            - generic [ref=e110]: Professional Everyday Wear
+        - link "Silicone Bands Soft, Sporty & Sweat-Ready" [ref=e111] [cursor=pointer]:
+          - /url: /collections/silicone
+          - generic [ref=e113]:
+            - generic [ref=e114]: Silicone Bands
+            - generic [ref=e115]: Soft, Sporty & Sweat-Ready
+        - link "Women’s Bands Elegant Design for Her" [ref=e116] [cursor=pointer]:
+          - /url: /collections/women
+          - generic [ref=e118]:
+            - generic [ref=e119]: Women’s Bands
+            - generic [ref=e120]: Elegant Design for Her
+        - link "Stainless Steel Bands Sleek & Durable" [ref=e121] [cursor=pointer]:
+          - /url: /collections/stainless-steel
+          - generic [ref=e123]:
+            - generic [ref=e124]: Stainless Steel Bands
+            - generic [ref=e125]: Sleek & Durable
+        - link "Woven Magnetic Bands Fast Fit, All-Day Comfort" [ref=e126] [cursor=pointer]:
+          - /url: /collections/woven-magnetic
+          - generic [ref=e128]:
+            - generic [ref=e129]: Woven Magnetic Bands
+            - generic [ref=e130]: Fast Fit, All-Day Comfort
+    - link "★★★★★ 17,000+ 5 Star Reviews Trusted Daily by Nomads Like You Shop Best Sellers" [ref=e134] [cursor=pointer]:
+      - /url: /collections/for-starlink-mini
+      - generic [ref=e136]:
+        - generic [ref=e137]: ★★★★★
+        - generic [ref=e138]: 17,000+ 5 Star Reviews
+        - generic [ref=e139]: Trusted Daily by Nomads Like You
+        - generic [ref=e140]: Shop Best Sellers
+    - generic [ref=e143]:
+      - heading "Shop by Category" [level=2] [ref=e146]
+      - generic [ref=e147]:
+        - link "Popular" [ref=e148] [cursor=pointer]:
+          - /url: /collections/best-sellers
+          - heading "Popular" [level=3] [ref=e151]
+        - link "Women" [ref=e152] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - heading "Women" [level=3] [ref=e155]
+        - link "Silicone" [ref=e156] [cursor=pointer]:
+          - /url: /collections/all
+          - heading "Silicone" [level=3] [ref=e159]
+        - link "Leather" [ref=e160] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - heading "Leather" [level=3] [ref=e163]
+      - link "Stylish & Comfortable Premium Apple Watch Bands Stylish & Comfortable Shop Now" [ref=e165] [cursor=pointer]:
+        - /url: /collections/all
+        - img "Stylish & Comfortable" [ref=e167]
+        - generic [ref=e169]:
+          - generic [ref=e170]: Premium Apple Watch Bands
+          - generic [ref=e171]: Stylish & Comfortable
+          - generic [ref=e172]: Shop Now
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - heading "Shop the Collection" [level=2] [ref=e178]
+        - link "Shop All" [ref=e179] [cursor=pointer]:
+          - /url: /collections/all
+      - generic [ref=e180]:
+        - button "Previous products" [disabled]
+        - generic [ref=e181]:
+          - generic [ref=e183]:
+            - link "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e185] [cursor=pointer]:
+              - /url: /products/braided-solo-loop-apple-watch-band-black-gray-white
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e186]
+              - img [ref=e187]
+            - generic [ref=e189]:
+              - link "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e191] [cursor=pointer]:
+                - /url: /products/braided-solo-loop-apple-watch-band-black-gray-white
+              - generic [ref=e192]:
+                - generic [ref=e195]:
+                  - generic [ref=e196]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e198] [cursor=pointer]
+          - generic [ref=e204]:
+            - link "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e206] [cursor=pointer]:
+              - /url: /products/gold-chain-black-leather-apple-watch-band-charms
+              - img "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e207]
+              - img [ref=e208]
+            - generic [ref=e210]:
+              - link "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e212] [cursor=pointer]:
+                - /url: /products/gold-chain-black-leather-apple-watch-band-charms
+              - generic [ref=e213]:
+                - generic [ref=e216]:
+                  - generic [ref=e217]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e219] [cursor=pointer]
+          - generic [ref=e225]:
+            - link "Gold Chain Apple Watch Band with Navy Braided Cord and Celestial Charms" [ref=e227] [cursor=pointer]:
+              - /url: /products/gold-chain-navy-braided-celestial-charm-apple-watch-band
+              - img "Gold Chain Apple Watch Band with Navy Braided Cord and Celestial Charms" [ref=e228]
+              - img [ref=e229]
+            - generic [ref=e231]:
+              - link "Gold Chain Apple Watch Band with Navy Braided Cord and Celestial Charms" [ref=e233] [cursor=pointer]:
+                - /url: /products/gold-chain-navy-braided-celestial-charm-apple-watch-band
+              - generic [ref=e234]:
+                - generic [ref=e237]:
+                  - generic [ref=e238]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e240] [cursor=pointer]
+          - generic [ref=e246]:
+            - link "Iridiscent Stainless Steel Apple Watch Band" [ref=e248] [cursor=pointer]:
+              - /url: /products/iridiscent-stainless-steel-apple-watch-band
+              - img "Iridiscent Stainless Steel Apple Watch Band" [ref=e249]
+              - img [ref=e250]
+            - generic [ref=e252]:
+              - link "Iridiscent Stainless Steel Apple Watch Band" [ref=e254] [cursor=pointer]:
+                - /url: /products/iridiscent-stainless-steel-apple-watch-band
+              - generic [ref=e255]:
+                - generic [ref=e258]:
+                  - generic [ref=e259]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e261] [cursor=pointer]
+          - generic [ref=e267]:
+            - link "Luxury Silver Charm Apple Watch Band with Rhinestone Heart Chain Bracelet" [ref=e269] [cursor=pointer]:
+              - /url: /products/luxury-silver-rhinestone-charm-apple-watch-band
+              - img "Luxury Silver Charm Apple Watch Band with Rhinestone Heart Chain Bracelet" [ref=e270]
+              - img [ref=e271]
+            - generic [ref=e273]:
+              - link "Luxury Silver Charm Apple Watch Band with Rhinestone Heart Chain Bracelet" [ref=e275] [cursor=pointer]:
+                - /url: /products/luxury-silver-rhinestone-charm-apple-watch-band
+              - generic [ref=e276]:
+                - generic [ref=e279]:
+                  - generic [ref=e280]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e282] [cursor=pointer]
+          - generic [ref=e288]:
+            - link "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e290] [cursor=pointer]:
+              - /url: /products/red-braided-stretch-apple-watch-band-adjustable-buckle
+              - img "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e291]
+              - img [ref=e292]
+            - generic [ref=e294]:
+              - link "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e296] [cursor=pointer]:
+                - /url: /products/red-braided-stretch-apple-watch-band-adjustable-buckle
+              - generic [ref=e297]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e303] [cursor=pointer]
+          - generic [ref=e309]:
+            - link "Rugged Silicone Sport Band for Apple Watch Ultra - Sand Beige with Orange Accents" [ref=e311] [cursor=pointer]:
+              - /url: /products/rugged-silicone-sport-band-apple-watch-ultra-sand-orange
+              - img "Rugged Silicone Sport Band for Apple Watch Ultra - Sand Beige with Orange Accents" [ref=e312]
+              - img [ref=e313]
+            - generic [ref=e315]:
+              - link "Rugged Silicone Sport Band for Apple Watch Ultra - Sand Beige with Orange Accents" [ref=e317] [cursor=pointer]:
+                - /url: /products/rugged-silicone-sport-band-apple-watch-ultra-sand-orange
+              - generic [ref=e318]:
+                - generic [ref=e321]:
+                  - generic [ref=e322]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e324] [cursor=pointer]
+          - generic [ref=e330]:
+            - link "Stylish Smartwatch with Braided Strap - Xstrape" [ref=e332] [cursor=pointer]:
+              - /url: /products/stylish-smartwatch-braided-strap-xstrape
+              - img "Stylish Smartwatch with Braided Strap - Xstrape" [ref=e333]
+              - img [ref=e334]
+            - generic [ref=e336]:
+              - link "Stylish Smartwatch with Braided Strap - Xstrape" [ref=e338] [cursor=pointer]:
+                - /url: /products/stylish-smartwatch-braided-strap-xstrape
+              - generic [ref=e339]:
+                - generic [ref=e342]:
+                  - generic [ref=e343]: Sale price
+                  - text: $49.99
+                - button "+ Quick add" [ref=e345] [cursor=pointer]
+        - button "Next products" [ref=e350] [cursor=pointer]
+    - generic [ref=e355]:
+      - link "Secure anywhere Suction Cup Car Mount A rugged mounting setup for windshields, vans, RVs, and remote work days. Shop Now" [ref=e356] [cursor=pointer]:
+        - /url: /products/starlink-mini-suction-cup-car-mount
+        - img [ref=e358]
+        - generic [ref=e420]:
+          - text: Secure anywhere
+          - generic [ref=e421]: Suction Cup Car Mount
+          - generic [ref=e422]: A rugged mounting setup for windshields, vans, RVs, and remote work days.
+          - generic [ref=e423]: Shop Now
+      - link "Stable power 30V Step-Up Adapter Designed to keep your Mini powered from vehicle outlets with fewer drops. Shop Now" [ref=e424] [cursor=pointer]:
+        - /url: /products/starlink-mini-30v-step-up-car-adapter-with-usb-c-port
+        - img [ref=e426]
+        - generic [ref=e488]:
+          - text: Stable power
+          - generic [ref=e489]: 30V Step-Up Adapter
+          - generic [ref=e490]: Designed to keep your Mini powered from vehicle outlets with fewer drops.
+          - generic [ref=e491]: Shop Now
+    - generic [ref=e493]:
+      - paragraph [ref=e494]: “We design practical Starlink accessories for people who need stable connectivity outside the usual places.”
+      - paragraph [ref=e495]: Parts4Star team
+    - generic [ref=e498]:
+      - heading "From the Community" [level=2] [ref=e501]
+      - generic [ref=e502]:
+        - link "Road setup" [ref=e503] [cursor=pointer]:
+          - /url: /products/starlink-mini-suction-cup-car-mount
+          - img [ref=e505]
+          - generic [ref=e568]: Road setup
+        - link "Camp power" [ref=e569] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - img [ref=e571]
+          - generic [ref=e634]: Camp power
+        - link "Boat roof" [ref=e635] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - img [ref=e637]
+          - generic [ref=e700]: Boat roof
+        - link "Home backup" [ref=e701] [cursor=pointer]:
+          - /url: /collections/mini-for-home-backup
+          - img [ref=e703]
+          - generic [ref=e766]: Home backup
+        - link "Outdoor install" [ref=e767] [cursor=pointer]:
+          - /url: /collections/mini-storage-protection
+          - img [ref=e769]
+          - generic [ref=e832]: Outdoor install
+    - generic [ref=e835]:
+      - heading "Quality. Character. Reliability." [level=3] [ref=e836]
+      - heading "Starlink Mini Gear" [level=2] [ref=e837]
+    - generic [ref=e840]:
+      - link [ref=e841] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+        - img [ref=e843]
+      - link "Built for Every Mile Learn More" [ref=e905] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e907]
+        - generic [ref=e970]:
+          - generic [ref=e971]: Built for
+          - generic [ref=e972]: Every Mile
+          - generic [ref=e973]: Learn More
+    - generic [ref=e976]:
+      - link "Shop Mounts" [ref=e977] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+        - img [ref=e979]
+        - generic [ref=e1018]: Shop Mounts
+      - link "Power" [ref=e1019] [cursor=pointer]:
+        - /url: /collections/power-adapters
+        - img [ref=e1021]
+        - generic [ref=e1060]: Power
+      - link "Cables" [ref=e1061] [cursor=pointer]:
+        - /url: /collections/cables
+        - img [ref=e1063]
+        - generic [ref=e1102]: Cables
+      - link "Travel Kits" [ref=e1103] [cursor=pointer]:
+        - /url: /collections/mini-for-camping
+        - img [ref=e1105]
+        - generic [ref=e1144]: Travel Kits
+    - heading "Explore More" [level=2] [ref=e1148]
+    - generic [ref=e1151]:
+      - link "Built for Remote Work We Are Xstrape Learn More" [ref=e1152] [cursor=pointer]:
+        - /url: /pages/about-us
+        - img [ref=e1154]
+        - generic [ref=e1217]:
+          - generic [ref=e1218]: Built for Remote Work
+          - generic [ref=e1219]: We Are Xstrape
+          - generic [ref=e1220]: Learn More
+      - link "Committed to Reliable Power Learn More" [ref=e1221] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e1223]
+        - generic [ref=e1286]:
+          - generic [ref=e1287]: Committed to
+          - generic [ref=e1288]: Reliable Power
+          - generic [ref=e1289]: Learn More
+    - generic [ref=e1293]:
+      - generic [ref=e1294]:
+        - generic [ref=e1295]:
+          - button "Footer menu" [expanded]
+          - region [ref=e1296]:
+            - list [ref=e1298]:
+              - listitem [ref=e1299]:
+                - link "Search" [ref=e1300] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e1301]:
+                - link "Your Privacy Choices" [ref=e1302] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e1304]:
+          - paragraph [ref=e1305]: NewsLetter Sign Up
+          - paragraph [ref=e1307]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e1309]:
+            - textbox "E-mail" [ref=e1310]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e1312] [cursor=pointer]:
+              - generic [ref=e1313]: Subscribe
+          - list [ref=e1316]:
+            - listitem [ref=e1317]:
+              - link "Follow on Facebook" [ref=e1318] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e1320]:
+              - link "Follow on Twitter" [ref=e1321] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e1323]:
+              - link "Follow on YouTube" [ref=e1324] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e1326]:
+              - link "Follow on TikTok" [ref=e1327] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e1329]:
+        - generic [ref=e1330]:
+          - generic [ref=e1331]: 📞
+          - generic [ref=e1332]: +1(406)894-5402
+        - generic [ref=e1333]:
+          - generic [ref=e1334]: ✉
+          - generic [ref=e1335]: support@parts4star.com
+        - generic [ref=e1336]:
+          - generic [ref=e1337]: 📍
+          - generic [ref=e1338]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e1339]:
+          - generic [ref=e1340]: 🕒
+          - generic [ref=e1341]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e1343]:
+        - list [ref=e1344]:
+          - listitem [ref=e1345]:
+            - img "American Express" [ref=e1346]
+          - listitem [ref=e1355]:
+            - img "Apple Pay" [ref=e1356]
+          - listitem [ref=e1367]:
+            - img "Google Pay" [ref=e1368]
+          - listitem [ref=e1376]:
+            - img "Mastercard" [ref=e1377]
+          - listitem [ref=e1383]:
+            - img "PayPal" [ref=e1384]
+          - listitem [ref=e1390]:
+            - img "Shop Pay" [ref=e1391]
+          - listitem [ref=e1395]:
+            - img "Union Pay" [ref=e1396]
+          - listitem [ref=e1402]:
+            - img "Visa" [ref=e1403]
+        - paragraph [ref=e1409]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e1411]:
+    - generic [ref=f3e4]:
+      - button [ref=f3e7] [cursor=pointer]:
+        - img [ref=f3e9]
+        - img [ref=f3e12]
+      - generic [ref=f3e15]:
+        - generic [ref=f3e18]:
+          - link "Logo" [ref=f3e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f3e20]
+          - generic [ref=f3e22]:
+            - generic [ref=f3e23]: xstrapetheme/main
+            - generic [ref=f3e24]: Draft
+        - generic [ref=f3e26]:
+          - button "Hide bar" [ref=f3e28] [cursor=pointer]:
+            - generic [ref=f3e29]: Hide bar
+          - button "Exit preview" [ref=f3e31] [cursor=pointer]:
+            - generic [ref=f3e32]: Exit preview
+          - button "Copy link" [ref=f3e35] [cursor=pointer]:
+            - generic [ref=f3e39]: Copy link

@@ -1,0 +1,66 @@
+[    2062ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[    2655ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-BhNfGXEj.js:0
+[    2708ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    2710ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    2710ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    3744ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_D3qBuvXW.esm.js:0
+[    3757ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[    4098ms] [ERROR] Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeError: Failed to fetch. Schemas: shopify_pay_page_load/2.7
+    at R.produce (https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/AnalyticsProvider-uvihsX0D.js:2:6804) @ https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/checkout-msjpUnc-.js:0
+[    2710ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    4858ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[    4897ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[    5108ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://xstrapetm.com/favicon.ico:0
+[    8135ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=d8aed036-4efe-4770-89d9-605e16a552e4&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[   21286ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[   22268ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[   22289ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[   48159ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[   95779ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  112614ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  113545ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  180707ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-BhNfGXEj.js:0
+[  180734ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[  181044ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_D3qBuvXW.esm.js:0
+[  181053ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[  181087ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  181088ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  181088ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  181088ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  181990ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  182020ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[  182045ms] [ERROR] Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeError: Failed to fetch. Schemas: shopify_pay_page_load/2.7
+    at R.produce (https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/AnalyticsProvider-uvihsX0D.js:2:6804) @ https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/checkout-msjpUnc-.js:0
+[  185249ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=1c72b2f2-5824-49b5-ac11-d837e4a1d018&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  202914ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  326465ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-BhNfGXEj.js:0
+[  326672ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[  326769ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_D3qBuvXW.esm.js:0
+[  326782ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[  327140ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  327142ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  327142ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  327142ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  327875ms] [ERROR] Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeError: Failed to fetch. Schemas: shopify_pay_page_load/2.7
+    at R.produce (https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/AnalyticsProvider-uvihsX0D.js:2:6804) @ https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/checkout-msjpUnc-.js:0
+[  327901ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  327929ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[  331162ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=4c766cc2-5a88-4b0d-bb9d-199b5c72f851&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  839325ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[  839934ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-BhNfGXEj.js:0
+[  840135ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[  840136ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  840136ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  840399ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.colors_D3qBuvXW.esm.js:0
+[  840414ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[  840616ms] [ERROR] Error producing monorail event MonorailRequestError: Error completing request. A network failure may have prevented the request from completing. Error: TypeError: Failed to fetch. Schemas: shopify_pay_page_load/2.7
+    at R.produce (https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/AnalyticsProvider-uvihsX0D.js:2:6804) @ https://cdn.shopify.com/shopifycloud/arrive-server/pay/vite-pay/assets/checkout-msjpUnc-.js:0
+[  840136ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[  841323ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[  841368ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[  844609ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=d23f70a6-85f1-471c-a5c5-56007c09371a&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  849566ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119

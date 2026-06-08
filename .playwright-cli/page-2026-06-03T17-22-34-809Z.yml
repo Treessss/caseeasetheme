@@ -1,0 +1,285 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e17]:
+      - heading "XSTRAPETM" [level=1] [ref=e18]:
+        - link "XSTRAPETM" [ref=e19] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e20]: XSTRAPETM
+      - list [ref=e21]:
+        - listitem [ref=e22]:
+          - link "Search" [ref=e23] [cursor=pointer]:
+            - /url: /search
+            - generic [ref=e24]: Search
+        - listitem [ref=e27]:
+          - link "Cart" [ref=e28] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e29]: Cart
+            - generic [ref=e33]: "0"
+        - listitem [ref=e34]:
+          - button "Menu" [ref=e35] [cursor=pointer]:
+            - generic [ref=e36]: Menu
+  - main [ref=e39]:
+    - generic [ref=e43]:
+      - paragraph [ref=e44]: Built for Starlink Mini
+      - heading "Gear That Goes The Distance" [level=1] [ref=e45]
+      - paragraph [ref=e46]: Power, mount, and protect your Starlink Mini from the driveway to the backcountry.
+      - link "Shop Travel Gear" [ref=e48] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+    - generic [ref=e51]:
+      - heading "Gear You'll Love" [level=2] [ref=e54]
+      - generic [ref=e55]:
+        - link "Suction Cup Car Mount Secure Starlink Mini on windshields, vans, and RVs." [ref=e56] [cursor=pointer]:
+          - /url: /products/starlink-mini-suction-cup-car-mount
+          - generic [ref=e58]:
+            - generic [ref=e59]: Suction Cup Car Mount
+            - generic [ref=e60]: Secure Starlink Mini on windshields, vans, and RVs.
+        - link "xstrape Rose Gold Pink Charm Bracelet Apple Watch Band for Women DC Power Cable A simple road-ready cable for Starlink Mini power." [ref=e61] [cursor=pointer]:
+          - /url: /products/10ft-cigarette-lighter-to-dc-power-cable-for-starlink-mini
+          - img "xstrape Rose Gold Pink Charm Bracelet Apple Watch Band for Women" [ref=e63]
+          - generic [ref=e64]:
+            - generic [ref=e65]: DC Power Cable
+            - generic [ref=e66]: A simple road-ready cable for Starlink Mini power.
+        - link "xstrape Rugged Metal Apple Watch Ultra Band with Black Silicone Strap 30V Step-Up Adapter More stable vehicle power with a built-in USB-C port." [ref=e67] [cursor=pointer]:
+          - /url: /products/starlink-mini-30v-step-up-car-adapter-with-usb-c-port
+          - img "xstrape Rugged Metal Apple Watch Ultra Band with Black Silicone Strap" [ref=e69]
+          - generic [ref=e70]:
+            - generic [ref=e71]: 30V Step-Up Adapter
+            - generic [ref=e72]: More stable vehicle power with a built-in USB-C port.
+        - link "xstrape Navy Blue Rugged Silicone Sport Band for Apple Watch Ultra Mini Travel Kit Built for remote work, overlanding, and weekends away." [ref=e73] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - img "xstrape Navy Blue Rugged Silicone Sport Band for Apple Watch Ultra" [ref=e75]
+          - generic [ref=e76]:
+            - generic [ref=e77]: Mini Travel Kit
+            - generic [ref=e78]: Built for remote work, overlanding, and weekends away.
+    - link "★★★★★ Trusted Daily by Starlink Travelers Reliable mounts, smart power, and rugged protection for road trips, remote work, and off-grid weekends. Shop Best Sellers" [ref=e82] [cursor=pointer]:
+      - /url: /collections/for-starlink-mini
+      - generic [ref=e84]:
+        - generic [ref=e85]: ★★★★★
+        - generic [ref=e86]: Trusted Daily by Starlink Travelers
+        - generic [ref=e87]: Reliable mounts, smart power, and rugged protection for road trips, remote work, and off-grid weekends.
+        - generic [ref=e88]: Shop Best Sellers
+    - generic [ref=e91]:
+      - heading "Shop by Category" [level=2] [ref=e94]
+      - generic [ref=e95]:
+        - link "Best Sellers Best Sellers" [ref=e96] [cursor=pointer]:
+          - /url: /collections/best-sellers
+          - img "Best Sellers" [ref=e98]
+          - heading "Best Sellers" [level=3] [ref=e100]
+        - link "Power Power" [ref=e101] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - img "Power" [ref=e103]
+          - heading "Power" [level=3] [ref=e105]
+        - link "Accessories Accessories" [ref=e106] [cursor=pointer]:
+          - /url: /collections/all
+          - img "Accessories" [ref=e108]
+          - heading "Accessories" [level=3] [ref=e110]
+        - link "Bands Bands" [ref=e111] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - img "Bands" [ref=e113]
+          - heading "Bands" [level=3] [ref=e115]
+    - generic [ref=e119]:
+      - link "Secure anywhere Suction Cup Car Mount A rugged mounting setup for windshields, vans, RVs, and remote work days. Shop Now" [ref=e120] [cursor=pointer]:
+        - /url: /products/starlink-mini-suction-cup-car-mount
+        - img [ref=e122]
+        - generic [ref=e184]:
+          - text: Secure anywhere
+          - generic [ref=e185]: Suction Cup Car Mount
+          - generic [ref=e186]: A rugged mounting setup for windshields, vans, RVs, and remote work days.
+          - generic [ref=e187]: Shop Now
+      - link "Stable power 30V Step-Up Adapter Designed to keep your Mini powered from vehicle outlets with fewer drops. Shop Now" [ref=e188] [cursor=pointer]:
+        - /url: /products/starlink-mini-30v-step-up-car-adapter-with-usb-c-port
+        - img [ref=e190]
+        - generic [ref=e252]:
+          - text: Stable power
+          - generic [ref=e253]: 30V Step-Up Adapter
+          - generic [ref=e254]: Designed to keep your Mini powered from vehicle outlets with fewer drops.
+          - generic [ref=e255]: Shop Now
+    - generic [ref=e257]:
+      - paragraph [ref=e258]: “We design practical Starlink accessories for people who need stable connectivity outside the usual places.”
+      - paragraph [ref=e259]: Parts4Star team
+    - generic [ref=e262]:
+      - heading "From the Community" [level=2] [ref=e265]
+      - generic [ref=e266]:
+        - link "Road setup" [ref=e267] [cursor=pointer]:
+          - /url: /products/starlink-mini-suction-cup-car-mount
+          - img [ref=e269]
+          - generic [ref=e332]: Road setup
+        - link "Camp power" [ref=e333] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - img [ref=e335]
+          - generic [ref=e398]: Camp power
+        - link "Boat roof" [ref=e399] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - img [ref=e401]
+          - generic [ref=e464]: Boat roof
+        - link "Home backup" [ref=e465] [cursor=pointer]:
+          - /url: /collections/mini-for-home-backup
+          - img [ref=e467]
+          - generic [ref=e530]: Home backup
+        - link "Outdoor install" [ref=e531] [cursor=pointer]:
+          - /url: /collections/mini-storage-protection
+          - img [ref=e533]
+          - generic [ref=e596]: Outdoor install
+    - generic [ref=e599]:
+      - heading "Quality. Character. Reliability." [level=3] [ref=e600]
+      - heading "Starlink Mini Gear" [level=2] [ref=e601]
+    - generic [ref=e604]:
+      - link [ref=e605] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+        - img [ref=e607]
+      - link "Built for Every Mile Learn More" [ref=e669] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e671]
+        - generic [ref=e734]:
+          - generic [ref=e735]: Built for
+          - generic [ref=e736]: Every Mile
+          - generic [ref=e737]: Learn More
+    - generic [ref=e740]:
+      - link "Shop Mounts" [ref=e741] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+        - img [ref=e743]
+        - generic [ref=e782]: Shop Mounts
+      - link "Power" [ref=e783] [cursor=pointer]:
+        - /url: /collections/power-adapters
+        - img [ref=e785]
+        - generic [ref=e824]: Power
+      - link "Cables" [ref=e825] [cursor=pointer]:
+        - /url: /collections/cables
+        - img [ref=e827]
+        - generic [ref=e866]: Cables
+      - link "Travel Kits" [ref=e867] [cursor=pointer]:
+        - /url: /collections/mini-for-camping
+        - img [ref=e869]
+        - generic [ref=e908]: Travel Kits
+    - heading "Explore More" [level=2] [ref=e912]
+    - generic [ref=e915]:
+      - link "Built for Remote Work We Are Xstrape Learn More" [ref=e916] [cursor=pointer]:
+        - /url: /pages/about-us
+        - img [ref=e918]
+        - generic [ref=e981]:
+          - generic [ref=e982]: Built for Remote Work
+          - generic [ref=e983]: We Are Xstrape
+          - generic [ref=e984]: Learn More
+      - link "Committed to Reliable Power Learn More" [ref=e985] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e987]
+        - generic [ref=e1050]:
+          - generic [ref=e1051]: Committed to
+          - generic [ref=e1052]: Reliable Power
+          - generic [ref=e1053]: Learn More
+    - generic [ref=e1057]:
+      - generic [ref=e1058]:
+        - generic [ref=e1059]:
+          - button "Footer menu" [ref=e1060] [cursor=pointer]:
+            - generic [ref=e1061]: Footer menu
+            - generic [ref=e1062]: +
+          - region:
+            - list [ref=e1064]:
+              - listitem [ref=e1065]:
+                - link "Search" [ref=e1066] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e1067]:
+                - link "Your Privacy Choices" [ref=e1068] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e1070]:
+          - paragraph [ref=e1071]: NewsLetter Sign Up
+          - paragraph [ref=e1073]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e1075]:
+            - textbox "E-mail" [ref=e1076]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e1078] [cursor=pointer]:
+              - generic [ref=e1079]: Subscribe
+          - list [ref=e1082]:
+            - listitem [ref=e1083]:
+              - link "Follow on Facebook" [ref=e1084] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e1086]:
+              - link "Follow on Twitter" [ref=e1087] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e1089]:
+              - link "Follow on YouTube" [ref=e1090] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e1092]:
+              - link "Follow on TikTok" [ref=e1093] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e1095]:
+        - generic [ref=e1096]:
+          - generic [ref=e1097]: 📞
+          - generic [ref=e1098]: +1(406)894-5402
+        - generic [ref=e1099]:
+          - generic [ref=e1100]: ✉
+          - generic [ref=e1101]: support@parts4star.com
+        - generic [ref=e1102]:
+          - generic [ref=e1103]: 📍
+          - generic [ref=e1104]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e1105]:
+          - generic [ref=e1106]: 🕒
+          - generic [ref=e1107]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e1109]:
+        - list [ref=e1110]:
+          - listitem [ref=e1111]:
+            - img "American Express" [ref=e1112]
+          - listitem [ref=e1121]:
+            - img "Apple Pay" [ref=e1122]
+          - listitem [ref=e1133]:
+            - img "Google Pay" [ref=e1134]
+          - listitem [ref=e1142]:
+            - img "Mastercard" [ref=e1143]
+          - listitem [ref=e1149]:
+            - img "Shop Pay" [ref=e1150]
+          - listitem [ref=e1154]:
+            - img "Union Pay" [ref=e1155]
+          - listitem [ref=e1161]:
+            - img "Visa" [ref=e1162]
+        - paragraph [ref=e1168]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e1170]:
+    - generic [ref=f7e2]:
+      - generic:
+        - generic:
+          - button "toggle" [ref=f7e3] [cursor=pointer]:
+            - generic [ref=f7e6]:
+              - img "Logo" [ref=f7e7]
+              - generic [ref=f7e9]:
+                - generic [ref=f7e10]: xstrapetheme/main
+                - generic [ref=f7e11]: Draft
+          - generic:
+            - generic:
+              - generic:
+                - dialog:
+                  - generic [ref=f7e12]:
+                    - navigation [ref=f7e14]:
+                      - button "View as" [ref=f7e18] [cursor=pointer]:
+                        - img [ref=f7e20]
+                        - generic [ref=f7e23]:
+                          - img [ref=f7e28]
+                          - heading "View as" [level=2] [ref=f7e31]
+                    - generic [ref=f7e40]:
+                      - generic [ref=f7e42]: Actions
+                      - generic [ref=f7e45]:
+                        - button "Copy link" [ref=f7e46] [cursor=pointer]:
+                          - img [ref=f7e50]
+                          - generic [ref=f7e52]: Copy link
+                        - button "Hide bar" [ref=f7e53] [cursor=pointer]:
+                          - img [ref=f7e57]
+                          - generic [ref=f7e60]: Hide bar
+                        - button "Exit preview" [ref=f7e61] [cursor=pointer]:
+                          - img [ref=f7e65]
+                          - generic [ref=f7e68]: Exit preview
+                  - status

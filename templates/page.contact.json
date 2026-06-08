@@ -1,0 +1,74 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "image_with_text_overlay_cUBLMG": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_J8WpcH": {
+          "type": "heading",
+          "settings": {
+            "text": "Customer Support",
+            "heading_tag": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_J8WpcH"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "full_width": false,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "sm",
+        "image": "shopify://shop_images/9998219268929402-78bf3266-c3ab-47ea-b6cf-064e7710d640-video_task_01KTDXFG4NCMD53QMWJDEGG8CE_0.png",
+        "mobile_image": "shopify://shop_images/9998219268929402-78bf3266-c3ab-47ea-b6cf-064e7710d640-video_task_01KTDXFG4NCMD53QMWJDEGG8CE_0.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "contact": {
+      "type": "contact",
+      "settings": {
+        "full_width": true,
+        "subheading": "Contact Us",
+        "title": "Do you have any question?",
+        "content": "",
+        "text_position": "end",
+        "contact_form_size": "large",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "contact_background": "",
+        "contact_text_color": "",
+        "button_background": "",
+        "button_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_cUBLMG",
+    "contact"
+  ]
+}

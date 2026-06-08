@@ -1,0 +1,257 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e3]
+  - alert [ref=e4]
+  - banner [ref=e5]:
+    - generic [ref=e8]:
+      - navigation [ref=e11]:
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - link "Home" [ref=e14] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e15]:
+            - link "Catalog" [ref=e16] [cursor=pointer]:
+              - /url: /collections/all
+          - listitem [ref=e17]:
+            - link "Contact" [ref=e18] [cursor=pointer]:
+              - /url: /pages/contact
+      - heading "Xstarpetm" [level=1] [ref=e19]:
+        - link "Xstarpetm" [ref=e20] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e21]: Xstarpetm
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - button "Change country or currency" [ref=e26] [cursor=pointer]:
+            - generic [ref=e29]: USD $
+        - listitem [ref=e31]:
+          - link "Search" [ref=e32] [cursor=pointer]:
+            - /url: /search
+            - generic [ref=e33]: Search
+        - listitem [ref=e36]:
+          - button "Account" [ref=e40] [cursor=pointer]:
+            - generic [ref=e42]: Login
+        - listitem [ref=e45]:
+          - link "Cart 0 items" [ref=e46] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e47]: Cart
+            - generic [ref=e53]:
+              - generic:
+                - generic [ref=e54]: 0 items
+                - text: "0"
+  - main [ref=e55]:
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - img [ref=e60]
+        - generic [ref=e122]:
+          - paragraph [ref=e123]: Built for Starlink Mini
+          - heading "Gear That Goes The Distance" [level=1] [ref=e124]
+          - paragraph [ref=e125]: Power, mount, and protect your Starlink Mini from the driveway to the backcountry.
+          - link "Shop Travel Gear" [ref=e127] [cursor=pointer]:
+            - /url: /collections/for-starlink-mini
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - paragraph [ref=e132]: Customer favorites
+            - heading "Gear You'll Love" [level=2] [ref=e133]
+          - link "Shop all" [ref=e134] [cursor=pointer]:
+            - /url: /collections/for-starlink-mini
+        - generic [ref=e135]:
+          - link "Suction Cup Car Mount Secure Starlink Mini on windshields, vans, and RVs. Shop now" [ref=e136] [cursor=pointer]:
+            - /url: /products/starlink-mini-suction-cup-car-mount
+            - img [ref=e138]
+            - generic [ref=e143]:
+              - generic [ref=e144]: Suction Cup Car Mount
+              - generic [ref=e145]: Secure Starlink Mini on windshields, vans, and RVs.
+              - generic [ref=e146]: Shop now
+          - link "DC Power Cable A simple road-ready cable for Starlink Mini power. Shop now" [ref=e147] [cursor=pointer]:
+            - /url: /products/10ft-cigarette-lighter-to-dc-power-cable-for-starlink-mini
+            - img [ref=e149]
+            - generic [ref=e154]:
+              - generic [ref=e155]: DC Power Cable
+              - generic [ref=e156]: A simple road-ready cable for Starlink Mini power.
+              - generic [ref=e157]: Shop now
+          - link "30V Step-Up Adapter More stable vehicle power with a built-in USB-C port. Shop now" [ref=e158] [cursor=pointer]:
+            - /url: /products/starlink-mini-30v-step-up-car-adapter-with-usb-c-port
+            - img [ref=e160]
+            - generic [ref=e165]:
+              - generic [ref=e166]: 30V Step-Up Adapter
+              - generic [ref=e167]: More stable vehicle power with a built-in USB-C port.
+              - generic [ref=e168]: Shop now
+          - link "Mini Travel Kit Built for remote work, overlanding, and weekends away. Explore" [ref=e169] [cursor=pointer]:
+            - /url: /collections/mini-for-car-travel
+            - img [ref=e171]
+            - generic [ref=e176]:
+              - generic [ref=e177]: Mini Travel Kit
+              - generic [ref=e178]: Built for remote work, overlanding, and weekends away.
+              - generic [ref=e179]: Explore
+          - link "Camping Setup Keep your connection organized off the grid. Explore" [ref=e180] [cursor=pointer]:
+            - /url: /collections/mini-for-camping
+            - img [ref=e182]
+            - generic [ref=e187]:
+              - generic [ref=e188]: Camping Setup
+              - generic [ref=e189]: Keep your connection organized off the grid.
+              - generic [ref=e190]: Explore
+          - link "Protection Gear Storage and protection for mobile Starlink use. Explore" [ref=e191] [cursor=pointer]:
+            - /url: /collections/mini-storage-protection
+            - img [ref=e193]
+            - generic [ref=e198]:
+              - generic [ref=e199]: Protection Gear
+              - generic [ref=e200]: Storage and protection for mobile Starlink use.
+              - generic [ref=e201]: Explore
+      - link "★★★★★ Trusted Daily by Starlink Travelers Reliable mounts, smart power, and rugged protection for road trips, remote work, and off-grid weekends. Shop Best Sellers" [ref=e204] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e206]
+        - generic [ref=e245]:
+          - text: ★★★★★ Trusted Daily by Starlink Travelers Reliable mounts, smart power, and rugged protection for road trips, remote work, and off-grid weekends.
+          - generic [ref=e246]: Shop Best Sellers
+      - generic [ref=e248]:
+        - generic [ref=e250]:
+          - paragraph [ref=e251]: Browse by use
+          - heading "Shop by Category" [level=2] [ref=e252]
+        - generic [ref=e253]:
+          - link "Best seller Mini Travel Power and mount your Starlink Mini on the road." [ref=e254] [cursor=pointer]:
+            - /url: /collections/mini-for-car-travel
+            - img [ref=e256]
+            - generic [ref=e263]:
+              - generic [ref=e264]: Best seller
+              - text: Mini Travel Power and mount your Starlink Mini on the road.
+          - link "Outdoor Camping Off-grid accessories for stable weekend connectivity." [ref=e265] [cursor=pointer]:
+            - /url: /collections/mini-for-camping
+            - img [ref=e267]
+            - generic [ref=e274]:
+              - generic [ref=e275]: Outdoor
+              - text: Camping Off-grid accessories for stable weekend connectivity.
+          - link "Protection Storage Protect your dish, cables, and power setup in transit." [ref=e276] [cursor=pointer]:
+            - /url: /collections/mini-storage-protection
+            - img [ref=e278]
+            - generic [ref=e285]:
+              - generic [ref=e286]: Protection
+              - text: Storage Protect your dish, cables, and power setup in transit.
+          - link "Backup Home Keep internet ready when your main connection drops." [ref=e287] [cursor=pointer]:
+            - /url: /collections/mini-for-home-backup
+            - img [ref=e289]
+            - generic [ref=e296]:
+              - generic [ref=e297]: Backup
+              - text: Home Keep internet ready when your main connection drops.
+      - generic [ref=e300]:
+        - link "Secure anywhere Suction Cup Car Mount A rugged mounting setup for windshields, vans, RVs, and remote work days. Shop Now" [ref=e301] [cursor=pointer]:
+          - /url: /products/starlink-mini-suction-cup-car-mount
+          - img [ref=e303]
+          - generic [ref=e365]:
+            - text: Secure anywhere Suction Cup Car Mount A rugged mounting setup for windshields, vans, RVs, and remote work days.
+            - generic [ref=e366]: Shop Now
+        - link "Stable power 30V Step-Up Adapter Designed to keep your Mini powered from vehicle outlets with fewer drops. Shop Now" [ref=e367] [cursor=pointer]:
+          - /url: /products/starlink-mini-30v-step-up-car-adapter-with-usb-c-port
+          - img [ref=e369]
+          - generic [ref=e431]:
+            - text: Stable power 30V Step-Up Adapter Designed to keep your Mini powered from vehicle outlets with fewer drops.
+            - generic [ref=e432]: Shop Now
+      - generic [ref=e433]:
+        - paragraph [ref=e434]: “We design practical Starlink accessories for people who need stable connectivity outside the usual places.”
+        - paragraph [ref=e435]: Parts4Star team
+      - generic [ref=e437]:
+        - generic [ref=e439]:
+          - paragraph [ref=e440]: In the wild
+          - heading "From the Community" [level=2] [ref=e441]
+        - generic [ref=e442]:
+          - link "Road setup" [ref=e443] [cursor=pointer]:
+            - /url: /products/starlink-mini-suction-cup-car-mount
+            - img [ref=e444]
+            - generic [ref=e448]: Road setup
+          - link "Camp power" [ref=e449] [cursor=pointer]:
+            - /url: /collections/mini-for-camping
+            - img [ref=e450]
+            - generic [ref=e454]: Camp power
+          - link "Boat roof" [ref=e455] [cursor=pointer]:
+            - /url: /collections/mini-for-car-travel
+            - img [ref=e456]
+            - generic [ref=e460]: Boat roof
+          - link "Home backup" [ref=e461] [cursor=pointer]:
+            - /url: /collections/mini-for-home-backup
+            - img [ref=e462]
+            - generic [ref=e466]: Home backup
+          - link "Outdoor install" [ref=e467] [cursor=pointer]:
+            - /url: /collections/mini-storage-protection
+            - img [ref=e468]
+            - generic [ref=e472]: Outdoor install
+    - generic [ref=e475]:
+      - generic [ref=e476]:
+        - img [ref=e478]
+        - generic [ref=e480]:
+          - heading "Free Shipping" [level=3] [ref=e481]
+          - paragraph [ref=e482]: Free Shipping on orders over $89
+      - generic [ref=e483]:
+        - img [ref=e485]
+        - generic [ref=e487]:
+          - heading "Free Refund" [level=3] [ref=e488]
+          - paragraph [ref=e489]: Free refund within 30 days of receiving the package
+      - generic [ref=e490]:
+        - img [ref=e492]
+        - generic [ref=e494]:
+          - heading "Quick Customer Service" [level=3] [ref=e495]
+          - paragraph [ref=e496]: Reply to customer messages within 24 hours
+    - generic [ref=e500]:
+      - generic [ref=e501]:
+        - generic [ref=e502]:
+          - button "Footer menu" [expanded]
+          - region [ref=e503]:
+            - list [ref=e505]:
+              - listitem [ref=e506]:
+                - link "Search" [ref=e507] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e508]:
+                - link "Your Privacy Choices" [ref=e509] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e511]:
+          - paragraph [ref=e512]: NewsLetter Sign Up
+          - paragraph [ref=e514]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e516]:
+            - textbox "E-mail" [ref=e517]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e519] [cursor=pointer]:
+              - generic [ref=e520]: Subscribe
+          - list [ref=e523]:
+            - listitem [ref=e524]:
+              - link "Follow on Facebook" [ref=e525] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e527]:
+              - link "Follow on Twitter" [ref=e528] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e530]:
+              - link "Follow on YouTube" [ref=e531] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e533]:
+              - link "Follow on TikTok" [ref=e534] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e536]:
+        - generic [ref=e537]:
+          - generic [ref=e538]: 📞
+          - generic [ref=e539]: +1(406)894-5402
+        - generic [ref=e540]:
+          - generic [ref=e541]: ✉
+          - generic [ref=e542]: support@parts4star.com
+        - generic [ref=e543]:
+          - generic [ref=e544]: 📍
+          - generic [ref=e545]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e546]:
+          - generic [ref=e547]: 🕒
+          - generic [ref=e548]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e550]:
+        - list [ref=e551]:
+          - listitem [ref=e552]:
+            - img "American Express" [ref=e553]
+          - listitem [ref=e562]:
+            - img "Apple Pay" [ref=e563]
+          - listitem [ref=e574]:
+            - img "Google Pay" [ref=e575]
+          - listitem [ref=e583]:
+            - img "Mastercard" [ref=e584]
+          - listitem [ref=e590]:
+            - img "Shop Pay" [ref=e591]
+          - listitem [ref=e595]:
+            - img "Union Pay" [ref=e596]
+          - listitem [ref=e602]:
+            - img "Visa" [ref=e603]
+        - paragraph [ref=e609]: © 2026, PARTS4STAR LLC, All Rights Reserved.

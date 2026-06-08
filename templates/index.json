@@ -1,0 +1,533 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "xstrape_home_hero": {
+      "type": "xstrape-home-hero",
+      "blocks": {
+        "hero_slide_1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_3_00_42_03.png",
+            "mobile_image": "shopify://shop_images/ChatGPT_Image_2026_6_3_00_43_18.png",
+            "kicker": "Premium Leather Band",
+            "heading": "Crafted for Everyday Elegance",
+            "subheading": "",
+            "button_text": "Shop Now",
+            "button_link": "shopify://collections/leather",
+            "text_color": "#ffffff",
+            "overlay_opacity": 0
+          }
+        },
+        "slide_tKwctr": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/9998219441928900-18fc9ae8-84ce-400f-903a-752f32fd14b0-gpt_image_2_backup_task_01KT8RG19TGVV86145BFVRF0Y7_0.png",
+            "mobile_image": "shopify://shop_images/9998219441792454-4d9ffc21-5bf2-4039-90c5-63775e0dd8ce-gpt_image_2_backup_task_01KT8RM6HRB1QF5M324SGC73AW_0.png",
+            "kicker": "Built for Starlink Mini",
+            "heading": "Gear That Goes The Distance",
+            "subheading": "",
+            "button_text": "Shop Travel Gear",
+            "button_link": "shopify://collections/for-starlink-mini",
+            "text_color": "#ffffff",
+            "overlay_opacity": 5
+          }
+        }
+      },
+      "block_order": [
+        "hero_slide_1",
+        "slide_tKwctr"
+      ],
+      "name": "首页主视觉",
+      "settings": {
+        "enable_autoplay": true,
+        "autoplay_interval": 5,
+        "show_dots": true,
+        "show_arrows": false,
+        "hero_image": "shopify://shop_images/ChatGPT_Image_2026_6_3_00_42_03.png",
+        "hero_mobile_image": "shopify://shop_images/ChatGPT_Image_2026_6_3_00_43_18.png",
+        "hero_kicker": "Built for Starlink Mini",
+        "hero_heading": "Gear That Goes The Distance",
+        "hero_subheading": "",
+        "hero_button_text": "Shop Travel Gear",
+        "hero_button_link": "shopify://collections/for-starlink-mini",
+        "hero_text_color": "#ffffff",
+        "hero_overlay_opacity": 0
+      }
+    },
+    "xstrape_home_favorites": {
+      "type": "xstrape-home-favorites",
+      "blocks": {
+        "favorite_mount": {
+          "type": "favorite",
+          "settings": {
+            "title": "Leather Bands",
+            "text": "Timeless Quality, Everyday Comfort",
+            "price": "Shop now",
+            "image": "shopify://shop_images/Image_10.webp",
+            "link": "shopify://collections/leather"
+          }
+        },
+        "favorite_XDVJfj": {
+          "type": "favorite",
+          "settings": {
+            "title": "Colorful Transparent Bands",
+            "text": "Stand Out with Style",
+            "price": "Shop now",
+            "image": "shopify://shop_images/Image_11.webp",
+            "link": "shopify://collections/colorful-transparent"
+          }
+        },
+        "favorite_cRqLyN": {
+          "type": "favorite",
+          "settings": {
+            "title": "Men’s Business Bands",
+            "text": "Professional Everyday Wear",
+            "price": "Shop now",
+            "image": "shopify://shop_images/Image_12.webp",
+            "link": "shopify://collections/mens-business"
+          }
+        },
+        "favorite_hCfJ8a": {
+          "type": "favorite",
+          "settings": {
+            "title": "Silicone Bands",
+            "text": "Soft, Sporty & Sweat-Ready",
+            "price": "Shop now",
+            "image": "shopify://shop_images/Image_13.webp",
+            "link": "shopify://collections/silicone"
+          }
+        },
+        "favorite_cable": {
+          "type": "favorite",
+          "settings": {
+            "title": "Women’s Bands",
+            "text": "Elegant Design for Her",
+            "price": "Shop now",
+            "image": "shopify://shop_images/Image_14.webp",
+            "link": "shopify://collections/women"
+          }
+        },
+        "favorite_adapter": {
+          "type": "favorite",
+          "settings": {
+            "title": "Stainless Steel Bands",
+            "text": "Sleek & Durable",
+            "price": "Shop now",
+            "image": "shopify://shop_images/Image_15.webp",
+            "link": "shopify://collections/stainless-steel"
+          }
+        },
+        "favorite_mini": {
+          "type": "favorite",
+          "settings": {
+            "title": "Woven Magnetic Bands",
+            "text": "Fast Fit, All-Day Comfort",
+            "price": "Shop Now",
+            "image": "shopify://shop_images/Image_16.webp",
+            "link": "shopify://collections/woven-magnetic"
+          }
+        }
+      },
+      "block_order": [
+        "favorite_mount",
+        "favorite_XDVJfj",
+        "favorite_cRqLyN",
+        "favorite_hCfJ8a",
+        "favorite_cable",
+        "favorite_adapter",
+        "favorite_mini"
+      ],
+      "name": "热卖推荐",
+      "settings": {
+        "products_kicker": "",
+        "products_title": "Gear You'll Love",
+        "products_collection": "for-starlink-mini",
+        "products_count": 8,
+        "products_link_text": "",
+        "products_link_url": "",
+        "page_background": "#f3f3f3",
+        "text_color": "#111111",
+        "muted_text_color": "#6c6c6c",
+        "accent_color": "#111111"
+      }
+    },
+    "xstrape_home_review": {
+      "type": "xstrape-home-review-banner",
+      "name": "评价横幅",
+      "settings": {
+        "review_image": "shopify://shop_images/9998219356186943-c59322fb-0938-430a-b5bd-26d09004c0b5-video_task_01KTBA8MC0SPXS25M3FX2DMN3S_0.png",
+        "review_stars": "★★★★★",
+        "review_title": "17,000+ 5 Star Reviews",
+        "review_text": "Trusted Daily by Nomads Like You",
+        "review_button_text": "Shop Best Sellers",
+        "review_link": "shopify://collections/all",
+        "page_background": "#f3f3f3",
+        "text_color": "#ffffff",
+        "muted_text_color": "#ffffff"
+      }
+    },
+    "xstrape_home_categories": {
+      "type": "xstrape-home-categories",
+      "blocks": {
+        "category_mini": {
+          "type": "category",
+          "settings": {
+            "badge": "",
+            "title": "Popular",
+            "text": "",
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_06_1.png",
+            "image_position_x": 50,
+            "image_position_y": 50,
+            "asset_image": "xstrape-category-best-sellers.jpg",
+            "link": "shopify://collections/all"
+          }
+        },
+        "category_camping": {
+          "type": "category",
+          "settings": {
+            "badge": "",
+            "title": "Women",
+            "text": "",
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_06_2.png",
+            "image_position_x": 50,
+            "image_position_y": 50,
+            "asset_image": "xstrape-category-power.jpg",
+            "link": "shopify://collections/women"
+          }
+        },
+        "category_protection": {
+          "type": "category",
+          "settings": {
+            "badge": "",
+            "title": "Silicone",
+            "text": "",
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_07_4.png",
+            "image_position_x": 50,
+            "image_position_y": 50,
+            "asset_image": "xstrape-category-accessories.jpg",
+            "link": "shopify://collections/silicone"
+          }
+        },
+        "category_home": {
+          "type": "category",
+          "settings": {
+            "badge": "",
+            "title": "Leather",
+            "text": "",
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_5_16_58_06_3.png",
+            "image_position_x": 50,
+            "image_position_y": 50,
+            "asset_image": "xstrape-category-bands.jpg",
+            "link": "shopify://collections/leather"
+          }
+        },
+        "feature_leather_case": {
+          "type": "feature_banner",
+          "settings": {
+            "image": "shopify://shop_images/9998219445436972-f9840246-10b2-445d-94ec-86871fb272ce-gpt_image_2_backup_task_01KT8N4ZEJW5KB723NYF374GAS_0.png",
+            "asset_image": "xstrape-category-feature-leather-case.jpg",
+            "image_side": "right",
+            "image_position_x": 50,
+            "image_position_y": 50,
+            "kicker": "",
+            "heading": "Stylish & Comfortable",
+            "button_text": "Shop Now",
+            "link": "shopify://collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "category_mini",
+        "category_camping",
+        "category_protection",
+        "category_home",
+        "feature_leather_case"
+      ],
+      "name": "分类入口",
+      "settings": {
+        "categories_kicker": "",
+        "categories_title": "Shop by Category",
+        "show_feature_banner": true,
+        "feature_asset_image": "xstrape-category-feature-leather-case.jpg",
+        "feature_image_side": "right",
+        "feature_kicker": "Elevate Your iPhone",
+        "feature_heading": "Traditional Leather Case",
+        "feature_button_text": "Shop Now",
+        "feature_link": "shopify://collections/all",
+        "page_background": "#f3f3f3",
+        "text_color": "#000000",
+        "muted_text_color": "#6c6c6c",
+        "card_text_color": "#ffffff"
+      }
+    },
+    "xstrape_home_series_carousel": {
+      "type": "xstrape-home-collection-carousel",
+      "name": "系列产品轮播",
+      "settings": {
+        "kicker": "",
+        "heading": "Shop the Collection",
+        "collection": "all",
+        "products": [
+          "braided-solo-loop-apple-watch-band-black-gray-white",
+          "gold-chain-black-leather-apple-watch-band-charms",
+          "gold-chain-navy-braided-celestial-charm-apple-watch-band",
+          "iridiscent-stainless-steel-apple-watch-band",
+          "luxury-silver-rhinestone-charm-apple-watch-band",
+          "red-braided-stretch-apple-watch-band-adjustable-buckle",
+          "rugged-silicone-sport-band-apple-watch-ultra-sand-orange",
+          "stylish-smartwatch-braided-strap-xstrape"
+        ],
+        "fallback_product_handles": "braided-solo-loop-apple-watch-band-black-gray-white\ngold-chain-black-leather-apple-watch-band-charms\ngold-chain-navy-braided-celestial-charm-apple-watch-band\niridiscent-stainless-steel-apple-watch-band\nluxury-silver-rhinestone-charm-apple-watch-band\nred-braided-stretch-apple-watch-band-adjustable-buckle\nrugged-silicone-sport-band-apple-watch-ultra-sand-orange\nstylish-smartwatch-braided-strap-xstrape",
+        "products_count": 8,
+        "products_per_row_mobile": "1",
+        "products_per_row_desktop": 5,
+        "link_text": "Shop All",
+        "link_url": "shopify://collections/all",
+        "enable_quick_buy": true,
+        "show_badges": true,
+        "show_rating": false,
+        "show_secondary_image": true,
+        "page_background": "#f3f3f3",
+        "text_color": "#000000",
+        "muted_text_color": "#6c6c6c",
+        "card_background": "#f3f3f3",
+        "card_text_color": "#000000"
+      }
+    },
+    "xstrape_home_quote": {
+      "type": "xstrape-home-quote",
+      "name": "引用文案",
+      "settings": {
+        "quote_text": "We design practical smartwatch straps for people who need durable and stylish bands for everyday wear and active lifestyles.",
+        "quote_author": "XStrape team",
+        "page_background": "#f3f3f3",
+        "text_color": "#111111",
+        "muted_text_color": "#6c6c6c"
+      }
+    },
+    "xstrape_home_community": {
+      "type": "xstrape-home-community",
+      "blocks": {
+        "community_5": {
+          "type": "community",
+          "settings": {
+            "label": "",
+            "video": "shopify://files/videos/下载 (6).mp4",
+            "link": "shopify://collections/all"
+          }
+        },
+        "community_1": {
+          "type": "community",
+          "settings": {
+            "label": "",
+            "video": "shopify://files/videos/下载 (7).mp4",
+            "link": "shopify://collections/all"
+          }
+        },
+        "community_2": {
+          "type": "community",
+          "settings": {
+            "label": "",
+            "video": "shopify://files/videos/下载 (5).mp4",
+            "link": "shopify://collections/all"
+          }
+        },
+        "community_3": {
+          "type": "community",
+          "settings": {
+            "label": "",
+            "video": "shopify://files/videos/下载 (3).mp4",
+            "link": "shopify://collections/all"
+          }
+        },
+        "community_4": {
+          "type": "community",
+          "settings": {
+            "label": "",
+            "video": "shopify://files/videos/下载 (4).mp4",
+            "link": "shopify://collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "community_5",
+        "community_1",
+        "community_2",
+        "community_3",
+        "community_4"
+      ],
+      "name": "社区展示",
+      "settings": {
+        "community_kicker": "",
+        "community_title": "From the Community",
+        "page_background": "#f3f3f3",
+        "text_color": "#111111",
+        "muted_text_color": "#6c6c6c"
+      }
+    },
+    "xstrape_nomad_quality_heading": {
+      "type": "xstrape-home-nomad-heading",
+      "name": "品牌工艺标题",
+      "settings": {
+        "kicker": "",
+        "heading": "Quality. Character. Reliability.",
+        "page_background": "#f3f3f3",
+        "text_color": "#000000"
+      }
+    },
+    "xstrape_nomad_quality_split": {
+      "type": "xstrape-home-nomad-split",
+      "blocks": {
+        "quality_image": {
+          "type": "tile",
+          "settings": {
+            "kicker": "",
+            "heading": "",
+            "button_text": "",
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_6_15_04_04_1.png",
+            "link": "shopify://collections/all",
+            "text_color": "#ffffff",
+            "overlay_opacity": 0
+          }
+        },
+        "quality_story": {
+          "type": "tile",
+          "settings": {
+            "kicker": "",
+            "heading": "",
+            "button_text": "",
+            "image": "shopify://shop_images/ChatGPT_Image_2026_6_6_15_04_04_2.png",
+            "link": "shopify://collections/all",
+            "text_color": "#ffffff",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "quality_image",
+        "quality_story"
+      ],
+      "name": "品牌工艺双图",
+      "settings": {
+        "card_height": 650,
+        "card_height_mobile": 250,
+        "page_background": "#f3f3f3"
+      }
+    },
+    "xstrape_nomad_link_tiles": {
+      "type": "xstrape-home-nomad-link-tiles",
+      "blocks": {
+        "tile_mounts": {
+          "type": "tile",
+          "settings": {
+            "title": "Shop Mounts",
+            "link": "shopify://collections/mini-for-car-travel"
+          }
+        },
+        "tile_power": {
+          "type": "tile",
+          "settings": {
+            "title": "Power",
+            "link": "shopify://collections/power-adapters"
+          }
+        },
+        "tile_cables": {
+          "type": "tile",
+          "settings": {
+            "title": "Cables",
+            "link": "shopify://collections/cables"
+          }
+        },
+        "tile_kits": {
+          "type": "tile",
+          "settings": {
+            "title": "Travel Kits",
+            "link": "shopify://collections/mini-for-camping"
+          }
+        }
+      },
+      "block_order": [
+        "tile_mounts",
+        "tile_power",
+        "tile_cables",
+        "tile_kits"
+      ],
+      "disabled": true,
+      "name": "横向入口卡片",
+      "settings": {
+        "page_background": "#f3f3f3"
+      }
+    },
+    "xstrape_nomad_explore_heading": {
+      "type": "xstrape-home-nomad-heading",
+      "name": "探索更多标题",
+      "settings": {
+        "kicker": "",
+        "heading": "Explore More",
+        "page_background": "#f3f3f3",
+        "text_color": "#000000"
+      }
+    },
+    "xstrape_nomad_explore_cards": {
+      "type": "xstrape-home-nomad-split",
+      "blocks": {
+        "explore_brand": {
+          "type": "tile",
+          "settings": {
+            "kicker": "Built for Remote Work",
+            "heading": "We Are Xstrape",
+            "button_text": "Learn More",
+            "image": "shopify://shop_images/9998219268929402-78bf3266-c3ab-47ea-b6cf-064e7710d640-video_task_01KTDXFG4NCMD53QMWJDEGG8CE_0.png",
+            "link": "shopify://pages/about-us",
+            "text_color": "#ffffff",
+            "overlay_opacity": 35
+          }
+        },
+        "explore_support": {
+          "type": "tile",
+          "disabled": true,
+          "settings": {
+            "kicker": "Committed to",
+            "heading": "Reliable Power",
+            "button_text": "Learn More",
+            "link": "shopify://collections/for-starlink-mini",
+            "text_color": "#ffffff",
+            "overlay_opacity": 35
+          }
+        }
+      },
+      "block_order": [
+        "explore_brand",
+        "explore_support"
+      ],
+      "name": "探索更多双图",
+      "settings": {
+        "card_height": 550,
+        "card_height_mobile": 250,
+        "page_background": "#f3f3f3"
+      }
+    }
+  },
+  "order": [
+    "xstrape_home_hero",
+    "xstrape_home_favorites",
+    "xstrape_home_review",
+    "xstrape_home_categories",
+    "xstrape_home_series_carousel",
+    "xstrape_home_quote",
+    "xstrape_home_community",
+    "xstrape_nomad_quality_heading",
+    "xstrape_nomad_quality_split",
+    "xstrape_nomad_link_tiles",
+    "xstrape_nomad_explore_heading",
+    "xstrape_nomad_explore_cards"
+  ]
+}

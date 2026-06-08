@@ -1,0 +1,80 @@
+[    3504ms] [INFO] [HotReload] CLI hot reload disabled - No hot reload port specified. @ https://xstrapetm.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js:316
+[    5043ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    5058ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/storefront/web-components/account/account-dialog-BhNfGXEj.js:0
+[    5048ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    5965ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[    6165ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://xstrapetm.com/favicon.ico:0
+[    6425ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[    5048ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    8829ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.index_D8YUHN8e.esm.js:0
+[   12671ms] [WARNING] The resource https://shop.app/pay/assets/sprite.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://shop.app/accounts/pre_auth?client_id=2c6b57e8-24ab-47a8-8f3e-5413e9712898&analytics_trace_id=524f603d-4604-4ff9-a63b-08b1e4338f8a&flow=embed&flow_version=account_menu&target_origin=https%3A%2F%2Fxstrapetm.com&storefront_domain=https%3A%2F%2Fxstrapetm.com&scope=openid+email%3Averified+pay%3Asession_token+profile+shop%3Aaccount_uuid&locale=en:0
+[  152115ms] [VERBOSE] Rendering was performed in a subtree hidden by content-visibility. @ :3119
+[ 8907223ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8908231ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8910240ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8912240ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8914245ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8917257ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8922271ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8927289ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8932309ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8937324ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8942339ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[ 8947353ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12566310ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12571327ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12576346ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12581361ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12586379ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12591394ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12596409ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12601427ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[12606444ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16224416ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16229435ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16234449ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16239465ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16244481ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16249495ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16254517ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16259533ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16264547ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[16269565ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[18947850ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[38779371ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[38792396ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://xstrapetm.com/api/collect:0
+[38794693ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://xstrapetm.com/api/collect:0
+[206362644ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206363649ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206365660ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206367660ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206369665ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206372678ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206377694ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206382714ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206387728ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206392744ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206397761ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206402776ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206407792ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206412811ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206417828ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206422844ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206427860ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206432877ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206437893ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206442910ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206447928ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206452944ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206457960ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206462977ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206467995ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206473015ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206478031ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206483044ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206488061ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206493078ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206498096ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206503118ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0
+[206508129ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://xstrapetm.com/api/collect:0

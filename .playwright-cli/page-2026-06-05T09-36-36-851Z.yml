@@ -1,0 +1,424 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on U.S. Orders $50+ Shop Now" [ref=e18] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e19]: Free Shipping on U.S. Orders $50+
+        - generic [ref=e20]: "|"
+        - generic [ref=e21]: Shop Now
+        - generic [ref=e22]: i
+      - generic [ref=e23]:
+        - heading "XSTRAPETM" [level=1] [ref=e24]:
+          - link "XSTRAPETM" [ref=e25] [cursor=pointer]:
+            - /url: /
+            - img "XSTRAPETM" [ref=e26]
+        - navigation "Primary menu" [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - group [ref=e30]:
+                - generic "Best Sellers" [ref=e31] [cursor=pointer]:
+                  - text: Best
+                  - text: Sellers
+            - listitem [ref=e32]:
+              - group [ref=e33]:
+                - generic "Models" [ref=e34] [cursor=pointer]
+            - listitem [ref=e35]:
+              - group [ref=e36]:
+                - generic "Power" [ref=e37] [cursor=pointer]
+            - listitem [ref=e38]:
+              - link "Travel Kits" [ref=e39] [cursor=pointer]:
+                - /url: /collections/mini-for-car-travel
+                - text: Travel
+                - text: Kits
+            - listitem [ref=e40]:
+              - link "Protection" [ref=e41] [cursor=pointer]:
+                - /url: /collections/mini-storage-protection
+            - listitem [ref=e42]:
+              - link "Support" [ref=e43] [cursor=pointer]:
+                - /url: /pages/contact
+            - listitem [ref=e44]:
+              - link "Sale" [ref=e45] [cursor=pointer]:
+                - /url: /collections/all
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - button "Change country or currency" [ref=e49] [cursor=pointer]:
+              - generic [ref=e52]: USD $
+          - listitem [ref=e54]:
+            - link "Search" [ref=e55] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e56]: Search
+          - listitem [ref=e59]:
+            - button "Account" [ref=e63] [cursor=pointer]:
+              - generic [ref=e65]: Login
+          - listitem [ref=e68]:
+            - link "Cart" [ref=e69] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e70]: Cart
+              - generic [ref=e74]: "0"
+  - main [ref=e75]:
+    - generic [ref=e77]:
+      - generic [ref=e81]:
+        - paragraph [ref=e82]: Built for Starlink Mini
+        - heading "Gear That Goes The Distance" [level=1] [ref=e83]
+        - link "Shop Travel Gear" [ref=e85] [cursor=pointer]:
+          - /url: /collections/for-starlink-mini
+      - generic "首页主视觉轮播控制":
+        - tablist "首页主视觉轮播" [ref=e86]:
+          - tab "切换到第 1 张" [selected] [ref=e87] [cursor=pointer]
+          - tab "切换到第 2 张" [ref=e88] [cursor=pointer]
+    - generic [ref=e91]:
+      - heading "Gear You'll Love" [level=2] [ref=e94]
+      - generic [ref=e95]:
+        - link "Leather Bands Timeless Quality, Everyday Comfort" [ref=e96] [cursor=pointer]:
+          - /url: /collections/leather
+          - generic [ref=e98]:
+            - generic [ref=e99]: Leather Bands
+            - generic [ref=e100]: Timeless Quality, Everyday Comfort
+        - link "Colorful Transparent Bands Stand Out with Style" [ref=e101] [cursor=pointer]:
+          - /url: /collections/colorful-transparent
+          - generic [ref=e103]:
+            - generic [ref=e104]: Colorful Transparent Bands
+            - generic [ref=e105]: Stand Out with Style
+        - link "Men’s Business Bands Professional Everyday Wear" [ref=e106] [cursor=pointer]:
+          - /url: /collections/mens-business
+          - generic [ref=e108]:
+            - generic [ref=e109]: Men’s Business Bands
+            - generic [ref=e110]: Professional Everyday Wear
+        - link "Silicone Bands Soft, Sporty & Sweat-Ready" [ref=e111] [cursor=pointer]:
+          - /url: /collections/silicone
+          - generic [ref=e113]:
+            - generic [ref=e114]: Silicone Bands
+            - generic [ref=e115]: Soft, Sporty & Sweat-Ready
+        - link "Women’s Bands Elegant Design for Her" [ref=e116] [cursor=pointer]:
+          - /url: /collections/women
+          - generic [ref=e118]:
+            - generic [ref=e119]: Women’s Bands
+            - generic [ref=e120]: Elegant Design for Her
+        - link "Stainless Steel Bands Sleek & Durable" [ref=e121] [cursor=pointer]:
+          - /url: /collections/stainless-steel
+          - generic [ref=e123]:
+            - generic [ref=e124]: Stainless Steel Bands
+            - generic [ref=e125]: Sleek & Durable
+        - link "Woven Magnetic Bands Fast Fit, All-Day Comfort" [ref=e126] [cursor=pointer]:
+          - /url: /collections/woven-magnetic
+          - generic [ref=e128]:
+            - generic [ref=e129]: Woven Magnetic Bands
+            - generic [ref=e130]: Fast Fit, All-Day Comfort
+    - link "★★★★★ 17,000+ 5 Star Reviews Trusted Daily by Nomads Like You Shop Best Sellers" [ref=e134] [cursor=pointer]:
+      - /url: /collections/for-starlink-mini
+      - generic [ref=e136]:
+        - generic [ref=e137]: ★★★★★
+        - generic [ref=e138]: 17,000+ 5 Star Reviews
+        - generic [ref=e139]: Trusted Daily by Nomads Like You
+        - generic [ref=e140]: Shop Best Sellers
+    - generic [ref=e143]:
+      - heading "Shop by Category" [level=2] [ref=e146]
+      - generic [ref=e147]:
+        - link "Popular" [ref=e148] [cursor=pointer]:
+          - /url: /collections/best-sellers
+          - heading "Popular" [level=3] [ref=e151]
+        - link "Women" [ref=e152] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - heading "Women" [level=3] [ref=e155]
+        - link "Silicone" [ref=e156] [cursor=pointer]:
+          - /url: /collections/all
+          - heading "Silicone" [level=3] [ref=e159]
+        - link "Leather" [ref=e160] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - heading "Leather" [level=3] [ref=e163]
+      - link "Stylish & Comfortable Premium Apple Watch Bands Stylish & Comfortable Shop Now" [ref=e165] [cursor=pointer]:
+        - /url: /collections/all
+        - img "Stylish & Comfortable" [ref=e167]
+        - generic [ref=e169]:
+          - generic [ref=e170]: Premium Apple Watch Bands
+          - generic [ref=e171]: Stylish & Comfortable
+          - generic [ref=e172]: Shop Now
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - heading "Shop the Collection" [level=2] [ref=e178]
+        - link "Shop All" [ref=e179] [cursor=pointer]:
+          - /url: /collections/all
+      - generic [ref=e180]:
+        - button "Previous products" [disabled]
+        - generic [ref=e181]:
+          - generic [ref=e183]:
+            - img [ref=e185]
+            - generic [ref=e191]:
+              - generic [ref=e192]:
+                - link "Product" [ref=e194] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e195] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e196]
+                  - generic [ref=e202]: "4.5"
+              - generic [ref=e204]: $45.00
+          - generic [ref=e206]:
+            - img [ref=e208]
+            - generic [ref=e213]:
+              - generic [ref=e214]:
+                - link "Product" [ref=e216] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e217] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e218]
+                  - generic [ref=e224]: "4.5"
+              - generic [ref=e226]: $45.00
+          - generic [ref=e228]:
+            - img [ref=e230]
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - link "Product" [ref=e237] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e238] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e239]
+                  - generic [ref=e245]: "4.5"
+              - generic [ref=e247]: $45.00
+          - generic [ref=e249]:
+            - img [ref=e251]
+            - generic [ref=e256]:
+              - generic [ref=e257]:
+                - link "Product" [ref=e259] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e260] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e261]
+                  - generic [ref=e267]: "4.5"
+              - generic [ref=e269]: $45.00
+          - generic [ref=e271]:
+            - img [ref=e273]
+            - generic [ref=e278]:
+              - generic [ref=e279]:
+                - link "Product" [ref=e281] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e282] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e283]
+                  - generic [ref=e289]: "4.5"
+              - generic [ref=e291]: $45.00
+          - generic [ref=e293]:
+            - img [ref=e295]
+            - generic [ref=e300]:
+              - generic [ref=e301]:
+                - link "Product" [ref=e303] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e304] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e305]
+                  - generic [ref=e311]: "4.5"
+              - generic [ref=e313]: $45.00
+          - generic [ref=e315]:
+            - img [ref=e317]
+            - generic [ref=e323]:
+              - generic [ref=e324]:
+                - link "Product" [ref=e326] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e327] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e328]
+                  - generic [ref=e334]: "4.5"
+              - generic [ref=e336]: $45.00
+          - generic [ref=e338]:
+            - img [ref=e340]
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - link "Product" [ref=e348] [cursor=pointer]:
+                  - /url: ""
+                - link "4.5 out of 5 stars 4.5" [ref=e349] [cursor=pointer]:
+                  - /url: "#shopify-product-reviews"
+                  - img "4.5 out of 5 stars" [ref=e350]
+                  - generic [ref=e356]: "4.5"
+              - generic [ref=e358]: $45.00
+        - button "Next products" [ref=e359] [cursor=pointer]
+    - generic [ref=e364]:
+      - link "Secure anywhere Suction Cup Car Mount A rugged mounting setup for windshields, vans, RVs, and remote work days. Shop Now" [ref=e365] [cursor=pointer]:
+        - /url: /products/starlink-mini-suction-cup-car-mount
+        - img [ref=e367]
+        - generic [ref=e429]:
+          - text: Secure anywhere
+          - generic [ref=e430]: Suction Cup Car Mount
+          - generic [ref=e431]: A rugged mounting setup for windshields, vans, RVs, and remote work days.
+          - generic [ref=e432]: Shop Now
+      - link "Stable power 30V Step-Up Adapter Designed to keep your Mini powered from vehicle outlets with fewer drops. Shop Now" [ref=e433] [cursor=pointer]:
+        - /url: /products/starlink-mini-30v-step-up-car-adapter-with-usb-c-port
+        - img [ref=e435]
+        - generic [ref=e497]:
+          - text: Stable power
+          - generic [ref=e498]: 30V Step-Up Adapter
+          - generic [ref=e499]: Designed to keep your Mini powered from vehicle outlets with fewer drops.
+          - generic [ref=e500]: Shop Now
+    - generic [ref=e502]:
+      - paragraph [ref=e503]: “We design practical Starlink accessories for people who need stable connectivity outside the usual places.”
+      - paragraph [ref=e504]: Parts4Star team
+    - generic [ref=e507]:
+      - heading "From the Community" [level=2] [ref=e510]
+      - generic [ref=e511]:
+        - link "Road setup" [ref=e512] [cursor=pointer]:
+          - /url: /products/starlink-mini-suction-cup-car-mount
+          - img [ref=e514]
+          - generic [ref=e577]: Road setup
+        - link "Camp power" [ref=e578] [cursor=pointer]:
+          - /url: /collections/mini-for-camping
+          - img [ref=e580]
+          - generic [ref=e643]: Camp power
+        - link "Boat roof" [ref=e644] [cursor=pointer]:
+          - /url: /collections/mini-for-car-travel
+          - img [ref=e646]
+          - generic [ref=e709]: Boat roof
+        - link "Home backup" [ref=e710] [cursor=pointer]:
+          - /url: /collections/mini-for-home-backup
+          - img [ref=e712]
+          - generic [ref=e775]: Home backup
+        - link "Outdoor install" [ref=e776] [cursor=pointer]:
+          - /url: /collections/mini-storage-protection
+          - img [ref=e778]
+          - generic [ref=e841]: Outdoor install
+    - generic [ref=e844]:
+      - heading "Quality. Character. Reliability." [level=3] [ref=e845]
+      - heading "Starlink Mini Gear" [level=2] [ref=e846]
+    - generic [ref=e849]:
+      - link [ref=e850] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+        - img [ref=e852]
+      - link "Built for Every Mile Learn More" [ref=e914] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e916]
+        - generic [ref=e979]:
+          - generic [ref=e980]: Built for
+          - generic [ref=e981]: Every Mile
+          - generic [ref=e982]: Learn More
+    - generic [ref=e985]:
+      - link "Shop Mounts" [ref=e986] [cursor=pointer]:
+        - /url: /collections/mini-for-car-travel
+        - img [ref=e988]
+        - generic [ref=e1027]: Shop Mounts
+      - link "Power" [ref=e1028] [cursor=pointer]:
+        - /url: /collections/power-adapters
+        - img [ref=e1030]
+        - generic [ref=e1069]: Power
+      - link "Cables" [ref=e1070] [cursor=pointer]:
+        - /url: /collections/cables
+        - img [ref=e1072]
+        - generic [ref=e1111]: Cables
+      - link "Travel Kits" [ref=e1112] [cursor=pointer]:
+        - /url: /collections/mini-for-camping
+        - img [ref=e1114]
+        - generic [ref=e1153]: Travel Kits
+    - heading "Explore More" [level=2] [ref=e1157]
+    - generic [ref=e1160]:
+      - link "Built for Remote Work We Are Xstrape Learn More" [ref=e1161] [cursor=pointer]:
+        - /url: /pages/about-us
+        - img [ref=e1163]
+        - generic [ref=e1226]:
+          - generic [ref=e1227]: Built for Remote Work
+          - generic [ref=e1228]: We Are Xstrape
+          - generic [ref=e1229]: Learn More
+      - link "Committed to Reliable Power Learn More" [ref=e1230] [cursor=pointer]:
+        - /url: /collections/for-starlink-mini
+        - img [ref=e1232]
+        - generic [ref=e1295]:
+          - generic [ref=e1296]: Committed to
+          - generic [ref=e1297]: Reliable Power
+          - generic [ref=e1298]: Learn More
+    - generic [ref=e1302]:
+      - generic [ref=e1303]:
+        - generic [ref=e1304]:
+          - button "Footer menu" [expanded]
+          - region [ref=e1305]:
+            - list [ref=e1307]:
+              - listitem [ref=e1308]:
+                - link "Search" [ref=e1309] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e1310]:
+                - link "Your Privacy Choices" [ref=e1311] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e1313]:
+          - paragraph [ref=e1314]: NewsLetter Sign Up
+          - paragraph [ref=e1316]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e1318]:
+            - textbox "E-mail" [ref=e1319]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e1321] [cursor=pointer]:
+              - generic [ref=e1322]: Subscribe
+          - list [ref=e1325]:
+            - listitem [ref=e1326]:
+              - link "Follow on Facebook" [ref=e1327] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e1329]:
+              - link "Follow on Twitter" [ref=e1330] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e1332]:
+              - link "Follow on YouTube" [ref=e1333] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e1335]:
+              - link "Follow on TikTok" [ref=e1336] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e1338]:
+        - generic [ref=e1339]:
+          - generic [ref=e1340]: 📞
+          - generic [ref=e1341]: +1(406)894-5402
+        - generic [ref=e1342]:
+          - generic [ref=e1343]: ✉
+          - generic [ref=e1344]: support@parts4star.com
+        - generic [ref=e1345]:
+          - generic [ref=e1346]: 📍
+          - generic [ref=e1347]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e1348]:
+          - generic [ref=e1349]: 🕒
+          - generic [ref=e1350]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e1352]:
+        - list [ref=e1353]:
+          - listitem [ref=e1354]:
+            - img "American Express" [ref=e1355]
+          - listitem [ref=e1364]:
+            - img "Apple Pay" [ref=e1365]
+          - listitem [ref=e1376]:
+            - img "Google Pay" [ref=e1377]
+          - listitem [ref=e1385]:
+            - img "Mastercard" [ref=e1386]
+          - listitem [ref=e1392]:
+            - img "PayPal" [ref=e1393]
+          - listitem [ref=e1399]:
+            - img "Shop Pay" [ref=e1400]
+          - listitem [ref=e1404]:
+            - img "Union Pay" [ref=e1405]
+          - listitem [ref=e1411]:
+            - img "Visa" [ref=e1412]
+        - paragraph [ref=e1418]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e1420]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: xstrapetheme/main
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Exit preview" [ref=f2e31] [cursor=pointer]:
+            - generic [ref=f2e32]: Exit preview
+          - button "Copy link" [ref=f2e35] [cursor=pointer]:
+            - generic [ref=f2e39]: Copy link

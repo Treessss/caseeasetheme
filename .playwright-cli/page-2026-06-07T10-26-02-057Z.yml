@@ -1,0 +1,467 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on U.S. Orders $50+ Shop Now" [ref=e18] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e19]: Free Shipping on U.S. Orders $50+
+        - generic [ref=e20]: "|"
+        - generic [ref=e21]: Shop Now
+        - generic [ref=e22]: i
+      - generic [ref=e23]:
+        - link "XSTRAPETM" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img "XSTRAPETM" [ref=e26]
+        - navigation "Primary menu" [ref=e27]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - group [ref=e30]:
+                - generic "Best Sellers" [ref=e31] [cursor=pointer]:
+                  - text: Best
+                  - text: Sellers
+            - listitem [ref=e32]:
+              - group [ref=e33]:
+                - generic "Models" [ref=e34] [cursor=pointer]
+            - listitem [ref=e35]:
+              - group [ref=e36]:
+                - generic "Power" [ref=e37] [cursor=pointer]
+            - listitem [ref=e38]:
+              - link "Travel Kits" [ref=e39] [cursor=pointer]:
+                - /url: /collections/mini-for-car-travel
+                - text: Travel
+                - text: Kits
+            - listitem [ref=e40]:
+              - link "Protection" [ref=e41] [cursor=pointer]:
+                - /url: /collections/mini-storage-protection
+            - listitem [ref=e42]:
+              - link "Support" [ref=e43] [cursor=pointer]:
+                - /url: /pages/contact
+            - listitem [ref=e44]:
+              - link "Sale" [ref=e45] [cursor=pointer]:
+                - /url: /collections/all
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - button "Change country or currency" [ref=e49] [cursor=pointer]:
+              - generic [ref=e52]: USD $
+          - listitem [ref=e54]:
+            - link "Search" [ref=e55] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e56]: Search
+          - listitem [ref=e59]:
+            - button "Account" [ref=e63] [cursor=pointer]:
+              - generic [ref=e65]: Login
+          - listitem [ref=e68]:
+            - link "Cart" [ref=e69] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e70]: Cart
+              - generic [ref=e74]: "0"
+  - main [ref=e75]:
+    - generic [ref=e79]:
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e84]:
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e86]
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e88]
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e90]
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e92]
+            - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e94]
+          - generic [ref=e96]:
+            - button "Go to item 1" [ref=e97] [cursor=pointer]:
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e98]
+            - button "Go to item 2" [ref=e99] [cursor=pointer]:
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e100]
+            - button "Go to item 3" [ref=e101] [cursor=pointer]:
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e102]
+            - button "Go to item 4" [ref=e103] [cursor=pointer]:
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e104]
+            - button "Go to item 5" [ref=e105] [cursor=pointer]:
+              - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e106]
+        - generic [ref=e107]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - heading "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [level=1] [ref=e111]
+              - generic "5 star rating, 4796 reviews" [ref=e112]:
+                - generic [ref=e113]: ★★★★★
+                - link "4796 Reviews" [ref=e114] [cursor=pointer]:
+                  - /url: "#pm-reviews-anchor-template--20063567380655__main"
+            - generic [ref=e119]:
+              - generic [ref=e120]: Sale price
+              - text: $49.99
+            - generic [ref=e122]:
+              - generic [ref=e123]: "Color: Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap"
+              - list [ref=e124]:
+                - listitem [ref=e125] [cursor=pointer]:
+                  - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e127]
+                  - generic [ref=e128]: Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap
+                - listitem [ref=e129] [cursor=pointer]:
+                  - img "Xstrape Stylish Smartwatch with Durable Orange Braided Band" [ref=e131]
+                  - generic [ref=e132]: Xstrape Stylish Smartwatch with Durable Orange Braided Band
+                - listitem [ref=e133] [cursor=pointer]:
+                  - img "Xstrape Smartwatch with Stylish Braided Band" [ref=e135]
+                  - generic [ref=e136]: Xstrape Smartwatch with Stylish Braided Band
+                - listitem [ref=e137] [cursor=pointer]:
+                  - img "Xstrape Colorful Braided Sport Watch Band for Smartwatches" [ref=e139]
+                  - generic [ref=e140]: Xstrape Colorful Braided Sport Watch Band for Smartwatches
+                - listitem [ref=e141] [cursor=pointer]:
+                  - img "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e143]
+                  - generic [ref=e144]: Red Braided Stretch Apple Watch Band with Adjustable Buckle
+                - listitem [ref=e145] [cursor=pointer]:
+                  - img "xstrape Cream Braided Apple Watch Band with Magnetic Clasp" [ref=e147]
+                  - generic [ref=e148]: xstrape Cream Braided Apple Watch Band with Magnetic Clasp
+                - listitem [ref=e149] [cursor=pointer]:
+                  - img "xstrape Black & White Braided Stretch Apple Watch Band" [ref=e151]
+                  - generic [ref=e152]: xstrape Black & White Braided Stretch Apple Watch Band
+                - listitem [ref=e153] [cursor=pointer]:
+                  - img "xstrape Orange Braided Stretch Apple Watch Band with Rugged Black Case" [ref=e155]
+                  - generic [ref=e156]: xstrape Orange Braided Stretch Apple Watch Band with Rugged Black Case
+                - listitem [ref=e157] [cursor=pointer]:
+                  - img "xstrape Red Black Braided Stretch Apple Watch Band for Ultra, Series 9, 8, 7, SE" [ref=e159]
+                  - generic [ref=e160]: xstrape Red Black Braided Stretch Apple Watch Band for Ultra, Series 9, 8, 7, SE
+                - listitem [ref=e161] [cursor=pointer]:
+                  - img "xstrape Black Reflective Braided Apple Watch Ultra Band" [ref=e163]
+                  - generic [ref=e164]: xstrape Black Reflective Braided Apple Watch Ultra Band
+              - button "Show More" [ref=e165] [cursor=pointer]
+            - generic [ref=e167]:
+              - generic [ref=e169]:
+                - generic [ref=e170]:
+                  - button "Add to cart" [ref=e171] [cursor=pointer]:
+                    - generic [ref=e172]: Add to cart
+                  - link "More payment options" [ref=e176] [cursor=pointer]:
+                    - /url: "#"
+                - list "We accept" [ref=e177]:
+                  - listitem [ref=e178]:
+                    - img "American Express" [ref=e179]
+                  - listitem [ref=e188]:
+                    - img "Apple Pay" [ref=e189]
+                  - listitem [ref=e200]:
+                    - img "Google Pay" [ref=e201]
+                  - listitem [ref=e209]:
+                    - img "Mastercard" [ref=e210]
+                  - listitem [ref=e216]:
+                    - img "PayPal" [ref=e217]
+                  - listitem [ref=e223]:
+                    - img "Shop Pay" [ref=e224]
+                  - listitem [ref=e228]:
+                    - img "Union Pay" [ref=e229]
+                  - listitem [ref=e235]:
+                    - img "Visa" [ref=e236]
+              - paragraph [ref=e240]: Free Shipping $50+ | 2 Year Extended Warranty
+          - generic [ref=e241]:
+            - group [ref=e242]:
+              - generic "Overview" [ref=e243] [cursor=pointer]:
+                - generic [ref=e245]: Overview
+            - group [ref=e246]:
+              - generic "Where We Ship" [ref=e247] [cursor=pointer]:
+                - generic [ref=e248]:
+                  - img [ref=e250]
+                  - generic [ref=e253]: Where We Ship
+            - group [ref=e256]:
+              - generic "Important Note Before Buying a Watch Band" [ref=e257] [cursor=pointer]:
+                - generic [ref=e258]:
+                  - img [ref=e260]
+                  - generic [ref=e263]: Important Note Before Buying a Watch Band
+            - group [ref=e266]:
+              - generic "Material & Comfort" [ref=e267] [cursor=pointer]:
+                - generic [ref=e268]:
+                  - img [ref=e270]
+                  - generic [ref=e273]: Material & Comfort
+            - group [ref=e276]:
+              - generic "Shipping Information" [ref=e277] [cursor=pointer]:
+                - generic [ref=e278]:
+                  - img [ref=e280]
+                  - generic [ref=e285]: Shipping Information
+            - group [ref=e288]:
+              - generic "Return Policy" [ref=e289] [cursor=pointer]:
+                - generic [ref=e290]:
+                  - img [ref=e292]
+                  - generic [ref=e295]: Return Policy
+            - group [ref=e298]:
+              - generic "Product Description" [ref=e299] [cursor=pointer]:
+                - generic [ref=e300]:
+                  - img [ref=e302]
+                  - generic [ref=e305]: Product Description
+          - generic [ref=e308]:
+            - heading "Others Like You Also Bought:" [level=2] [ref=e309]
+            - generic [ref=e311]:
+              - link "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e312] [cursor=pointer]:
+                - /url: /products/gold-chain-black-leather-apple-watch-band-charms
+                - img "Gold Chain Apple Watch Band with Black Leather & Charms" [ref=e313]
+              - link "Gold Chain Apple Watch Band with Black Leather & Charms $49.99" [ref=e314] [cursor=pointer]:
+                - /url: /products/gold-chain-black-leather-apple-watch-band-charms
+                - paragraph [ref=e315]: Gold Chain Apple Watch Band with Black Leather & Charms
+                - paragraph [ref=e316]: $49.99
+              - button "Add Gold Chain Apple Watch Band with Black Leather & Charms to cart" [ref=e318] [cursor=pointer]: +
+      - generic [ref=e319]:
+        - tablist "Product section navigation" [ref=e321]:
+          - button "Description" [ref=e322] [cursor=pointer]
+          - button "Reviews" [ref=e323] [cursor=pointer]
+        - generic [ref=e325]:
+          - generic [ref=e327]: Description
+          - paragraph [ref=e329]: Upgrade your Apple Watch with the xstrape Braided Solo Loop Apple Watch Band, designed for a comfortable, secure, and stylish fit. Featuring a black, gray, and white woven pattern, this stretch nylon strap delivers a modern athletic look while staying soft against the skin. The elastic braided design makes it easy to slip on and off without buckles, and the lightweight construction is ideal for daily wear, workouts, commuting, and outdoor activities. Compatible with Apple Watch Ultra and popular Apple Watch sizes, this breathable braided watch band is a versatile replacement strap for users who want comfort, durability, and standout style.
+    - generic [ref=e331]:
+      - generic [ref=e338]:
+        - img "Workout Ready" [ref=e342]
+        - generic [ref=e344]:
+          - heading "Workout Ready" [level=2] [ref=e345]
+          - paragraph [ref=e347]: Sport Band keeps weight low and ventilation high. Channels in the bottom of the band and full-length adjustment holes offer remarkable breathability and flexibility.
+      - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e353]
+      - generic [ref=e355]:
+        - img "Pin & Tuck Closure" [ref=e359]
+        - generic [ref=e361]:
+          - heading "Pin & Tuck Closure" [level=2] [ref=e362]
+          - paragraph [ref=e364]: Sport Band is finished with a pin-and-tuck closure mechanism that is both slim and secure. The aluminum pin latches through the band while the tail end tucks neatly against your wrist.
+      - generic [ref=e366]:
+        - img "High Performance" [ref=e370]
+        - generic [ref=e372]:
+          - heading "High Performance" [level=2] [ref=e373]
+          - paragraph [ref=e375]: Built with lightweight FKM for optimal comfort and durability, Sport Band seamlessly contours to your wrist. Its innovative design, featuring ventilation channels and full-length adjustable holes, makes it the ultimate sport companion.
+      - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e381]
+      - generic [ref=e383]:
+        - img "Bold Design" [ref=e387]
+        - generic [ref=e389]:
+          - heading "Bold Design" [level=2] [ref=e390]
+          - paragraph [ref=e392]: The band's sporty aesthetic and thoughtful details combine for an attractive, understated look. The FKM features a subtle microtexture, giving it a smooth, cloud-like feel.
+      - img "Braided Solo Loop Apple Watch Band - Black Gray White Stretch Nylon Strap" [ref=e398]
+    - generic [ref=e401]:
+      - heading "You may also like You may also like" [level=2] [ref=e404]:
+        - text: You may also like
+        - generic [ref=e406]: You may also like
+      - generic [ref=e411]:
+        - generic [ref=e412]:
+          - link "Xstrape Stylish Smartwatch with Durable Orange Braided Band" [ref=e414] [cursor=pointer]:
+            - /url: /products/xstrape-stylish-smartwatch-orange-braided-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601279201455&pr_ref_pid=8601276743855&pr_seq=uniform
+            - img "Xstrape Stylish Smartwatch with Durable Orange Braided Band" [ref=e415]
+            - img [ref=e416]
+          - generic [ref=e418]:
+            - link "Xstrape Stylish Smartwatch with Durable Orange Braided Band" [ref=e420] [cursor=pointer]:
+              - /url: /products/xstrape-stylish-smartwatch-orange-braided-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601279201455&pr_ref_pid=8601276743855&pr_seq=uniform
+            - generic [ref=e421]:
+              - generic [ref=e424]:
+                - generic [ref=e425]: Sale price
+                - text: $49.99
+              - button "+ Quick add" [ref=e427] [cursor=pointer]
+        - generic [ref=e432]:
+          - link "Xstrape Smartwatch with Stylish Braided Band" [ref=e434] [cursor=pointer]:
+            - /url: /products/xstrape-smartwatch-braided-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601279299759&pr_ref_pid=8601276743855&pr_seq=uniform
+            - img "Xstrape Smartwatch with Stylish Braided Band" [ref=e435]
+            - img [ref=e436]
+          - generic [ref=e438]:
+            - link "Xstrape Smartwatch with Stylish Braided Band" [ref=e440] [cursor=pointer]:
+              - /url: /products/xstrape-smartwatch-braided-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601279299759&pr_ref_pid=8601276743855&pr_seq=uniform
+            - generic [ref=e441]:
+              - generic [ref=e444]:
+                - generic [ref=e445]: Sale price
+                - text: $49.99
+              - button "+ Quick add" [ref=e447] [cursor=pointer]
+        - generic [ref=e452]:
+          - link "Xstrape Colorful Braided Sport Watch Band for Smartwatches" [ref=e454] [cursor=pointer]:
+            - /url: /products/xstrape-colorful-braided-sport-watch-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601279430831&pr_ref_pid=8601276743855&pr_seq=uniform
+            - img "Xstrape Colorful Braided Sport Watch Band for Smartwatches" [ref=e455]
+            - img [ref=e456]
+          - generic [ref=e458]:
+            - link "Xstrape Colorful Braided Sport Watch Band for Smartwatches" [ref=e460] [cursor=pointer]:
+              - /url: /products/xstrape-colorful-braided-sport-watch-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601279430831&pr_ref_pid=8601276743855&pr_seq=uniform
+            - generic [ref=e461]:
+              - generic [ref=e464]:
+                - generic [ref=e465]: Sale price
+                - text: $49.99
+              - button "+ Quick add" [ref=e467] [cursor=pointer]
+        - generic [ref=e472]:
+          - link "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e474] [cursor=pointer]:
+            - /url: /products/red-braided-stretch-apple-watch-band-adjustable-buckle?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601276186799&pr_ref_pid=8601276743855&pr_seq=uniform
+            - img "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e475]
+            - img [ref=e476]
+          - generic [ref=e478]:
+            - link "Red Braided Stretch Apple Watch Band with Adjustable Buckle" [ref=e480] [cursor=pointer]:
+              - /url: /products/red-braided-stretch-apple-watch-band-adjustable-buckle?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601276186799&pr_ref_pid=8601276743855&pr_seq=uniform
+            - generic [ref=e481]:
+              - generic [ref=e484]:
+                - generic [ref=e485]: Sale price
+                - text: $49.99
+              - button "+ Quick add" [ref=e487] [cursor=pointer]
+        - generic [ref=e492]:
+          - link "xstrape Cream Braided Apple Watch Band with Magnetic Clasp" [ref=e494] [cursor=pointer]:
+            - /url: /products/cream-braided-apple-watch-band-magnetic-clasp?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601276285103&pr_ref_pid=8601276743855&pr_seq=uniform
+            - img "xstrape Cream Braided Apple Watch Band with Magnetic Clasp" [ref=e495]
+            - img [ref=e496]
+          - generic [ref=e498]:
+            - link "xstrape Cream Braided Apple Watch Band with Magnetic Clasp" [ref=e500] [cursor=pointer]:
+              - /url: /products/cream-braided-apple-watch-band-magnetic-clasp?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601276285103&pr_ref_pid=8601276743855&pr_seq=uniform
+            - generic [ref=e501]:
+              - generic [ref=e504]:
+                - generic [ref=e505]: Sale price
+                - text: $49.99
+              - button "+ Quick add" [ref=e507] [cursor=pointer]
+        - generic [ref=e512]:
+          - link "xstrape Black & White Braided Stretch Apple Watch Band" [ref=e514] [cursor=pointer]:
+            - /url: /products/black-white-braided-stretch-apple-watch-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601276612783&pr_ref_pid=8601276743855&pr_seq=uniform
+            - img "xstrape Black & White Braided Stretch Apple Watch Band" [ref=e515]
+            - img [ref=e516]
+          - generic [ref=e518]:
+            - link "xstrape Black & White Braided Stretch Apple Watch Band" [ref=e520] [cursor=pointer]:
+              - /url: /products/black-white-braided-stretch-apple-watch-band?pr_prod_strat=collection_fallback&pr_rec_id=70afee990&pr_rec_pid=8601276612783&pr_ref_pid=8601276743855&pr_seq=uniform
+            - generic [ref=e521]:
+              - generic [ref=e524]:
+                - generic [ref=e525]: Sale price
+                - text: $49.99
+              - button "+ Quick add" [ref=e527] [cursor=pointer]
+    - generic [ref=e534]:
+      - generic [ref=e535]:
+        - generic [ref=e536]:
+          - generic [ref=e537]:
+            - heading "Reviews" [level=2] [ref=e538]
+            - generic [ref=e546]: 4796 Reviews
+          - paragraph [ref=e547]: 96% of reviewers would recommend this product to a friend.
+        - generic "Customer photos & videos" [ref=e549]:
+          - generic [ref=e551]:
+            - text: 42+
+            - text: More
+      - generic [ref=e552]:
+        - article [ref=e553]:
+          - generic [ref=e554]:
+            - generic [ref=e562]: Jun 2026
+            - heading "Secure and comfortable" [level=3] [ref=e563]
+            - paragraph [ref=e565]: The band feels solid without being stiff, and it stays comfortable through a full day of wear.
+        - article [ref=e568]:
+          - generic [ref=e569]:
+            - generic [ref=e577]: May 2026
+            - heading "Great for workouts" [level=3] [ref=e578]
+            - paragraph [ref=e580]: Lightweight, easy to clean, and the fit feels stable even when moving quickly.
+        - article [ref=e581]:
+          - generic [ref=e582]:
+            - generic [ref=e590]: May 2026
+            - heading "Looks sharp" [level=3] [ref=e591]
+            - paragraph [ref=e593]: It has a clean look that works with casual clothes and office days. The material feels premium.
+        - article [ref=e594]:
+          - generic [ref=e595]:
+            - generic [ref=e603]: Apr 2026
+            - heading "Easy to clean" [level=3] [ref=e604]
+            - paragraph [ref=e606]: A quick rinse brings it back to looking new. The clasp feels secure and the texture is smooth.
+        - article [ref=e607]:
+          - generic [ref=e608]:
+            - generic [ref=e616]: Apr 2026
+            - heading "Reliable fit" [level=3] [ref=e617]
+            - paragraph [ref=e619]: The fit is snug in a good way. It does not shift around, even during longer walks.
+        - article [ref=e620]:
+          - generic [ref=e621]:
+            - generic [ref=e629]: Mar 2026
+            - heading "Exactly what I wanted" [level=3] [ref=e630]
+            - paragraph [ref=e632]: Simple, durable, and low profile. It feels like the kind of accessory you forget about because it just works.
+    - generic [ref=e635]:
+      - generic [ref=e636]:
+        - img [ref=e638]
+        - generic [ref=e640]:
+          - heading "Free Shipping" [level=3] [ref=e641]
+          - paragraph [ref=e642]: Free Shipping on orders over $89
+      - generic [ref=e643]:
+        - img [ref=e645]
+        - generic [ref=e647]:
+          - heading "Free Refund" [level=3] [ref=e648]
+          - paragraph [ref=e649]: Free refund within 30 days of receiving the package
+      - generic [ref=e650]:
+        - img [ref=e652]
+        - generic [ref=e654]:
+          - heading "Quick Customer Service" [level=3] [ref=e655]
+          - paragraph [ref=e656]: Reply to customer messages within 24 hours
+    - generic [ref=e660]:
+      - generic [ref=e661]:
+        - generic [ref=e662]:
+          - button "Footer menu" [expanded]
+          - region [ref=e663]:
+            - list [ref=e665]:
+              - listitem [ref=e666]:
+                - link "Search" [ref=e667] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e668]:
+                - link "Your Privacy Choices" [ref=e669] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e671]:
+          - paragraph [ref=e672]: NewsLetter Sign Up
+          - paragraph [ref=e674]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e676]:
+            - textbox "E-mail" [ref=e677]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e679] [cursor=pointer]:
+              - generic [ref=e680]: Subscribe
+          - list [ref=e683]:
+            - listitem [ref=e684]:
+              - link "Follow on Facebook" [ref=e685] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e687]:
+              - link "Follow on Twitter" [ref=e688] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e690]:
+              - link "Follow on YouTube" [ref=e691] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e693]:
+              - link "Follow on TikTok" [ref=e694] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e696]:
+        - generic [ref=e697]:
+          - generic [ref=e698]: 📞
+          - generic [ref=e699]: +1(406)894-5402
+        - generic [ref=e700]:
+          - generic [ref=e701]: ✉
+          - generic [ref=e702]: support@parts4star.com
+        - generic [ref=e703]:
+          - generic [ref=e704]: 📍
+          - generic [ref=e705]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e706]:
+          - generic [ref=e707]: 🕒
+          - generic [ref=e708]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e710]:
+        - list [ref=e711]:
+          - listitem [ref=e712]:
+            - img "American Express" [ref=e713]
+          - listitem [ref=e722]:
+            - img "Apple Pay" [ref=e723]
+          - listitem [ref=e734]:
+            - img "Google Pay" [ref=e735]
+          - listitem [ref=e743]:
+            - img "Mastercard" [ref=e744]
+          - listitem [ref=e750]:
+            - img "PayPal" [ref=e751]
+          - listitem [ref=e757]:
+            - img "Shop Pay" [ref=e758]
+          - listitem [ref=e762]:
+            - img "Union Pay" [ref=e763]
+          - listitem [ref=e769]:
+            - img "Visa" [ref=e770]
+        - paragraph [ref=e776]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e778]:
+    - generic [ref=f2e4]:
+      - button [ref=f2e7] [cursor=pointer]:
+        - img [ref=f2e9]
+        - img [ref=f2e12]
+      - generic [ref=f2e15]:
+        - generic [ref=f2e18]:
+          - link "Logo" [ref=f2e19] [cursor=pointer]:
+            - /url: https://admin.shopify.com/store/fyt507-9h
+            - img "Logo" [ref=f2e20]
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: Development (e97911-Treesssmacbook)
+            - generic [ref=f2e24]: Draft
+        - generic [ref=f2e26]:
+          - button "Hide bar" [ref=f2e28] [cursor=pointer]:
+            - generic [ref=f2e29]: Hide bar
+          - button "Exit preview" [ref=f2e31] [cursor=pointer]:
+            - generic [ref=f2e32]: Exit preview
+          - button "Copy link" [ref=f2e35] [cursor=pointer]:
+            - img [ref=f2e39]
+            - generic [ref=f2e41]: Copy link

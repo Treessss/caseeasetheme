@@ -1,0 +1,145 @@
+- generic [active] [ref=e1]:
+  - alertdialog "Cookie consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Cookie consent" [level=2] [ref=e5]
+        - paragraph [ref=e6]:
+          - text: We and our partners, including Shopify, use cookies and other technologies to personalize your experience, show you ads, and perform analytics, and we will not use cookies or other technologies for these purposes unless you accept them. Learn more in our
+          - link "Privacy Policy" [ref=e7] [cursor=pointer]:
+            - /url: https://xstrapetm.com/policies/privacy-policy
+      - generic [ref=e8]:
+        - button "Manage preferences" [ref=e9] [cursor=pointer]
+        - button "Accept" [ref=e10] [cursor=pointer]
+        - button "Decline" [ref=e11] [cursor=pointer]
+  - link "Skip to content" [ref=e12] [cursor=pointer]:
+    - /url: "#main"
+  - status [ref=e13]
+  - alert [ref=e14]
+  - banner [ref=e15]:
+    - generic [ref=e16]:
+      - link "Free Shipping on Orders $50+" [ref=e18] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e19]:
+        - link "XSTRAPETM" [ref=e21] [cursor=pointer]:
+          - /url: /
+          - img "XSTRAPETM" [ref=e22]
+        - list [ref=e23]:
+          - listitem [ref=e24]:
+            - link "Search" [ref=e25] [cursor=pointer]:
+              - /url: /search
+              - generic [ref=e26]: Search
+          - listitem [ref=e29]:
+            - link "Cart" [ref=e30] [cursor=pointer]:
+              - /url: /cart
+              - generic [ref=e31]: Cart
+              - generic [ref=e35]: "0"
+          - listitem [ref=e36]:
+            - button "Menu" [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: Menu
+  - main [ref=e41]:
+    - generic [ref=e43]:
+      - text: "404"
+      - generic [ref=e44]:
+        - heading "Page not found" [level=2] [ref=e45]
+        - link "Continue shopping" [ref=e46] [cursor=pointer]:
+          - /url: /collections/all
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - button "Footer menu" [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]: Footer menu
+            - generic [ref=e55]: +
+          - region:
+            - list [ref=e57]:
+              - listitem [ref=e58]:
+                - link "Search" [ref=e59] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e60]:
+                - link "Your Privacy Choices" [ref=e61] [cursor=pointer]:
+                  - /url: /pages/data-sharing-opt-out
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: NewsLetter Sign Up
+          - paragraph [ref=e66]: Slgn up for exclusive updates, new arrivals & inslder only discounts
+          - generic [ref=e68]:
+            - textbox "E-mail" [ref=e69]:
+              - /placeholder: " "
+            - generic: E-mail
+            - button "Subscribe" [ref=e71] [cursor=pointer]:
+              - generic [ref=e72]: Subscribe
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "Follow on Facebook" [ref=e77] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=61577295257914
+            - listitem [ref=e79]:
+              - link "Follow on Twitter" [ref=e80] [cursor=pointer]:
+                - /url: https://x.com/Parts4Star
+            - listitem [ref=e82]:
+              - link "Follow on YouTube" [ref=e83] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Parts4StarOfficial/shorts
+            - listitem [ref=e85]:
+              - link "Follow on TikTok" [ref=e86] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@parts4star
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]: 📞
+          - generic [ref=e91]: +1(406)894-5402
+        - generic [ref=e92]:
+          - generic [ref=e93]: ✉
+          - generic [ref=e94]: support@parts4star.com
+        - generic [ref=e95]:
+          - generic [ref=e96]: 📍
+          - generic [ref=e97]: 1001 S Main Street STE 600, Kalispell, MT 59901, US
+        - generic [ref=e98]:
+          - generic [ref=e99]: 🕒
+          - generic [ref=e100]: Mon-Sat 10AM-8PM(PST)
+      - generic [ref=e102]:
+        - list [ref=e103]:
+          - listitem [ref=e104]:
+            - img "American Express" [ref=e105]
+          - listitem [ref=e114]:
+            - img "Apple Pay" [ref=e115]
+          - listitem [ref=e126]:
+            - img "Google Pay" [ref=e127]
+          - listitem [ref=e135]:
+            - img "Mastercard" [ref=e136]
+          - listitem [ref=e142]:
+            - img "Shop Pay" [ref=e143]
+          - listitem [ref=e147]:
+            - img "Union Pay" [ref=e148]
+          - listitem [ref=e154]:
+            - img "Visa" [ref=e155]
+        - paragraph [ref=e161]: © 2026, PARTS4STAR LLC, All Rights Reserved.
+  - iframe [ref=e163]:
+    - generic [ref=f7e2]:
+      - generic:
+        - generic:
+          - button "toggle" [ref=f7e3] [cursor=pointer]:
+            - generic [ref=f7e6]:
+              - img "Logo" [ref=f7e7]
+              - generic [ref=f7e9]:
+                - generic [ref=f7e10]: xstrapetheme/main
+                - generic [ref=f7e11]: Draft
+          - generic:
+            - generic:
+              - generic:
+                - dialog:
+                  - generic [ref=f7e12]:
+                    - navigation [ref=f7e14]:
+                      - button "View as" [ref=f7e18] [cursor=pointer]:
+                        - img [ref=f7e20]
+                        - generic [ref=f7e23]:
+                          - img [ref=f7e28]
+                          - heading "View as" [level=2] [ref=f7e31]
+                    - generic [ref=f7e40]:
+                      - generic [ref=f7e42]: Actions
+                      - generic [ref=f7e45]:
+                        - button "Copy link" [ref=f7e46] [cursor=pointer]:
+                          - img [ref=f7e50]
+                          - generic [ref=f7e52]: Copy link
+                        - button "Hide bar" [ref=f7e53] [cursor=pointer]:
+                          - img [ref=f7e57]
+                          - generic [ref=f7e60]: Hide bar
+                        - button "Exit preview" [ref=f7e61] [cursor=pointer]:
+                          - img [ref=f7e65]
+                          - generic [ref=f7e68]: Exit preview
+                  - status
